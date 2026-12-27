@@ -18,7 +18,7 @@ make check
 
 ## GitHub Pages 发布
 
-在 GitHub 仓库的 **Settings → Pages → Build and deployment** 中，将 **Source** 设为 **GitHub Actions**。推送到 `master` 后，工作流会使用 Pages 配置的站点地址构建 Hugo，并发布 `public/`。
+在 GitHub 仓库的 **Settings → Pages → Build and deployment** 中，将 **Source** 设为 **GitHub Actions**。推送到 `master` 或 `main` 后，工作流会使用 Pages 配置的站点地址构建 Hugo，并发布 `public/`。
 
 ## 书籍与 URL
 
