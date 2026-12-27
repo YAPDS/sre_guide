@@ -9,7 +9,7 @@
   "following": "08-service-level-objectives"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。
+> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/17)
 
 <!-- English original
 # Part III. Situational Awareness and Continuous Preparedness

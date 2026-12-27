@@ -9,7 +9,7 @@
   "following": "17-00-part-v-resilient-products-and-emergent-reliability"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。
+> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/27)
 
 <!-- English original
 # Chapter 16. Data Management

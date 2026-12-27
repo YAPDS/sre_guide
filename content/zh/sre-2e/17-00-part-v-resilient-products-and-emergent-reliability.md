@@ -9,7 +9,7 @@
   "following": "17-designing-for-resilience"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。
+> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/28)
 
 <!-- English original
 # Part V. Resilient Products and Emergent Reliability

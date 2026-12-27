@@ -9,7 +9,7 @@
   "following": "03-trends-in-production"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。
+> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/10)
 
 <!-- English original
 # Chapter 2. The Value of Reliability

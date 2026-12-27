@@ -9,7 +9,7 @@
   "following": "21-how-ai-supports-sre"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。
+> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/33)
 
 <!-- English original
 # Chapter 20. How SRE Supports AI

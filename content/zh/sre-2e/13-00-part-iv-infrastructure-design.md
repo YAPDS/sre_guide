@@ -9,7 +9,7 @@
   "following": "13-automation-and-tooling"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。
+> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/23)
 
 <!-- English original
 # Part IV. Infrastructure Design

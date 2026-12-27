@@ -9,7 +9,7 @@
   "following": "appendix-d-example-production-meeting-minutes"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。
+> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/39)
 
 <!-- English original
 # Appendix C. SRE Team Charter Team Example

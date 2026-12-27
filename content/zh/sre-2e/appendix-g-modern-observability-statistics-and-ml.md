@@ -9,7 +9,7 @@
   "following": "back-matter-01-index"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。
+> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/43)
 
 <!-- English original
 # Appendix G. Modern Observability: Statistics and ML

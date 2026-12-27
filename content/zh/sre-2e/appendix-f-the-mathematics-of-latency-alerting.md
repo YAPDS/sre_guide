@@ -9,7 +9,7 @@
   "following": "appendix-g-modern-observability-statistics-and-ml"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。
+> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/42)
 
 <!-- English original
 # Appendix F. The Mathematics of Latency Alerting

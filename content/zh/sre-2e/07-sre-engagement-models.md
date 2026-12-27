@@ -9,7 +9,7 @@
   "following": "08-00-part-iii-situational-awareness-and-continuous-preparedness"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。
+> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/16)
 
 <!-- English original
 # Chapter 7. SRE Engagement Models
