@@ -1,0 +1,3 @@
+{{- $block := eq .Type "block" -}}
+{{- $tex := replaceRE "(?m)^> ?" "" .Inner -}}
+{{- transform.ToMath $tex (dict "displayMode" $block "output" "htmlAndMathml") -}}

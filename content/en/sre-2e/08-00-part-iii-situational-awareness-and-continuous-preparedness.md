@@ -1,0 +1,24 @@
+{
+  "title": "III. Situational Awareness and Continuous Preparedness",
+  "heading": "Part III. Situational Awareness and Continuous Preparedness",
+  "weight": 17,
+  "translationKey": "sre-2e/08-00-part-iii-situational-awareness-and-continuous-preparedness",
+  "original": false,
+  "math": false,
+  "previous": "07-sre-engagement-models",
+  "following": "08-service-level-objectives"
+}
+
+<a id="ref-partiii"></a>
+
+This section shifts our focus from SRE culture and organizing principles to the operational realities of running reliable services. It explores how teams build deep visibility into their systems and establish and evolve practices for managing and learning from inevitable failures.
+
+The foundation of situational awareness is understanding what “broken” actually means. In [Chapter 8, “Service Level Objectives”](08-service-level-objectives.md#ref-ch08), we update the SLO framework provided in the first edition of this book. This chapter moves beyond SLO basics to describe advanced implementations, such as defining SLOs based on CUJs, handling per-customer SLOs in business-to-business (B2B) environments, and the importance of gathering client-side telemetry.
+
+With reliability targets established, teams need the right telemetry to see if they are meeting those targets. [Chapter 9, “Observability and Monitoring”](09-observability-and-monitoring.md#ref-ch09), details the industry shift from traditional metrics-focused monitoring to comprehensive observability. It explores how integrating time-series data, logs, traces, and continuous profiling helps manage the exponential complexity of microservices, as well as how intelligent alerting, machine learning, and dynamically generated dashboards can reduce toil and speed up time to mitigation.
+
+When preventative measures fail and alerts fire, human responders must take control. [Chapter 10, “Incident Management and On-Call”](10-incident-management-and-on-call.md#ref-ch10), describes how to structure sustainable on-call rotations and organize effective incident response. It emphasizes that successful incident management relies not just on technical expertise but on clear coordination roles, structured triage, and effective communication and collaboration. We also touch on how AI is evolving the incident response space.
+
+Incident response does not end when the system recovers; outages are learning opportunities. [Chapter 11, “Learning from Incidents”](11-learning-from-incidents.md#ref-ch11), revisits core SRE tenets of blameless postmortems and psychological safety, while discussing how these practices have matured over the last decade. It covers topics such as deeper sociotechnical system analysis, customer-centric reviews, and layered assessments that ensure lessons are shared widely across the organization rather than siloed within individual teams.
+
+Finally, [Chapter 12, “Safety Engineering for SRE with STPA and CAST”](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-ch12), challenges the software industry’s traditional reliance on linear root cause analyses and chains of events. This chapter explains how to use Causal Analysis based on Systems Theory (CAST) for retrospective learning, and System-Theoretic Process Analysis (STPA) to proactively identify and eliminate design flaws before an incident occurs. By moving from reactive firefighting to proactive safety engineering, organizations can design systems that safely constrain behaviors and prevent complex failures.

@@ -1,0 +1,7 @@
+{{- $items := slice -}}
+{{- range .Site.RegularPages.ByWeight -}}
+  {{- if ne .File.ContentBaseName .Parent.Params.detail -}}
+    {{- $items = $items | append (dict "title" .Title "book" .Section "url" .RelPermalink "body" (replaceRE "\\s+" " " .Plain)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $items | jsonify -}}

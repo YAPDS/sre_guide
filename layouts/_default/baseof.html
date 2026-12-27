@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{ .Language.LanguageCode }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ .Site.Title }}</title>
+<link rel="canonical" href="{{ .Permalink }}">
+{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">{{ end }}
+<link rel="icon" type="image/png" sizes="64x64" href="{{ "sre-monitor.png" | relURL }}">
+<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+{{ if .Params.math }}<link rel="stylesheet" href="{{ "katex/katex.min.css" | relURL }}">{{ end }}
+<script defer src="{{ "js/site.js" | relURL }}"></script>
+</head>
+<body>
+<header class="mast"><div class="shell bar{{ if .IsPage }} reading-shell{{ end }}">
+<a class="brand" href="{{ .Site.Home.RelPermalink }}"><img width="32" height="32" alt="" src="{{ "sre-monitor.png" | relURL }}"><span>{{ .Site.Title }}</span></a>
+{{ if .IsPage }}<button id="open-menu" aria-controls="side" aria-expanded="false">{{ T "menu" }}</button>{{ end }}
+<details class="dropdown"><summary>{{ T "books" }}</summary><div>
+{{ range .Site.Sections.ByWeight }}<a href="{{ .RelPermalink }}" {{ if eq $.Section .Section }}aria-current="true"{{ end }}>{{ .Title }} · {{ .Params.edition }}</a>{{ end }}
+</div></details>
+<details class="dropdown"><summary aria-label="{{ T "language" }}"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>{{ if eq .Lang "en" }}EN{{ else }}中文{{ end }}</summary><div>
+{{ range .AllTranslations }}<a lang="{{ .Language.LanguageCode }}" href="{{ .RelPermalink }}" {{ if eq .Lang $.Lang }}aria-current="true"{{ end }}>{{ .Language.LanguageName }}</a>{{ end }}
+</div></details>
+<button id="search" aria-label="{{ T "search" }}"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>{{ T "search" }}</span><kbd>/</kbd></button>
+</div></header>
+{{ block "main" . }}{{ end }}
+<dialog id="finder" data-url="{{ (.Site.Home.OutputFormats.Get "JSON").RelPermalink }}" data-empty="{{ T "noresults" }}" data-failed="{{ T "failed" }}">
+<div class="query"><input type="search" aria-label="{{ T "search" }}" placeholder="{{ T "search" }}" autofocus><button aria-label="{{ T "close" }}">×</button></div>
+<div class="book-filter"><select aria-label="{{ T "books" }}"><option value="">{{ T "all" }}</option>{{ range .Site.Sections.ByWeight }}<option value="{{ .Section }}" {{ if eq .Section $.Section }}selected{{ end }}>{{ .Title }} · {{ .Params.edition }}</option>{{ end }}</select></div>
+<div class="results" aria-live="polite"></div>
+</dialog>
+</body></html>

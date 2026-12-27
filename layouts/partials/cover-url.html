@@ -1,0 +1,3 @@
+{{- $url := printf "media/%s" .Params.cover | relURL -}}
+{{- with .Resources.Get .Params.cover }}{{ $url = .RelPermalink }}{{ end -}}
+{{- return $url -}}

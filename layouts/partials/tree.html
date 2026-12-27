@@ -1,0 +1,19 @@
+{{ $book := .book }}{{ $page := .page }}{{ $started := false }}
+<nav class="tree" aria-label="{{ T "contents" }}">
+{{ range $book.Params.groups }}
+  {{ $open := false }}
+  {{ if $page }}
+    {{ $slug := lower $page.File.ContentBaseName }}
+    {{ $open = or (in .pages $slug) (eq .part $slug) }}
+  {{ else if and (not $started) (or .part (eq .label "chapters")) }}
+    {{ $open = true }}{{ $started = true }}
+  {{ end }}
+  <details {{ if $open }}open{{ end }}>
+    <summary>{{ if .part }}{{ .title }}{{ else }}{{ T .label }}{{ end }}</summary>
+    {{ with .part }}{{ with $book.GetPage . }}<a class="part" href="{{ .RelPermalink }}" {{ if eq $page . }}aria-current="page"{{ end }}>{{ T "intro" }}</a>{{ end }}{{ end }}
+    {{ range .pages }}{{ with $book.GetPage . }}
+      <a href="{{ .RelPermalink }}" {{ if eq $page . }}aria-current="page"{{ end }}>{{ .Title }}</a>
+    {{ end }}{{ end }}
+  </details>
+{{ end }}
+</nav>

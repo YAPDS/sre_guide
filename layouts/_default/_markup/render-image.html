@@ -1,0 +1,3 @@
+{{- $src := printf "media/%s/%s" .Page.Section .Destination | relURL -}}
+{{- with .Page.Parent.Resources.Get .Destination }}{{ $src = .RelPermalink }}{{ end -}}
+<img src="{{ $src }}" alt="{{ .PlainText }}" loading="lazy">

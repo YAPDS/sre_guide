@@ -1,0 +1,26 @@
+<section class="hero">
+<div class="shell feature">
+<div>
+<div class="edition">{{ .Params.edition }}</div>
+<h1>{{ .Title }}</h1>
+<p>{{ .Params.subtitle }}</p>
+<div class="actions">
+<a class="primary" href="{{ (.GetPage .Params.start).RelPermalink }}">{{ T "start" }} <span>→</span></a>
+{{ with .Params.detail }}<a class="secondary" href="{{ ($.GetPage .).RelPermalink }}">{{ T "details" }}</a>{{ end }}
+</div>
+</div>
+{{ if .Params.cover }}<a class="cover" href="{{ (.GetPage .Params.start).RelPermalink }}"><img src="{{ partial "cover-url.html" . }}" alt="{{ .Title }} · {{ .Params.edition }}" width="1200" height="1574"></a>{{ end }}
+</div>
+</section>
+<div class="shell overview">
+<section class="chapters">
+<div class="row"><h2>{{ T "contents" }}</h2><button class="expand" data-all="{{ T "expand" }}" data-less="{{ T "collapse" }}">{{ T "expand" }}</button></div>
+{{ partial "tree.html" (dict "book" .) }}
+</section>
+<aside class="meta"><h2>{{ T "about" }}</h2>
+<dl>{{ with .Params.editors }}<dt>{{ T "editors" }}</dt><dd>{{ delimit . ", " }}</dd>{{ end }}
+<dt>{{ T "publisher" }}</dt><dd>{{ .Params.publisher }}</dd>
+<dt>{{ T "year" }}</dt><dd>{{ .Params.year }}</dd>
+<dt>{{ T "chapters" }}</dt><dd>{{ .Params.chapters }}</dd></dl>
+</aside>
+</div>

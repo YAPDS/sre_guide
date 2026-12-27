@@ -1,0 +1,30 @@
+baseURL = "/"
+defaultContentLanguage = "en"
+disableKinds = ["taxonomy","term","RSS"]
+enableRobotsTXT = true
+[outputs]
+home = ["HTML","JSON"]
+[languages.en]
+contentDir = "content/en"
+languageCode = "en-US"
+languageName = "English"
+title = "SRE Guide"
+weight = 1
+[languages.zh]
+contentDir = "content/zh"
+languageCode = "zh-CN"
+languageName = "简体中文"
+title = "SRE Guide"
+weight = 2
+[markup.goldmark.renderer]
+unsafe = true
+[markup.goldmark.extensions.passthrough]
+enable = true
+[markup.goldmark.extensions.passthrough.delimiters]
+block = [['$$','$$']]
+inline = [['$','$']]
+[markup.tableOfContents]
+startLevel = 2
+endLevel = 3
+[markup.highlight]
+style = "github"

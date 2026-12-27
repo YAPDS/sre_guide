@@ -1,0 +1,11 @@
+<ul>
+  {{ range . }}
+    {{ if .ID }}
+      <li><a href="#{{ .ID }}">{{ .Title | plainify | htmlUnescape }}</a>
+        {{ with .Headings }}{{ partial "toc.html" . }}{{ end }}
+      </li>
+    {{ else }}
+      {{ with .Headings }}{{ partial "toc.html" . }}{{ end }}
+    {{ end }}
+  {{ end }}
+</ul>

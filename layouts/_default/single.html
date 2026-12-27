@@ -1,0 +1,21 @@
+{{ define "main" }}
+{{ $book := .Parent }}
+<div class="shell reading-shell reader">
+<aside id="side"><a class="book-title" href="{{ $book.RelPermalink }}">{{ $book.Title }}</a>
+{{ with $book.Params.detail }}<a class="detail-link" href="{{ ($book.GetPage $book.Params.detail).RelPermalink }}">{{ T "details" }} →</a>{{ end }}
+{{ partial "tree.html" (dict "book" $book "page" .) }}</aside>
+<main>
+<div class="crumb"><a href="{{ .Site.Home.RelPermalink }}">{{ T "library" }}</a> / <a href="{{ $book.RelPermalink }}">{{ $book.Title }}</a></div>
+{{ if .Params.original }}<p class="notice">{{ T "original" }}</p>{{ end }}
+<article {{ if .Params.original }}lang="en"{{ end }}>
+<h1>{{ .RenderString (dict "display" "inline") .Params.heading }}</h1>
+{{ .Content }}
+</article>
+<nav class="pager">
+{{ with .Params.previous }}{{ with $book.GetPage . }}<a href="{{ .RelPermalink }}" rel="prev"><small>← {{ T "previous" }}</small>{{ .Title }}</a>{{ end }}{{ end }}
+{{ with .Params.following }}{{ with $book.GetPage . }}<a href="{{ .RelPermalink }}" rel="next"><small>{{ T "next" }} →</small>{{ .Title }}</a>{{ end }}{{ end }}
+</nav>
+</main>
+<aside class="toc">{{ if .Fragments.Headings }}<strong>{{ T "onpage" }}</strong>{{ partial "toc.html" .Fragments.Headings }}{{ end }}</aside>
+</div>
+{{ end }}

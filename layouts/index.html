@@ -1,0 +1,11 @@
+{{ define "main" }}
+<main class="shell bookshelf" aria-label="{{ T "books" }}">
+  {{ range .Site.Sections.ByWeight }}
+    <a class="book-card" href="{{ .RelPermalink }}">
+      {{ if .Params.cover }}<img src="{{ partial "cover-url.html" . }}" alt="">{{ end }}
+      <span class="book-name">{{ .Title }}</span>
+      {{ with .Params.edition }}<span class="book-edition">{{ . }}</span>{{ end }}
+    </a>
+  {{ end }}
+</main>
+{{ end }}
