@@ -16,6 +16,10 @@ make check
 - `make build` 生成 `public/`。部署到子路径时使用 `make build FLAGS="--baseURL https://example.org/library/"`。
 - `make check` 构建并校验文件、站内锚点、语言链接、公式数量和搜索索引，另用两本临时测试书验证分目录部署和部分译文。
 
+## GitHub Pages 发布
+
+在 GitHub 仓库的 **Settings → Pages → Build and deployment** 中，将 **Source** 设为 **GitHub Actions**。推送到 `master` 后，工作流会使用 Pages 配置的站点地址构建 Hugo，并发布 `public/`。
+
 ## 书籍与 URL
 
 英文主页为 `/`，第二版主页为 `/sre-2e/`，中文版本使用 `/zh/sre-2e/`。首页卡片按书籍 `_index.md` 的 `weight` 排序。正文章节的 URL 默认使用小写文件名，也可通过 `slug` 指定。同一章的中英文页面使用相同的 `translationKey`，以便在当前章节切换语言。按 `/` 打开全文搜索。
