@@ -9,7 +9,7 @@
   "following": "19-sre-at-the-tipping-point"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/31)
+> **机器翻译**：本页机器翻译已经人工审校。 [完善人工审校](https://github.com/YAPDS/sre_guide/issues/31)
 
 <!-- English original
 # Part VI. Outlook

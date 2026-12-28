@@ -9,7 +9,7 @@
   "following": "appendix-a-calculating-the-roi-of-training-investment"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/36)
+> **机器翻译**：本页机器翻译已经人工审校。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/36)
 
 <!-- English original
 # Chapter 23. Future of SRE
