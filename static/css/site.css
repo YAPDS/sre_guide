@@ -101,6 +101,12 @@ article a[id]:empty{scroll-margin-top:16px}
 article li>p{margin:.4em 0}
 article img{max-width:100%;height:auto;display:block;margin:20px auto}
 article img[src$="/cover.png"]{max-width:min(100%,370px)}
+/* Book captions follow their image paragraphs as emphasized text. */
+article figcaption,
+article p:has(> img:last-child) + p:has(> :is(em, strong):first-child) {
+  text-align:center;
+  font-size:.8em;
+}
 article table{display:block;overflow-x:auto;border-collapse:collapse;font:15px/1.55 Arial,sans-serif}
 th,td{padding:10px 13px;min-width:110px;border:1px solid var(--edge);text-align:left;vertical-align:top}
 th,blockquote,pre,code{background:var(--tint)}

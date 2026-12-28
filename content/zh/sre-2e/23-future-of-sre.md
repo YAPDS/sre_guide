@@ -32,7 +32,7 @@
 Throughout this book, we’ve explored a number of transitions. Transitions are nothing new—Google specifically, and the technology industry generally, have embraced and thrived through many of them. Frequently, the ultimate outcome looked very different from what we thought it would at the outset. With this in mind, we look into the future of SRE with a sense of humility. It’s not possible to fully predict what will come, but we can make an informed guess about what’s not likely to change about the SRE practice and what we suspect definitely will.
 -->
 
-整个书中，我们探索了一些过渡。转型并不是什么新事物——具体来说——Google，技术工业通过其中的许多行业得到了接受和繁荣。最终结果往往与我们最初的想法大不相同。以此为念，我们以谦虚的心思展望未来 SRE。无法完全预测未来会怎样，但我们可以对 SRE 实践和我们所怀疑的绝对会怎样，做出明智的猜测。
+全书讨论了多次转型。对 Google 和整个科技行业而言，转型早已是常态。我们经历过不少变革，也在其中取得了发展。最终的结果往往与起初的预想大不相同。因此，展望 SRE 的未来时，我们也要承认预测的局限。尽管无法预知一切，我们仍可以根据已有经验判断，SRE 实践的哪些方面可能保持不变，哪些方面很可能发生变化。
 
 <!-- English original
 <a id="sec-1"></a>
@@ -50,13 +50,17 @@ Throughout this book, we’ve explored a number of transitions. Transitions are 
 First, reliability <a id="ref-id2953"></a>remains as important as ever. In fact, the importance of reliability is *increasing* as the world becomes ever more reliant on technology. The products and infrastructure provided by Google and other innovative organizations are becoming increasingly critical to the daily lives of billions of users and to organizations globally. This means that our infrastructure is becoming *societal infrastructure* to governments, nongovernmental organizations, companies, and people around the world. We don’t take this responsibility lightly—it is central to our culture and our intention that “Google just works.” If we project forward, it is reasonable to assume that this global reliance will continue to increase (and perhaps dramatically), yet expectations will remain the same. As complexity grows, our approaches to reliability will change, but our mission will not.
 -->
 
-首先，可靠性<a id="ref-id2953"></a>仍然一如既往重要。事实上，可靠性的重要性是*增加*，因为世界越来越依赖技术。Google 和其他创新组织提供的产品和基础设施，对数十亿用户的日常生活和全球各组织越来越至关重要。这意味着我们的基础设施正在成为*社会基础设施* 给各国政府、非政府组织、公司和全世界人民。我们并不轻视这一责任 — — 对我们的文化来说，以及我们的意图是“Google 公正奏效 ”。如果我们预测未来，可以合理地假设这种全球依赖性将继续增加（或许会急剧增加），但期望将保持不变。随着复杂性的提高，我们处理可靠性的方法将发生变化，但我们的任务不会改变。
+首先，可靠性<a id="ref-id2953"></a>一如既往地重要。随着全世界越来越依赖技术，可靠性也变得*更加重要*。无论是数十亿用户的日常生活，还是世界各地组织的运作，都越来越离不开 Google 和其他创新组织提供的产品与基础设施。我们的基础设施正在成为各国政府、非政府组织、企业和个人赖以运作的*社会基础设施*。
+
+我们认真对待这份责任。让「Google 的服务正常运转」是我们文化的核心，也是我们努力实现的目标。展望未来，全球用户和组织对这些基础设施的依赖很可能继续加深，甚至大幅增加。人们对可靠性的期望会保持不变。随着系统日益复杂，我们保障可靠性的方法会变，使命依然如故。
 
 <!-- English original
 Second, we fully expect that humans will remain involved in the practice of SRE and the broader work of delivering reliable systems and products. As AI capabilities expand at pace, we view stewardship of our production systems as a collaboration between humans and AI. At present, our human SREs continue to perform most production changes, often with an AI companion. We expect that over time, the division of work between humans and AI will shift, with AI taking on more of the investigation, detection, mitigation, and post-incident response. At the same time, our most complex problems are often novel, don’t follow previously understood patterns, and are best solved by humans. We expect that will be the case for the foreseeable future. As this book has shown, many aspects of SRE go beyond production management and incident response, and human judgment continues to be essential there as well.
 -->
 
-第二，我们完全期望人类将继续参与 SRE 的实践和提供可靠系统和产品的更广泛工作。随着 AI 能力以速度扩张，我们认为管理我们的生产系统是人类和 AI 之间的一种协作。目前，我们的人类 SRE 继续进行大多数生产变化，经常有一个 AI 的伴奏。我们期望，随着时间的推移，人类和 AI 之间的分工将会转变，AI 承担更多的调查，侦测，缓解，以及后事件响应。也不要遵循先前所理解的规律，最好由人类来解决。我们期望在可预见的将来情况会如此。如这本书所显示，SRE 的许多方面超越了生产管理，事件响应，人类的判断也在那里仍然至关重要。
+其次，人仍将参与 SRE 实践，也会继续参与交付可靠的系统和产品。AI 的能力正在迅速扩展，我们将由人和 AI 共同管理生产系统。目前，大多数生产变更仍由站点可靠性工程师执行，AI 经常在旁协助。随着分工逐步变化，AI 会承担更多调查、检测、缓解故障影响和事件后续处置工作。
+
+最复杂的问题往往是我们首次遇到的，已有的模式很难解释它们。由人来解决这类问题通常最合适，在可预见的未来也很可能如此。本书已经展示了 SRE 在生产系统管理和事件响应之外的许多工作，这些工作同样离不开人的判断。
 
 <!-- English original
 <a id="sec-2"></a>
@@ -74,7 +78,7 @@ Second, we fully expect that humans will remain involved in the practice of SRE 
 Transitions involve transformations of many kinds, from process to platform to culture. We are hitting a major inflection point in SRE, and we need to rethink how we scale production while also striving to keep things simple. From abstracting away complexity to embracing agentic workflows, we are focused on making reliability the easy and default choice for our teams.
 -->
 
-过渡涉及从过程到平台到文化的多种转变。我们正进入 SRE 中一个重大漏洞，我们需要重新考虑我们如何扩大生产规模，同时努力使事情简单化。从抽象的复杂到接受代理工作流程，我们侧重于使可靠性成为我们团队的简单和默认的选择。
+转型涉及流程、平台和文化的多方面变革。SRE 正处在一个重要转折点。我们需要重新思考如何扩大生产系统的规模，同时尽量降低复杂度。无论是通过抽象隐藏复杂细节，还是采用智能体工作流，目标都是让团队轻松采用可靠的做法，并把这些做法设为默认选项。
 
 <!-- English original
 <a id="sec-3"></a>
@@ -92,19 +96,23 @@ Transitions involve transformations of many kinds, from process to platform to c
 The desire to “shift left” elements<a id="ref-id2954"></a> of the product lifecycle has generated considerable discussion and led to many valuable outcomes. Shifting left ensures that domains such as quality, reliability, and security are addressed earlier in the product lifecycle, where issues can be resolved faster and at lower cost. That said, shifting left can also add considerable complexity and cognitive load to software development teams, which must now be experts not only in software development but also in quality, reliability, and security. This quickly becomes intractable even at small scale, and more so at the scale of large software companies.
 -->
 
-产品生命周期中“左转”要素<a id="ref-id2954"></a>的愿望引起了大量讨论，并导致许多宝贵成果。左移确保了质量、可靠性和安全性等领域在产品生命周期中更早地得到解决，在这些生命周期中，问题可以更快和更低的成本得到解决。尽管如此，左移也可以给软件开发团队增加相当的复杂性和认知负荷，而软件开发团队现在必须不仅在软件开发方面，而且在质量、可靠性和安全方面成为专家。这一点很快就变得难以解决，即使是在小规模上，在大型软件公司的规模上更是如此。
+把产品生命周期中的一些工作「左移」<a id="ref-id2954"></a>，引发了广泛讨论，也带来了许多有价值的成果。左移意味着在产品生命周期的更早阶段处理质量、可靠性和安全性问题，这时解决问题通常更快、成本也更低。
+
+左移也可能给软件开发团队增加不少复杂度和认知负担。开发团队既要精通软件开发，也要熟悉质量、可靠性和安全等领域。这种负担即使在小规模团队中也很快就难以承受，在大型软件公司尤为突出。
 
 <!-- English original
 This is why we have<a id="ref-id2955"></a> invested in platforms that allow us to “shift down” rather than “shift left” (see [“Platform Engineering”](18-Platform-Engineering-in-SRE.md#ref-ch18_platform_engineering) and Richard Seroter’s blog post on [shifting down](https://oreil.ly/_vByy)). Shifting down focuses on offloading these infrastructure and operational burdens onto the underlying platform. Instead of requiring developers to be full-stack experts who manage everything from Kubernetes configurations to network policies, organizations are encouraged to build or use platforms that abstract these complexities away, allowing developers to focus primarily on writing application code.
 -->
 
-也因此我们投入了<a id="ref-id2955"></a>平台，允许我们“转向”而非“左转”（见[“平台工程”](18-platform-engineering-in-sre.md#ref-ch18_platform_engineering)和 Richard Seroter 在[向下移动](https://oreil.ly/_vByy)上的博客文章）。向下转移的重点是将这些基础设施和业务负担卸到平台上。与其要求开发人员成为管理从 Kubernetes 配置到网络政策的一切的全存储专家，不如鼓励组织建立或使用将这些复杂性抽象化的平台，让开发人员主要专注于写应用程序代码。
+为此，我们投入资源建设平台<a id="ref-id2955"></a>，把这些工作「下移」到平台层（参见[平台工程](18-platform-engineering-in-sre.md#ref-ch18_platform_engineering)和 Richard Seroter 关于[下移](https://oreil.ly/_vByy)的文章）。下移的重点是让底层平台承担基础设施和运维工作。组织可以建设或采用能够封装复杂细节的平台，由平台处理 Kubernetes 配置、网络策略等事项，让开发人员专注于编写应用代码。
 
 <!-- English original
 At its core, this strategy leverages managed services and opinionated frameworks that have best practices baked in by default. Converging on common runtime frameworks and platforms for rollouts, observability, and capacity management means the platform can handle the heavy lifting of scaling, availability, and compliance. By treating platforms as internal products that support engineers rather than new concepts they must master, we foster a more sustainable and innovative engineering culture while also making compliance with our production principles the easy choice (see [“Google’s Principles for Reliability and Resilience”](17-Designing-for-Resilience.md#ref-ch17_google_s_principles_for_reliability_and_resilience)).
 -->
 
-该战略的核心是利用管理好的服务和有意见的框架，这些框架在默认情况下积累了最佳做法。汇合在通用运行时间框架和平台上展开，可观测性，能力管理意味着平台可以处理规模的举重，可用性，以及遵守。通过将平台视为支持工程师而不是他们必须掌握的新概念的内部产品，我们培养一种更可持续和创新的工程文化，同时使遵守我们的生产原则成为容易的选择（见[" Google 可靠性原则韧性 "](17-designing-for-resilience.md#ref-ch17_google_s_principles_for_reliability_and_resilience)）。
+这种做法的核心是采用托管服务和内置最佳实践的框架。统一运行时框架、发布工具、可观测性工具和容量管理平台后，平台就可以承担扩缩容、保障可用性和满足合规要求等繁重任务。
+
+我们把平台当作服务工程师的内部产品，尽量减少使用者需要掌握的新概念。这样既能培养更可持续、更鼓励创新的工程文化，也能让团队更容易遵循我们的生产环境准则。参见 [Google 的可靠性与韧性原则](17-designing-for-resilience.md#ref-ch17_google_s_principles_for_reliability_and_resilience)。
 
 <!-- English original
 <a id="sec-4"></a>
@@ -122,31 +130,35 @@ At its core, this strategy leverages managed services and opinionated frameworks
 Traditionally, SRE has focused <a id="ref-id2956"></a>on availability as a key reliability indicator, forming the basis for many SLIs and SLOs. This hasn’t always been the best approach, because availability is a trailing indicator of reliability: it is impacted when something goes wrong and the system is not available. However, the availability of a system is a manifestation of the inherent risk in the system and its dependencies. If we can identify that risk, we can start to understand the *leading* indicators of reliability rather than relying on the trailing ones.
 -->
 
-传统上，SRE 重点<a id="ref-id2956"></a>打开可用性作为一项关键可靠性指标，构成许多条约机构的基础。SLI 财务报告和已审计财务报表 SLO。也并非是最佳方法，因为可用性是可靠性的次要指标：当事情出错且系统无法使用时，然而，一个系统的可用性是系统内固有风险及其依赖性的体现。如果我们能够识别这种风险，我们就可以开始理解*领导*可靠性指标，而不是依赖后继指标。
+SRE 历来将可用性<a id="ref-id2956"></a>视为衡量可靠性的关键指标。许多服务等级指标（SLI）和服务等级目标（SLO）都以可用性为基础。这个做法有其局限。可用性是可靠性的滞后指标，系统出故障并变得不可用时，可用性才会下降。
+
+系统的可用性反映了系统本身及其依赖项的固有风险。如果能识别这些风险，我们就能找到可靠性的*先行指标*，在故障发生前了解可靠性面临的风险。
 
 <!-- English original
 Identifying risks can be done in a number of ways. For example, in the spirit of the continuous improvement culture of SRE, every incident—and every near miss—contains lessons that can alert us to risks in our systems. A good postmortem does not just identify the action items required to detect, mitigate, and prevent similar incidents in the future. A good postmortem should also include a catalog of the risks discovered.
 -->
 
-确定风险可以采取若干方式。例如，本着持续改善 SRE 文化的精神，每一起事件——以及每一次几乎失手——都包含着告警我们系统的风险。一个好事后复盘并不仅仅确定未来发现，缓解，防止类似事件所需的行动项目。善事后复盘还应包括一份已发现风险的目录。
+识别风险有多种方法。按照 SRE 持续改进的理念，每起事件和每次险些酿成故障的情况，都能帮助我们发现系统中的风险。一份好的事后复盘应明确今后发现类似事件、缓解影响和防止事件重演所需的行动项，还应列出这次发现的风险。
 
 <!-- English original
 There are also proactive ways to identify risk. [Chapter 12](12-Safety-Engineering-for-SRE-with-STPA-and-CAST.md#ref-ch12) discusses STPA as a means for identifying systemic risks, and we expect application of this and similar methods to increase in the future. AI has the potential to identify risk through inspection of both design and architecture documents and source code, and we are seeing encouraging early results from this approach.
 -->
 
-也有主动确定风险的方法。[第 12 章](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-ch12) 讨论 STPA 作为识别系统性风险的手段，我们期望今后会更多地采用这一方法及类似方法。AI 有可能通过检查设计和建筑文件及源代码来识别风险，我们正看到这一方法的早期成果令人鼓舞。
+我们也可以主动识别风险。[第 12 章](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-ch12)介绍了如何用系统理论过程分析（STPA）识别系统性风险。我们预计，未来会有更多团队采用这类方法。AI 也有望通过审阅设计文档、架构文档和源代码来识别风险，初步结果令人鼓舞。
 
 <!-- English original
 Once risks have been identified, they need to be cataloged and stored. We created a taxonomy, inspired by the [Software Engineering Institute’s taxonomy-based risk identification and approach](https://oreil.ly/5-86j), to classify them. Once we have a common classification scheme and a repository of risks, we can begin the process of systematically reducing them. The taxonomy is valuable in this context because it allows us to map impactful incidents to common categories, revealing recurring patterns and opportunities for improvement. For example, an analysis of this sort led us to conclude that many incidents were due to improper responses to overload, which encouraged us to build overload protections into our core RPC systems. This response to a widespread systemic risk made all Google systems better by default.
 -->
 
-一旦查明风险，就需要加以编目和储存。我们创建了一个分类学，灵感来自[软件工程 研究所基于分类的风险识别和方法](https://oreil.ly/5-86j)，来分类它们。一旦我们有一个共同的分类办法和一个风险存放处，我们就能够开始系统地减少这些风险的进程。在这方面，分类法很有价值，因为它使我们能够将影响深远的事件划入共同的类别，揭示出反复出现的模式和改进的机会。例如，对这种类型的分析使我们得出结论，许多事件是由于对超载反应不当，这鼓励我们把超载防护措施建在核心系统 RPC。这种应对广泛系统性风险的对策使所有 Google 系统默认都更好。
+识别风险后，我们需要把它们分类并记录下来。我们参考[软件工程研究所基于分类法的风险识别方法](https://oreil.ly/5-86j)，制定了一套风险分类体系。有了统一的分类标准和风险库，我们就能着手系统地降低风险。把影响较大的事件归入相应类别，可以看出反复出现的问题，并找到改进机会。
+
+例如，一次这样的分析发现，许多事件源于系统对过载处理不当。为此，我们把过载防护机制内置到核心远程过程调用（RPC）系统中。这项改动解决了一类广泛存在的系统性风险，让所有 Google 系统默认都能受益。
 
 <!-- English original
 While identification and mitigation of common risks are largely manual processes today, AI will greatly accelerate both of them in the future.
 -->
 
-虽然目前确定和减轻共同风险主要是人工操作的过程，AI 今后将大大加快这两种过程。
+目前，识别常见风险和缓解其影响主要靠人工。未来，AI 将大幅加快这两项工作。
 
 <!-- English original
 <a id="sec-5"></a>
@@ -164,73 +176,77 @@ While identification and mitigation of common risks are largely manual processes
 It is difficult to overstate <a id="ref-ai_sreevolv"></a>the impact that AI is already having on the practice of SRE. [Chapter 21](21-How-AI-Supports-SRE.md#ref-ch21) discussed some of the ways we are employing AI to elevate our practice across the hierarchy of production health. No other development is likely to have more impact than the introduction of AI agents into our production environments and the shift to agentic production.
 -->
 
-AI 对 SRE 实践的影响很难过分强调<a id="ref-ai_sreevolv"></a>。[第 21 章](21-how-ai-supports-sre.md#ref-ch21) 讨论了我们采用的一些方法 AI，以提升我们的做法，跨越生产卫生的等级。没有任何其他发展可能比在我们生产环境中引入 AI 剂和转向智能体生产产生更大的影响。
+AI 已经深刻改变了 SRE 实践<a id="ref-ai_sreevolv"></a>。[第 21 章](21-how-ai-supports-sre.md#ref-ch21)介绍了我们如何用 AI 改进生产系统健康度各层面的工作。其中，最可能带来深远影响的是把 AI 智能体引入生产环境，逐步转向由智能体参与的生产运维。
 
 <!-- English original
 Over the last year, we have witnessed a profound transition from dialog-based interactions with LLMs to agents. Agentic workflows have already transformed the software development process, and they will transform production management just as quickly. We are transitioning from a human-centric to a human-supervised model. It’s not inconceivable that orders of magnitude more code will be created, resulting in orders of magnitude more production changes. To scale tools and processes to this new reality, we need to rethink everything, with agents at the center.
 -->
 
-去年，我们看到从对话互动大语言模型到智能体的深刻转变。智能体工作流程已经改变了软件开发过程，它们也会同样迅速地改变生产管理。我们正在从以人为中心的模式向以人为监督的模式过渡。数量级的代码会增加，导致数量级的产量变化，为了把工具和进程扩大为这一新的现实，我们需要重新思考一切，以智能体为中心。
+过去一年，我们见证了从与大语言模型（LLM）对话到使用智能体的深刻转变。智能体工作流已经改变了软件开发流程，也会同样迅速地改变生产运维。我们正从以人工操作为主转向由人监督。
+
+未来，生成的代码量可能增长几个数量级，生产变更的数量也可能随之增长几个数量级。为了让工具和流程跟上这个规模，我们需要围绕智能体重新设计工作方式。
 
 <!-- English original
 All this change marks an inflection point for SRE. To channel Marshall Goldsmith, “What got us here won’t get us there.”<sup><a id="ref-id2957-marker"></a>[1](#ref-id2957)</sup> What will? Well, to start:
 -->
 
-所有这些变化都标志着 SRE 的插座点。”用马歇尔·戈德史密斯的话说，“什么让我们来到这里，我们不会在那里。” <sup><a id="ref-id2957-marker"></a>[1](#ref-id2957)</sup>什么会？开始吧：
+这些变化标志着 SRE 来到了一个转折点。借用马歇尔·戈德史密斯的话，「带我们走到今天的做法，无法带我们走到下一站。」<sup><a id="ref-id2957-marker"></a>[1](#ref-id2957)</sup> 接下来，可以从以下几方面着手。
 
 <!-- English original
 **New solutions for release volume and velocity**
 -->
 
-**释放量和速度的新解决方案**
+**应对更大的发布量和更快的发布节奏**
 
 <!-- English original
 In the face of dramatic increases in the volume of code being produced, a key question emerges: how will we get all that code into production? If we adhere to our current release processes and velocity, the number of changes in each release will explode, increasing the risk of each release and making it more difficult to identify root causes and perform rollbacks. We must develop new, massively pipelined ways to release many smaller changes, which is a challenge at Google’s scale.
 -->
 
-面对正在生产的代码数量剧增，出现了一个关键问题：我们如何把这些代码都投入生产？如果我们坚持目前的释放过程和速度，每次释放的改变次数就会爆炸，增加每次释放的风险，并使得识别根本原因和履行回滚更加困难。我们必须开发新的、大规模、有条不紊的方式，释放许多较小的变化，这是 Google 规模的挑战。
+代码量大幅增长，带来了一个关键问题。我们怎么把这些代码部署到生产环境？如果沿用现有发布流程和节奏，每次发布包含的变更就会激增。这会增加单次发布的风险，也让排查根本原因和执行回滚变得更困难。我们需要建立能够大规模运行的发布流水线，将众多变更拆成更小的批次发布。在 Google 的规模下，这并不容易。
 
 <!-- English original
 **Larger service landscape**
 -->
 
-**更大的服务环境**
+**服务体系进一步扩大**
 
 <!-- English original
 Agentic software development promises not just that dramatically more code will be produced, but also that dramatically more systems will populate the overall service landscape. As the number of systems grows, so does the complexity of dependency management. AI also makes creating new tools far easier, meaning many teams will build tools to address their specific use cases. The resulting proliferation and potential for duplication will present a significant obstacle to SRE’s goal of standardization. Innovation in dependency management, tool tracking, and standardization will be required to manage this increased complexity.
 -->
 
-智能体辅助的软件开发不仅保证将产生大量代码，而且保证将大量使用更多的系统来覆盖整个服务环境。随着系统数量的增加，抚养管理的复杂性也随之增加。AI 也使得创造新工具变得更容易，这意味着许多团队会建立工具来解决他们的具体使用案例。由此产生的扩散和重复的可能性将严重阻碍 SRE 标准化的目标。管理这种日益复杂的情况需要依赖管理、工具跟踪和标准化方面的创新。
+智能体辅助的软件开发有望大幅增加代码产出，整个服务体系也将容纳更多系统。系统越多，依赖管理就越复杂。AI 也让创建新工具容易得多，许多团队会据此开发满足自身需求的工具。工具大量增加，还可能出现重复建设，这会给 SRE 推动标准化带来很大阻力。要应对这些复杂性，我们需要改进依赖管理、工具登记和跟踪，并探索新的标准化方法。
 
 <!-- English original
 **From specialist to generalist**
 -->
 
-**从专家到通论家**
+**从专精某一领域到具备全局架构视角**
 
 <!-- English original
 While an SRE superpower is to see across product and systems boundaries when solving issues or architecting reliability, SREs remain specialized in certain domains. Specialization is required due to the scale and complexity of some of the domains, especially at the lower layers of our infrastructure. As we shift to agentic production, SREs will have less direct knowledge of the systems being deployed, but their more general understanding of the principles of reliability will enable them to direct agents toward those goals.
 -->
 
-SRE 超级大国在解决问题或设计可靠性时，要看到产品和系统界限的交叉，但 SRE 仍然在某些领域具有专门性。由于一些领域的规模和复杂性，特别是在我国基础设施的低层，需要专门化。随着我们转向智能体生产，SRE 对所部署的系统将不太直接了解，但是，它们对于可靠性原则的更普遍理解将使它们能引导智能体朝这些目标迈进。
+站点可靠性工程师的一项长处，是能跨越产品和系统的边界解决问题，并从全局设计可靠性。实际工作中，他们仍会专攻某些领域。部分领域规模庞大、技术复杂，尤其是底层基础设施，因此需要专门的技术积累。随着智能体更多地参与生产运维，工程师对正在部署的具体系统会少一些直接了解。凭借对可靠性原则的广泛理解，他们仍能指导智能体实现可靠性目标。
 
 <!-- English original
 SRE has a long history of innovation to change the practice of reliability engineering. In fact, the first edition of this book made it clear that a key responsibility for an SRE is to “automate themselves out of a job”—to apply technology and automation to eliminate manual and repetitive parts of our work. In a world where AI has the potential to transform the employment landscape across many industries, this mantra has broader implications.
 -->
 
-SRE 具有改变可靠性工程实践的悠久创新历史。事实上，这本书的第一版明确指出，SRE 的关键责任是“自动离开工作”——应用技术和自动化来消除我们工作中的手工和重复部分。在 AI 有可能改变许多行业就业环境的世界中，这种口号具有更广泛的影响。
+SRE 长期以来都在通过创新改进可靠性工程实践。本书第一版就明确指出，站点可靠性工程师的一项重要职责是「用自动化让自己失业」。这句话的意思是用技术和自动化消除工作中需要手动完成的重复任务。如今，AI 可能改变许多行业的就业格局，这句口号也有了更广泛的含义。
 
 <!-- English original
 We choose to take a view of the future that is based on abundance. As Demis Hassabis, CEO of Google DeepMind, recently stated: “Assuming we steward AGI safely and responsibly into the world, and we are trying to play our part in that, then we should enter an era of radical abundance. It would bring incredible productivity and prosperity for society and, perhaps for the first time in human history, we wouldn’t view things in the world as zero-sum.”<sup><a id="ref-id2958-marker"></a>[2](#ref-id2958)</sup>
 -->
 
-我们选择以丰硕为基础看待未来。正如 Google DeepMind 的 CEO 的 Demis Hassabis 最近指出：“假设我们安全、负责任地管理 AGI 进入世界，我们正努力在这方面发挥作用，那么，我们应当进入一个富饶的时代。它将给社会带来令人难以置信的生产力和繁荣，也许我们人类历史上第一次不会把世界的事情视为零和。<sup><a id="ref-id2958-marker"></a>[2](#ref-id2958)</sup>
+我们选择从资源和机会将更加充裕的角度看待未来。Google DeepMind 首席执行官德米斯·哈萨比斯（Demis Hassabis）最近说过，「如果我们能以安全、负责任的方式让通用人工智能（AGI）进入社会，而我们正在为此尽一份力，那么我们有望迎来一个前所未有的丰裕时代。它将为社会带来惊人的生产力和繁荣。也许，人类将第一次不再把世界上的事情看成零和博弈。」<sup><a id="ref-id2958-marker"></a>[2](#ref-id2958)</sup>
 
 <!-- English original
 So while it is important to consider the impact AI might have on SRE, and on society more generally, we choose to lean into a future of abundance. Rather than SREs automating themselves out of jobs, we believe that we will be automating ourselves *into* jobs. The SRE role will look different in the future, much as the role today looks different than it did when the first edition of this book came out. Still, many of the traits of a great SRE remain the same: strong curiosity, broad technical expertise, and great judgment. The future will include less toil, less on-call, and more autonomy. But what is really exciting is that the future of SRE will allow us to spend much more time on what SRE does best: reliability <a id="ref-id2959"></a>engineering at scale, enabling reliability by default, ensuring that our systems “just work.”
 -->
 
-因此，尽管考虑 AI 可能对 SRE 产生的影响很重要，而且更广泛地说，我们选择了走向富足的未来。与其 SRE 自动地离开工作，我们相信我们将自动地完成*输入*工作。SRE 角色将来会显得不同，与本书第一版上映时相比，今天的角色看起来也不同。尽管如此，一个伟大的 SRE 的许多特征依然不变：强烈的好奇心，广泛的技术专长，以及伟大的判断力。未来将包含更少琐务，更少值班，以及更多的自主。但真正令人兴奋的是，SRE 的未来将让我们花更多的时间来研究 SRE 最能做的：可靠性<a id="ref-id2959"></a>工程的规模，使可靠性在默认情况下得以实现，确保我们的系统“公正运作 ”。
+我们需要认真考虑 AI 可能对 SRE 乃至整个社会产生的影响。与此同时，我们也愿意迎接一个更加丰裕的未来。我们相信，自动化会让站点可靠性工程师腾出手来，*承担新的工作*。这个岗位的职责会继续变化，就像今天的职责已经和本书第一版问世时不同一样。优秀的站点可靠性工程师依然需要旺盛的好奇心、广博的技术知识和出色的判断力。
+
+未来，工程师要处理的琐碎事务和承担的值班工作都会减少，工作中的自主空间也会更大。最令人期待的是，我们将有更多时间专注于 SRE 最擅长的工作<a id="ref-id2959"></a>。我们可以在大规模环境中开展可靠性工程，把可靠性内建到系统中，让系统默认就能可靠运行。
 
 <!-- English original
 ## Notes
@@ -244,7 +260,7 @@ So while it is important to consider the impact AI might have on SRE, and on soc
 -->
 
 <a id="ref-id2957"></a>
-<sup>[1](#ref-id2957-marker)</sup> 马歇尔·戈德史密斯和马克·雷特，*是什么让你到这儿来却无法到达那里：成功的人是如何变得更加成功的* （哈切特书社，2007 年）。
+<sup>[1](#ref-id2957-marker)</sup> 马歇尔·戈德史密斯（Marshall Goldsmith）、马克·赖特（Mark Reiter），*What Got You Here Won’t Get You There: How Successful People Become Even More Successful*（Hachette Books，2007 年）。
 
 <!-- English original
 <a id="ref-id2958"></a>
@@ -252,7 +268,7 @@ So while it is important to consider the impact AI might have on SRE, and on soc
 -->
 
 <a id="ref-id2958"></a>
-<sup>[2](#ref-id2958-marker)</sup> 史蒂夫·罗斯，[“Demis Hassabis on Our AI Future：它将会比工业革命大 10 倍，](https://oreil.ly/GvLpf)，*卫报* （2025）。
+<sup>[2](#ref-id2958-marker)</sup> 史蒂夫·罗斯（Steve Rose），[《德米斯·哈萨比斯谈 AI 的未来——其影响将是工业革命的十倍，速度也可能快十倍》](https://oreil.ly/GvLpf)，《卫报》（2025 年）。
 
 <!-- English original
 ---
