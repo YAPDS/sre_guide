@@ -58,7 +58,7 @@ SRE 的含义随上下文变化。指学科时用“站点可靠性工程”，�
 | root cause analysis | | 根因分析 |
 | postmortem | | 事后复盘 |
 | blameless postmortem | | 无责复盘 |
-| toil | | 琐务 |
+| toil | | 琐碎事务 |
 | System-Theoretic Accident Model and Processes | STAMP | 系统理论事故模型与过程 |
 | System-Theoretic Process Analysis | STPA | 系统理论过程分析 |
 | Causal Analysis based on Systems Theory | CAST | 基于系统理论的因果分析 |
@@ -70,6 +70,7 @@ SRE 的含义随上下文变化。指学科时用“站点可靠性工程”，�
 | 英文原文 | 缩写 | 简体中文 |
 | --- | --- | --- |
 | production environment | | 生产环境 |
+| architectures | | 架构 | 
 | distributed system | | 分布式系统 |
 | data center | | 数据中心 |
 | software engineering | | 软件工程 |
@@ -90,8 +91,9 @@ SRE 的含义随上下文变化。指学科时用“站点可靠性工程”，�
 | blast radius | | 影响范围 |
 | availability | | 可用性 |
 | resilience | | 韧性 |
-| emergent reliability | | 涌现的可靠性 |
+| emergent reliability | | 系统整体可靠性 |
 | hedging | | 对冲请求 |
+| “roll forward” resolution strategies | | "前向滚动"修复 | 
 | replication | | 复制 |
 | snapshot | | 快照 |
 | data residency | | 数据驻留 |
@@ -100,6 +102,7 @@ SRE 的含义随上下文变化。指学科时用“站点可靠性工程”，�
 | Restore Window Objective | RWO | 恢复窗口目标 |
 | point-in-time recovery | | 按时间点恢复 |
 | full / incremental / differential backup | | 全量 / 增量 / 差异备份 |
+| architectural generalist | | 具备全局架构视角的工程师 |
 
 ## AI 与软件开发
 
@@ -107,8 +110,10 @@ SRE 的含义随上下文变化。指学科时用“站点可靠性工程”，�
 | --- | --- | --- |
 | artificial intelligence | AI | 人工智能 |
 | machine learning | ML | 机器学习 |
+| generative AI systems | | 生成式 AI 系统 |
 | large language model | LLM | 大语言模型 |
 | agent | | 智能体 |
+| agentic workflows| | 智能体工作流 |
 | agentic software development | | 智能体辅助的软件开发 |
 | model serving | | 模型服务 |
 | accelerator hardware fungibility | | 加速器硬件的可替代性 |
