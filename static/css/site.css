@@ -36,7 +36,7 @@ summary,button{cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
 button{background:none;border:0;padding:0}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-.shell{width:min(var(--shell-max,1140px),90%);margin-inline:auto}
+.shell{--shell-width:min(var(--shell-max,1140px),90%);width:var(--shell-width);margin-inline:auto}
 .reading-shell{--shell-max:1299px}
 .mast{position:sticky;top:0;background:var(--blue);color:var(--paper);border-bottom:1px solid var(--blue-dark);z-index:5}
 .bar,.brand,.dropdown summary,#search,.row,.actions,.query{display:flex;align-items:center}
@@ -92,7 +92,7 @@ dd{font-size:15px;margin:5px 0 18px}
 .tree .part{font-style:italic;color:var(--dim);font-size:.92em}
 .tree a[aria-current],.tree a:hover{background:var(--light);color:var(--blue);border-color:var(--blue);text-decoration:none}
 .tree a[aria-current]{font-weight:700}
-.reader{display:grid;grid-template-columns:255px minmax(0,1fr) 208px;gap:clamp(24px,4vw,48px);padding-bottom:68px}
+.reader{--toc-width:208px;display:grid;grid-template-columns:255px minmax(0,1fr) var(--toc-width);gap:clamp(24px,4vw,48px);padding-bottom:68px}
 .reader aside{position:sticky;top:var(--top);max-height:calc(100vh - var(--top));overflow:auto;align-self:start;scrollbar-width:thin;padding:32px 0;font-size:14px}
 #side{padding-right:16px;border-right:1px solid var(--edge)}
 .book-title{font-family:var(--serif);font-size:18px;font-weight:bold;display:block;margin-bottom:7px;color:var(--ink)}
@@ -154,6 +154,57 @@ article .katex .msupsub .vlist-t2 .mathit {
 .pager a{max-width:48%}
 .pager small{display:block;margin-bottom:4px}
 .pager [rel=next]{margin-left:auto;text-align:right}
+.review-comments{margin-top:36px;padding-top:22px;border-top:1px solid var(--edge)}
+.review-comments-heading{display:flex;align-items:center;gap:12px}
+.review-comments h2{font-size:22px}
+#comment-toggle{display:flex;align-items:center;gap:10px;padding:6px 0}
+#comment-toggle::before{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg)}
+#comment-toggle[aria-expanded=true]::before{transform:translateY(-2px) rotate(45deg)}
+.review-comments-github{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;color:var(--ink)}
+.review-comments-github:hover{background:var(--light);color:var(--blue)}
+#comment-thread{margin-top:14px}
+.comment-status:not([hidden]){display:flex;align-items:center;gap:8px;color:var(--dim);font-size:14px}
+.comment-spinner {
+  width:16px;
+  height:16px;
+  border:2px solid var(--edge);
+  border-top-color:var(--blue);
+  border-radius:50%;
+  animation:comment-spin .8s linear infinite;
+}
+@keyframes comment-spin{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){
+  .comment-spinner{animation:none}
+}
+.comment-jump {
+  position:fixed;
+  z-index:3;
+  left:calc((100% + var(--shell-width)) / 2 - var(--toc-width));
+  bottom:max(16px,env(safe-area-inset-bottom));
+  display:grid;
+  place-items:center;
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  color:var(--paper);
+  background:var(--blue);
+  box-shadow:0 4px 14px #17263833;
+}
+.comment-jump:hover{background:var(--blue-dark)}
+.comment-jump-tooltip {
+  position:absolute;
+  bottom:calc(100% + 8px);
+  left:50%;
+  transform:translateX(-50%);
+  display:none;
+  padding:4px 9px;
+  border-radius:5px;
+  background:var(--ink);
+  color:var(--paper);
+  font-size:13px;
+  white-space:nowrap;
+}
+.comment-jump:is(:hover,:focus-visible) .comment-jump-tooltip{display:block}
 dialog{width:min(620px,94%);padding:20px;color:var(--ink)}
 dialog::backdrop{background:#10263c80}
 .query{gap:12px}
@@ -213,6 +264,7 @@ dialog::backdrop{background:#10263c80}
 .reading-shell{--shell-max:1025px}
 .reader{grid-template-columns:240px minmax(0,1fr)}
 .toc{display:none}
+.comment-jump{left:auto;right:max(16px,env(safe-area-inset-right))}
 .bar{gap:20px}
 }
 @media(max-width:850px){
