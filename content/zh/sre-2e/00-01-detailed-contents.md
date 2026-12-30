@@ -1051,8 +1051,8 @@
 - [传统因果模型的局限](12-safety-engineering-for-sre-with-stpa-and-cast.md#sec-1)
 - [STAMP：适用于复杂系统的现代因果模型](12-safety-engineering-for-sre-with-stpa-and-cast.md#sec-2)
 - [STPA 和 CAST：基于 STAMP 的分析方法](12-safety-engineering-for-sre-with-stpa-and-cast.md#sec-3)
-  - [STPA：面向未来的危险分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#sec-4)
-  - [CAST：回溯事故分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#sec-5)
+  - [STPA：前瞻性危害分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#sec-4)
+  - [CAST：回顾性事故分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#sec-5)
 - [STPA：预判事件的方法](12-safety-engineering-for-sre-with-stpa-and-cast.md#sec-6)
   - [步骤 1：界定分析范围](12-safety-engineering-for-sre-with-stpa-and-cast.md#sec-7)
   - [步骤 2：建立系统模型](12-safety-engineering-for-sre-with-stpa-and-cast.md#sec-8)
@@ -1551,7 +1551,7 @@
 ## [V. Resilient Products and Emergent Reliability](17-00-Part-V-Resilient-Products-and-Emergent-Reliability.md)
 -->
 
-## [第五部分　产品韧性与涌现的可靠性](17-00-part-v-resilient-products-and-emergent-reliability.md)
+## [第五部分　产品韧性与可靠性的涌现](17-00-part-v-resilient-products-and-emergent-reliability.md)
 
 
 <!-- English original

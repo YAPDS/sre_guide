@@ -225,7 +225,7 @@
   - 排程器，[调度原语](20-how-sre-supports-ai.md#ref-acchrdw_schd) - [调度原语](20-how-sre-supports-ai.md#ref-id2816)
   - SLO- 符合条件的加速器，[加速器满足 SLO 要求意味着什么](20-how-sre-supports-ai.md#ref-id2792)
 - 访问控制，可观测性 数据，[访问控制](09-observability-and-monitoring.md#ref-id1754)
-- 事故分析，[STPA 和 CAST：基于 STAMP 的分析方法](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-accidanals) - [CAST：回溯事故分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1958)
+- 事故分析，[STPA 和 CAST：基于 STAMP 的分析方法](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-accidanals) - [CAST：回顾性事故分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1958)
 
   - CAST，优点，[为什么选择 CAST？](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-accana_cast_advant) - [为什么选择 CAST？](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id2005)
 - 事故因果关系模型，[运用 STPA 和 CAST 开展 SRE 安全工程](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1940)
@@ -801,7 +801,7 @@
   - 韧性, [关于韧性的四个概念](11-learning-from-incidents.md#ref-cas_resil)-[关于韧性的四个概念](11-learning-from-incidents.md#ref-id1923)
   - 瑞士奶酪模型，[瑞士奶酪模型](11-learning-from-incidents.md#ref-id1900)
 - 连锁失败，[避免级联故障](17-designing-for-resilience.md#ref-id2529)
-- CAST （基于系统理论的剖面分析），[CAST：回溯事故分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1956)，[将 STPA 用于地图数据更新审批流程](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1973)
+- CAST （基于系统理论的剖面分析），[CAST：回顾性事故分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1956)，[将 STPA 用于地图数据更新审批流程](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1973)
 
   - 优点，[为什么选择 CAST？](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-castadvant) - [为什么选择 CAST？](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id2004)
   - 与 SRE 方法相对应，[传统 SRE 方法与 STPA、CAST 的对比](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id2007)
@@ -812,10 +812,10 @@
   - 向一个组织介绍，示范方法，[采用 CAST：突破传统做法](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-cast_introrg_demonst) - [效率](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id2015)
   - 事后复盘, [CAST：一种新的复盘方法](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1983)
 - 因果关系，[STAMP：适用于复杂系统的现代因果模型](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-cslfact) - [STAMP：适用于复杂系统的现代因果模型](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1951)
-- 因果关系，危险分析，[步骤 4：构建因果场景](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1971)
+- 因果关系，危害分析，[步骤 4：构建因果场景](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1971)
 - 因果关系模型，[运用 STPA 和 CAST 开展 SRE 安全工程](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1941)
 
-  - 分析方法，[STPA 和 CAST：基于 STAMP 的分析方法](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-causmod_analysmeth) - [CAST：回溯事故分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1957)
+  - 分析方法，[STPA 和 CAST：基于 STAMP 的分析方法](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-causmod_analysmeth) - [CAST：回顾性事故分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1957)
   - 线性事件链，[传统因果模型的局限](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-causmod_lce) - [传统因果模型的局限](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1947)
   - STAMP, [STAMP：适用于复杂系统的现代因果模型](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-causmods_stmp)-[STAMP：适用于复杂系统的现代因果模型](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1954)
 - 集中式告警配置服务，[基于 SLO 自动配置告警](08-service-level-objectives.md#ref-cacs) - [基于 SLO 自动配置告警](08-service-level-objectives.md#ref-id1612)
@@ -921,7 +921,7 @@
 - Cook，Richard，[复杂系统如何失效](11-learning-from-incidents.md#ref-id1915)
 - 核心能力，SRE，[明确培训对象及其需求](05-sre-hiring-training-and-career-management.md#ref-id1347)
 - 基于成本的生态系统风险观点，[概率](17-designing-for-resilience.md#ref-id2452)
-- （a）成本效益、事故危害分析，[为什么选择 STPA？](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1996)
+- （a）成本效益、事件危害分析，[为什么选择 STPA？](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1996)
 - 组合，建设平台，[抽象与耦合](18-platform-engineering-in-sre.md#ref-id2631)
 - 临界，交通标记，[流量管理与标记](15-capacity-planning.md#ref-id2266)
 - 人群冲击，软件更新事件响应，[CrowdStrike 软件更新引发的 IT 服务中断](22-sre-in-diverse-environments.md#ref-id2950)
@@ -1351,8 +1351,8 @@
   - 事件响应, [应急模式](17-designing-for-resilience.md#ref-id2575)
   - 领导，[面向领导层](17-designing-for-resilience.md#ref-id2584)
   - 系统开发者，[面向系统开发人员](17-designing-for-resilience.md#ref-ememod_sysdev) - [面向系统开发人员](17-designing-for-resilience.md#ref-id2580)
-- 新兴属性，系统理论，[STAMP：适用于复杂系统的现代因果模型](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1950)
-- 即兴可靠性
+- 涌现属性，系统理论，[STAMP：适用于复杂系统的现代因果模型](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1950)
+- 涌现的可靠性
 
   - 业务流程的改变，[组织转型](21-how-ai-supports-sre.md#ref-emrgnt_bpc) - [组织转型](21-how-ai-supports-sre.md#ref-id2896)
   - 生产卫生等级，[SRE 的工作是什么？](01-introduction-modeling-what-we-do-and-why.md#ref-id1023)
@@ -1702,7 +1702,7 @@
   - 连续硬件资格，[持续验证硬件](20-how-sre-supports-ai.md#ref-id2790)
   - 可替换性，[加速器硬件的可替代性](20-how-sre-supports-ai.md#ref-hdwr_fng) - [加速器硬件的可替代性](20-how-sre-supports-ai.md#ref-id2810)
 - Hagreaves，Leah，[有效性](18-platform-engineering-in-sre.md#ref-id2659)
-- 危险分析，[STPA 和 CAST：基于 STAMP 的分析方法](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-hazanalys)
+- 危害分析，[STPA 和 CAST：基于 STAMP 的分析方法](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-hazanalys)
 
   - STPA, [STPA：预判事件的方法](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-hazana_stpa)-[成果与投资回报率](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1981)
 
@@ -1720,7 +1720,7 @@
     - 事件复杂，[管理事件的复杂性](21-how-ai-supports-sre.md#ref-hier_contprp_inccom) - [管理事件的复杂性](21-how-ai-supports-sre.md#ref-id2862)
     - 事件响应 目标，[缓解影响与根因分析](21-how-ai-supports-sre.md#ref-hier_contprp_incresgls) - [缓解影响与根因分析](21-how-ai-supports-sre.md#ref-id2868)
     - 学习，[从失败中学习](21-how-ai-supports-sre.md#ref-id2870)
-  - 即兴可靠性
+  - 涌现的可靠性
 
     - AI 运营商案例研究，[案例研究：AI Operator](21-how-ai-supports-sre.md#ref-hier_emerrel_aiop) - [案例研究：AI Operator](21-how-ai-supports-sre.md#ref-id2892)
     - 业务流程的改变，[组织转型](21-how-ai-supports-sre.md#ref-hier_emerrel_bpc) - [组织转型](21-how-ai-supports-sre.md#ref-id2895)
@@ -1768,7 +1768,7 @@
 - 水平 告警，[从静态阈值到智能告警](09-observability-and-monitoring.md#ref-id1660)
 - 水平监控数据 （HMD），[横向监控数据的集中管理](09-observability-and-monitoring.md#ref-hormondat) - [横向监控数据的集中管理](09-observability-and-monitoring.md#ref-id1747)
 - 生态系统风险的横向观点，[领导层的作用](17-designing-for-resilience.md#ref-id2451)
-- 人类行动，危险分析，[为什么选择 STPA？](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-humact_hazana)-[为什么选择 STPA？](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1998)
+- 人类行动，危害分析，[为什么选择 STPA？](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-humact_hazana)-[为什么选择 STPA？](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1998)
 - 混合环境和遗产环境，[混合环境与遗留环境中的 SRE 实践](22-sre-in-diverse-environments.md#ref-id2918)
 - 希鲁姆的法律，[隐式 SLO](08-service-level-objectives.md#ref-id1587)
 
@@ -2015,7 +2015,7 @@
 
   - AI 整合，[AI 基础设施的爆发式增长](03-trends-in-production.md#ref-infrst_integr) - [AI 基础设施的爆发式增长](03-trends-in-production.md#ref-id1212)
   - 以客户为中心的监控，[配套基础设施](09-observability-and-monitoring.md#ref-inf_ccmon) - [配套基础设施](09-observability-and-monitoring.md#ref-id1737)
-  - 即时可靠性，[涌现的可靠性](01-introduction-modeling-what-we-do-and-why.md#ref-id1064)
+  - [涌现的可靠性](01-introduction-modeling-what-we-do-and-why.md#ref-id1064)
   - Google 生产基础设施，[Google 的生产环境](03-trends-in-production.md#ref-infrs) - [Google 的生产环境](03-trends-in-production.md#ref-id1189)
   - SRE 接触范围，[基础设施型](07-sre-engagement-models.md#ref-id1473)
   - 测试，[测试基础设施与最佳实践](14-testing.md#ref-id2125)
@@ -2997,7 +2997,7 @@
 - 生产基础设施
 
   - AI 整合，[AI 基础设施的爆发式增长](03-trends-in-production.md#ref-prodinf_aiintgrt) - [AI 基础设施的爆发式增长](03-trends-in-production.md#ref-id1213)
-  - 即时可靠性，[涌现的可靠性](01-introduction-modeling-what-we-do-and-why.md#ref-id1065)
+  - [涌现的可靠性](01-introduction-modeling-what-we-do-and-why.md#ref-id1065)
 - 生产会议，[团队内部](04-the-cultural-context-of-sre.md#ref-id1224)，[整个 SRE 组织内部](04-the-cultural-context-of-sre.md#ref-id1228)
 
   - 会议分钟实例，[生产例会纪要示例](appendix-d-example-production-meeting-minutes.md#ref-prodmtg_mins) - [生产例会纪要示例](appendix-d-example-production-meeting-minutes.md#ref-id2965)
@@ -3985,7 +3985,7 @@
   - 数据复制配置，[决定是否使用复制时的考虑因素](16-data-management.md#ref-id2379)
   - 特性，[数据效率](16-data-management.md#ref-strgsys_ftrs) - [跨区域数据条带化](16-data-management.md#ref-id2362)
 - 存储计算分离，[基础设施的发展趋势](03-trends-in-production.md#ref-id1124)
-- STPA （系统-理论过程分析），[STPA：面向未来的危险分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-stpahaz) - [CAST：回溯事故分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1959)
+- STPA （系统-理论过程分析），[STPA：前瞻性危害分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-stpahaz) - [CAST：回顾性事故分析](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1959)
 
   - 优点，[为什么选择 STPA？](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-stpa_advant) - [为什么选择 STPA？](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id2003)
   - 构建因果假设，[步骤 4：构建因果场景](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1970)
@@ -4426,7 +4426,7 @@
 
 ## U
 
-- UCAs （不安全控制行动），危险分析，[步骤 3：识别不安全的控制行为](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1969)
+- UCAs （不安全控制行动），危害分析，[步骤 3：识别不安全的控制行为](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1969)
 - 不可诉 告警，计量，[衡量运维工作量](13-automation-and-tooling.md#ref-id2070)
 - 单位测试，[单元测试](14-testing.md#ref-id2105)
 - （b） 计划外无机容量需求，[需求预测](15-capacity-planning.md#ref-id2253)

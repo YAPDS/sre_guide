@@ -212,7 +212,7 @@ Reliability is baked into the product from day zero through AI-augmented design 
 The ultimate goal is a system that is reliable by default, where autonomy reduces the need for manual interventions.
 -->
 
-最终目标是一种默认可靠，自主性减少人工干预需要的系统。
+最终目标是让系统默认就能可靠运行，可以自主完成更多操作，从而减少人工干预。
 
 <!-- English original
 <a id="sec-4"></a>
@@ -1056,7 +1056,7 @@ Finally, as models improve, we are moving from reactive review to proactive expl
 The ultimate goal is to make production health inherent to all infrastructure, development, processes, and culture. Software becomes reliable by default.
 -->
 
-最终目标是使生产健康成为所有基础设施、发展、工艺和文化的固有内容。软件默认会变得可靠。
+最终目标是让基础设施、开发实践、流程和文化共同支撑生产系统的健康运行。这样，软件默认就能可靠运行。
 
 <!-- English original
 <a id="sec-23"></a>
@@ -1074,7 +1074,7 @@ The ultimate goal is to make production health inherent to all infrastructure, d
 Adopting AI in SRE is <a id="ref-hier_emerrel_auton"></a><a id="ref-emrgnt_auton"></a>not a binary switch; it is a structured journey from standard human-operated tooling to fully autonomous systems. To guide this evolution safely and effectively, we use a maturity model, as illustrated in [Table 21-1](#ref-ch21_table_01). This model helps achieve *emergent reliability*, where systems become more reliable by design, minimizing manual interventions. The levels are defined by the degree of automation across key operational functions: monitoring, investigation, approval, actuation, and self-directed operations.
 -->
 
-SRE 中的采用 AI 是<a id="ref-hier_emerrel_auton"></a> <a id="ref-emrgnt_auton"></a> 不是二进制开关；它是从标准的人操作工具到完全自主系统的有条理的旅程。为了安全有效地指导这一演化，我们使用成熟模式，如[表 21-1](#ref-ch21_table_01)所示。这个模型帮助实现*即兴可靠性*，其中系统通过设计变得更加可靠，尽量减少人工干预。级别是根据关键业务职能的自动化程度确定的：监控、调查、批准、激活和自导运行。
+在 SRE 中采用 AI 是一个循序渐进的过程。<a id="ref-hier_emerrel_auton"></a><a id="ref-emrgnt_auton"></a>团队从人工操作常规工具起步，逐步迈向系统完全自主运行。我们用[表 21-1](#ref-ch21_table_01)中的成熟度模型来规划这一过程，以便安全、有效地推进。这个模型有助于实现*涌现的可靠性*，让系统凭借自身设计变得更可靠，尽量减少人工干预。各等级按关键运维环节的自动化程度划分，涵盖监控、调查、审批、执行操作和自主运行。
 
 <!-- English original
 <a id="ref-ch21_table_01"></a>
@@ -1338,7 +1338,7 @@ AI 操作员的影响已经被感觉到，它正在转移值班工作的性质�
 Achieving emergent <a id="ref-hier_emerrel_bpc"></a><a id="ref-emrgnt_bpc"></a>reliability requires more than just new technology; it requires a fundamental shift in business processes, incentives, and culture. Every journey will be different, as these challenges are deeply rooted in the specifics of an organization. There is no specific framework or recipe that will work universally. To illustrate the magnitude of this challenge, we can look at how Google SRE has been evolving since the first edition of this book was published, and how AI is fundamentally reshaping the organization today while keeping it anchored to its original mission.
 -->
 
-实现新兴<a id="ref-hier_emerrel_bpc"></a> <a id="ref-emrgnt_bpc"></a> 可靠性不仅需要新技术，还需要在业务流程、激励和文化方面发生根本性的转变。每一个旅程都将不同，因为这些挑战深深地植根于一个组织的具体细节之中。没有任何具体框架或办法能够普遍发挥作用。为了说明这一挑战的严重性，我们可以看看 GoogleSRE 自这本书第一版出版以来是如何演变的，以及 AI 如何从根本上改变今天的组织，同时使其坚持其最初的使命。
+要实现<a id="ref-hier_emerrel_bpc"></a><a id="ref-emrgnt_bpc"></a>涌现的可靠性，除了采用新技术，还要从根本上改变业务流程、激励机制和组织文化。各组织遇到的挑战与自身情况密切相关，因此推进路径各不相同。很难有一套框架或做法能普遍适用。要理解这项变革的难度，可以看看第一版出版以来 Google SRE 的演变，以及 AI 如何在延续其原有使命的同时，从根本上改变这个组织。
 
 <!-- English original
 Since its inception in 2003, the SRE organization has continually reinvented itself to adjust to the growing scale and complexity of our systems. This evolution was driven by product needs: the early days of Search and Ads forged the premises of error budgets, Gmail introduced the requirement for stateful user data management, the explosion of YouTube pushed the boundaries of networking, and the launch of Google Cloud shifted us from managing internal infrastructure to user-facing B2B solutions.

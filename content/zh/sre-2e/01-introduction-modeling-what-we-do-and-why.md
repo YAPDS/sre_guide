@@ -448,7 +448,7 @@ Production <a id="ref-id1022"></a>health starts at the very beginning of the sof
 The ultimate<a id="ref-id1023"></a> aim is to make production health inherent to all infrastructure, development, processes, and culture. Software then becomes reliable by default, and the effort spent on the lower layers is greatly reduced.
 -->
 
-最终<a id="ref-id1023"></a>的目标是使生产健康成为所有基础设施、发展、工艺和文化的固有内容。软件随后默认变得可靠，而花费在下层的精力也大大降低。
+最终<a id="ref-id1023"></a>目标是让基础设施、开发实践、流程和文化共同支撑生产系统的健康运行。这样，软件默认就能可靠运行，团队在下层投入的精力也会大幅减少。
 
 <!-- English original
 The following sections <a id="ref-id1024"></a>discuss each layer in more detail, and many chapters of this book explore the specific topics that make up these layers.
@@ -804,7 +804,7 @@ Another important angle is to empower product developers to do the right thing. 
 Emergent reliability cannot be efficiently achieved in the scope of a single service or product in isolation. Rather, it often requires organizational transformation and collaboration to establish the culture, infrastructure, education, and best practices that enable reliability to flow effortlessly across the organization’s full product portfolio. For example, such a transformation could include establishing a platform engineering team, defining and enforcing organization-wide production policies, or setting up organization-wide training programs.
 -->
 
-单一服务或产品孤立地进行，不可能有效地实现紧迫的可靠性。相反，这往往需要组织变革和合作，以建立文化、基础设施、教育和最佳做法，使可靠性能够无劳地贯穿于本组织的全部产品组合。例如，这种转变可包括建立平台工程团队，确定和执行全组织的生产政策，或建立全组织的培训方案。
+单靠一个服务或产品独立改进，很难高效实现涌现的可靠性。通常需要组织变革和跨团队协作，共同建设可靠性文化、基础设施和培训体系，并推广最佳实践，才能让组织旗下的所有产品都能顺畅地用上这些能力。例如，可以组建平台工程团队，制定并落实全组织的生产环境规范，或开展面向整个组织的培训。
 
 <!-- English original
 <a id="sec-10"></a>

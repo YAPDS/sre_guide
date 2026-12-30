@@ -58,11 +58,14 @@ SRE 的含义随上下文变化。指学科时用“站点可靠性工程”，�
 | root cause | | 根本原因 |
 | root cause analysis | | 根因分析 |
 | postmortem | | 事后复盘 |
-| blameless postmortem | | 无责复盘 |
+| blameless postmortem | | 不指责的复盘 |
 | toil | | 琐碎事务 |
 | System-Theoretic Accident Model and Processes | STAMP | 系统理论事故模型与过程 |
 | System-Theoretic Process Analysis | STPA | 系统理论过程分析 |
 | Causal Analysis based on Systems Theory | CAST | 基于系统理论的因果分析 |
+| hazard analysis | | 危害分析 |
+| forward-looking hazard analysis | | 前瞻性危害分析 |
+| backward-looking accident analysis | | 回顾性事故分析 |
 | Swiss cheese model | | 瑞士奶酪模型 |
 | OODA loop | OODA | OODA 循环（观察、判断、决策、行动） |
 
@@ -92,7 +95,8 @@ SRE 的含义随上下文变化。指学科时用“站点可靠性工程”，�
 | blast radius | | 影响范围 |
 | availability | | 可用性 |
 | resilience | | 韧性 |
-| emergent reliability | | 系统整体可靠性 |
+| emergent reliability | | 涌现的可靠性 |
+| emergent property | | 涌现属性 |
 | hedging | | 对冲请求 |
 | “roll forward” resolution strategies | | "前向滚动"修复 | 
 | replication | | 复制 |
@@ -156,3 +160,9 @@ SRE 的含义随上下文变化。指学科时用“站点可靠性工程”，�
 | Fiat Cryptography | Fiat Cryptography |
 | BoringSSL | BoringSSL |
 | gShoe | gShoe |
+
+## 其他
+
+| 英文原文 | 缩写 | 简体中文 |
+| --- | --- | --- |
+| blameless culture | | 不指责的文化 |

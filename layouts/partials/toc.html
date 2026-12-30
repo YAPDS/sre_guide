@@ -1,11 +1,16 @@
-<ul>
+{{ define "page-toc-items" }}
   {{ range . }}
     {{ if .ID }}
-      <li><a href="#{{ .ID }}">{{ .Title | plainify | htmlUnescape }}</a>
-        {{ with .Headings }}{{ partial "toc.html" . }}{{ end }}
-      </li>
+      {{ if le .Level 3 }}
+        <li><a href="#{{ .ID }}">{{ .Title | plainify | htmlUnescape }}</a>
+          {{ if and (lt .Level 3) .Headings }}
+            <ul>{{ template "page-toc-items" .Headings }}</ul>
+          {{ end }}
+        </li>
+      {{ end }}
     {{ else }}
-      {{ with .Headings }}{{ partial "toc.html" . }}{{ end }}
+      {{ with .Headings }}{{ template "page-toc-items" . }}{{ end }}
     {{ end }}
   {{ end }}
-</ul>
+{{ end }}
+<ul>{{ template "page-toc-items" . }}</ul>

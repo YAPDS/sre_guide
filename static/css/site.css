@@ -125,7 +125,7 @@ article p:has(> img:last-child) + p:has(> :is(em, strong):first-child) {
   text-align:center;
   font-size:.8em;
 }
-article table{display:block;overflow-x:auto;border-collapse:collapse;font:400 15px/1.55 var(--sans)}
+article table{display:block;overflow-x:auto;border-collapse:collapse;font:400 15px/1.55 var(--serif)}
 th,td{padding:10px 13px;min-width:110px;border:1px solid var(--edge);text-align:left;vertical-align:top}
 th{font-weight:700}
 th,blockquote,pre,code{background:var(--tint)}
@@ -146,8 +146,7 @@ article .katex .msupsub .vlist-t2 .mathit {
     -webkit-text-stroke-width:0;
   }
 }
-.toc ul{padding:0;list-style:none}
-.toc ul ul{padding-left:13px;border-left:1px solid var(--edge)}
+.toc ul{padding:0;padding-inline-start:13px;border-inline-start:1px solid var(--edge);list-style:none}
 .toc a{display:block;color:var(--dim);padding:5px 0;line-height:1.4}
 .toc a.active{font-weight:600;color:var(--blue)}
 .pager{display:flex;justify-content:space-between;border-top:1px solid var(--edge);padding-top:24px;margin-top:48px;gap:20px}
@@ -301,8 +300,6 @@ dialog::backdrop{background:#10263c80}
 article{font-size:16px}
 article ul,article ol{padding-left:22px}
 }
-.toc>ul ul ul{display:none}
-
 article dt{font:700 1em/1.55 var(--serif);letter-spacing:normal;text-transform:none;color:inherit}
 article dd{font-size:inherit;margin:.5em 0 1.3em 1.2em}
 article dt p,article dd p:first-child{margin-top:0}
