@@ -69,7 +69,7 @@
       ]
     },
     {
-      "title": "第五部分　产品韧性与涌现的可靠性",
+      "title": "第五部分　产品韧性与可靠性的涌现",
       "part": "17-00-part-v-resilient-products-and-emergent-reliability",
       "pages": [
         "17-designing-for-resilience",

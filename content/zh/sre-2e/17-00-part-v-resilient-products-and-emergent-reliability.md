@@ -1,6 +1,6 @@
 {
-  "title": "第五部分　产品韧性与涌现的可靠性",
-  "heading": "第五部分　产品韧性与涌现的可靠性",
+  "title": "第五部分　产品韧性与可靠性的涌现",
+  "heading": "第五部分　产品韧性与可靠性的涌现",
   "weight": 28,
   "translationKey": "sre-2e/17-00-part-v-resilient-products-and-emergent-reliability",
   "original": false,
@@ -38,7 +38,7 @@ We begin with [Chapter 17, “Designing for Resilience”](17-Designing-for-Resi
 Building on these architectural principles, [Chapter 18, “Platform Engineering in SRE”](18-Platform-Engineering-in-SRE.md#ref-ch18), details how organizations can scale these best practices. Rather than relying on human gatekeepers, manual reviews, and written policies to ensure reliability, SRE teams build and maintain opinionated production platforms that act as a unified abstraction layer for infrastructure. By providing developers with golden paths—standardized workflows that come with integrated monitoring, safe deployment pipelines, and security guardrails baked in—platforms significantly reduce cognitive load and prevent engineers from reinventing the wheel. This chapter introduces the concept of moving complex reliability capabilities out of individual applications and instead embedding them directly into the shared platform. Ultimately, this approach leads to emergent reliability, ensuring that new systems are reliable, compliant, and secure by default, allowing the business to maximize feature velocity without sacrificing operational stability.
 -->
 
-以这些建筑原则为基础，[第 18 章《SRE 中的平台工程》](18-platform-engineering-in-sre.md#ref-ch18)，详细介绍各组织如何推广这些最佳做法。与其依靠人守门员，人工审查，以及确保可靠性的书面政策，SRE 团队建立和维护有意见的生产平台，作为基础设施的统一抽象层。向开发者提供金色路径——与综合监控相结合的标准化工作流程，安全部署管道，以及平台内烤制的安全护栏，大大减少认知负荷，防止工程师重塑车轮。本章引入了将复杂的可靠性能力从单个应用程序中移出，而是直接嵌入共享平台的概念。最终，这种方法导致出现新的可靠性，确保新系统可靠、合规和默认安全，使企业能够最大限度地提高特性速度，同时又不牺牲业务稳定。
+在这些架构原则的基础上，[第 18 章《SRE 中的平台工程》](18-platform-engineering-in-sre.md#ref-ch18)介绍如何在整个组织内推广这些最佳实践。SRE 团队构建并维护一套提供明确约定的生产平台，作为基础设施的统一抽象层，让可靠性逐步落实在平台里，减少对人工审批、手动审查和书面政策的依赖。平台为开发人员提供「黄金路径」，也就是内置监控、安全部署流水线和安全防护措施的标准工作流程。这能减轻开发人员的认知负担，也能避免各团队重复建设。本章介绍怎样把复杂的可靠性能力从各个应用移到共享平台。借助共享平台，新系统默认就能可靠运行，并且满足合规和安全要求。这正体现了涌现的可靠性，也让企业能在维持运维稳定的同时加快功能交付。
 
 <!-- English original
 In addition to the material in this part, Google’s SRE website, [*sre.google*](https://sre.google), offers a wealth of resources for building resilient products.

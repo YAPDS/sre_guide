@@ -9,7 +9,7 @@
   "following": "13-00-part-iv-infrastructure-design"
 }
 
-> **机器翻译**：本页为机器翻译初稿，部分内容已校订。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/22)
+> **机器翻译**：本页机器翻译已经人工审校。 [参与人工审校](https://github.com/YAPDS/sre_guide/issues/22)
 
 <!-- English original
 # Chapter 12. Safety Engineering for SRE with STPA and CAST
@@ -38,13 +38,13 @@ Traditional incident response focuses on fixing what broke. But what happens whe
 On one eventful day in 2019, if you went to Google Maps to search for places in Japan, you likely<a id="ref-pstmrt-shrtc"></a> couldn’t find them. As with other outages, SRE was paged and collaborated with product developers to mitigate the incident. We wrote a postmortem once the issue was resolved and Maps in Japan was back to normal. As postmortems go, this was a very good one. It was thoroughly researched and provided a clear and complete explanation of the underlying problems and the sequence of events that led up to the incident. The postmortem included some discussion of how human decision-making contributed to the incident, without blaming anyone. It identified and prioritized action items, and multiple engineering teams—including SRE—started projects to prevent this kind of problem from occurring again.
 -->
 
-2019 年的一天，如果你用 Google 地图搜索日本境内的地点，很可能<a id="ref-pstmrt-shrtc"></a>什么也找不到。和处理其他服务中断一样，SRE 团队收到值班告警后，与产品开发人员一起缓解了事件的影响。问题解决、日本的 Google 地图恢复正常后，我们撰写了事后复盘。这份复盘做得很好。调查很充分，清楚而完整地解释了底层问题和事件发生的经过，也讨论了人的决策如何影响事态，同时避免归咎于个人。团队列出了行动项并排定优先级，随后包括 SRE 在内的多个工程团队都启动了项目，以防止类似问题重演。
+2019 年的一天，如果你用 Google 地图搜索日本境内的地点，很可能<a id="ref-pstmrt-shrtc"></a>什么也找不到。和处理其他服务中断一样，SRE 团队收到值班告警后，与产品开发人员协作止血。问题解决、日本的 Google 地图恢复正常后，我们撰写了事后复盘。这份复盘做得很好。调查很充分，清楚而完整地解释了底层问题和事件发生的经过，也讨论了人的决策如何影响事态，同时避免归咎于个人。团队列出了行动项并排定优先级，随后包括 SRE 在内的多个工程团队都启动了项目，以防止类似问题重演。
 
 <!-- English original
 While we’re never happy when something like this happens, so far this sounds like a successful incident response and learning outcome for the organization. Still, a few people had lingering doubts. Despite the thorough postmortem, the SRE lead and the product development director responsible for the system didn’t feel the problems were well enough understood to prevent the same thing happening again. There was something intractable about the extremely complex decision making that led to the Google Maps incident, and they wanted to take a closer look. A particular concern was the way in which the incident occurred without any of the software breaking. There were no failures or errors anywhere in the system leading up to the incident. Beyond some process changes and a general push to develop better mitigations, the postmortem didn’t have much<a id="ref-id1939"></a> to recommend.
 -->
 
-这类事件当然令人遗憾，但到这里为止，组织似乎已妥善响应并从中吸取了教训。不过，仍有几个人心存疑虑。即使复盘相当详尽，负责该系统的 SRE 主管和产品开发总监仍觉得，团队对问题的理解还不足以防止它重演。导致这次事件的决策过程非常复杂，有些地方很难解释，他们希望进一步调查。尤其令他们在意的是，事发前没有任何软件失效，系统各处也没有报告故障或错误。除了调整几个流程、提出改进缓解措施的大致方向，复盘还能给出的<a id="ref-id1939"></a>具体建议很少。
+这类事件当然令人遗憾，但到这里为止，组织似乎已妥善响应并从中吸取了教训。不过，仍有几个人心存疑虑。即使复盘相当详尽，负责该系统的 SRE 主管和产品开发总监仍觉得，团队对问题的理解还不足以防止它重演。导致这次事件的决策过程非常复杂，有些地方很难解释，他们希望进一步调查。尤其令他们在意的是，事发前没有任何软件失效，系统各处也没有报告故障或错误。除了调整几个流程、笼统地建议改进止血措施，复盘还能给出的<a id="ref-id1939"></a>具体建议很少。
 
 <!-- English original
 This incident exposed the limits of traditional, reactive approaches such as postmortems, production readiness reviews, and unit and integration testing. These approaches are necessary, but they’re insufficient to anticipate complex software incidents. It would be easy to simply blame the humans involved for making mistakes, but we know that response is both weak and harmful. The limits <a id="ref-id1940"></a><a id="ref-id1941"></a>of reactive approaches have much to do with *accident causality models*, or *causality models* for short. A causality model is a set of beliefs about why accidents occur. As we’ll see later in this chapter, we used a new causality model to gain significant insights about the Google Maps incident in Japan, which led to important improvements in the system.
@@ -56,7 +56,7 @@ This incident exposed the limits of traditional, reactive approaches such as pos
 It’s helpful to note that in other industries, the term *accident* means “event resulting in a loss” and *incident* means “undesired state but no loss.” By contrast, the software industry frequently uses incident for the former and near miss for the latter. In this chapter, we use the software industry’s definition of incident.
 -->
 
-其他行业通常把「造成损失的事件」称为*事故*（accident），把「出现不期望的状态但没有损失」称为*事件*（incident）。软件行业通常分别称它们为「事件」和「未遂事件」。本章采用软件行业对「事件」的用法。
+其他行业通常把「造成损失的事件」称为*事故*（accident），把「出现了不希望发生的状态，但未造成损失」称为*事件*（incident）。软件行业通常分别称它们为「事件」和「未遂事件」。本章采用软件行业对「事件」的用法。
 
 <!-- English original
 <a id="sec-1"></a>
@@ -74,7 +74,7 @@ It’s helpful to note that in other industries, the term *accident* means “ev
 The causality model that <a id="ref-causmod_lce"></a><a id="ref-lcecausmod"></a>predominates in the software industry is the *linear chain of events*, a model that was first defined almost a hundred years ago. In this model, the cause of incidents is a sequence of component failures (events), with each event resulting in a subsequent event. In [Figure 12-1](#ref-ch12_fig01), a hypothetical production service incident is divided into a sequence of events meant to explain why the incident happened. [Figure 12-1](#ref-ch12_fig01) also shows measures for preventing each failure event, a strategy commonly known<a id="ref-id1942"></a> as *defense in depth*.
 -->
 
-软件行业常用的<a id="ref-causmod_lce"></a><a id="ref-lcecausmod"></a>因果模型是*线性事件链*，它最早在将近一百年前提出。按这一模型，事故源于一系列组件失效，每个事件都会引发下一个事件。[图 12-1](#ref-ch12_fig01)把一起假设的生产服务事件拆成一连串事件，用来解释它是怎么发生的。[图 12-1](#ref-ch12_fig01)还列出了防止各项失效发生的措施，这种策略通常称为<a id="ref-id1942"></a>*纵深防御*。
+软件行业常用的<a id="ref-causmod_lce"></a><a id="ref-lcecausmod"></a>因果模型是*线性事件链*，它最早在将近一百年前提出。按这一模型，事件源于一系列组件失效，每个事件都会引发下一个事件。[图 12-1](#ref-ch12_fig01)把一起假设的生产服务事件拆成一连串事件，用来解释它是怎么发生的。[图 12-1](#ref-ch12_fig01)还列出了防止各项失效发生的措施，这种策略通常称为<a id="ref-id1942"></a>*纵深防御*。
 
 <!-- English original
 <a id="ref-ch12_fig01"></a>
@@ -108,7 +108,7 @@ The first event in the causal chain is typically designated the *root cause*. Th
 >
 > *根本原因*<a id="ref-rcanasis"></a>是描述服务中断成因的常用术语。不过，[SRE 社区的一些成员更倾向用其他术语](https://oreil.ly/joB0O)，例如*促成因素*或*诱发因素*。他们认为「根本原因」容易产生误导，尤其是在它指单一原因时。
 >
-> 在复杂的分布式社会技术系统中，问题很少只有一个根本原因。多个因素往往共同造成不良后果。通常需要找出并处理所有相关因素，才能防止问题重演。找到第一个诱因便停止根因分析，会遗漏其他促成因素。更糟的是，有些组织很快就会把所谓的单一根本原因定为「人为失误」。<sup><a id="ref-id1944-marker"></a>[1](#ref-id1944)</sup> 站点可靠性工程师都知道，归咎于个人解决不了问题。
+> 在复杂的分布式社会技术系统中，问题很少只有一个根本原因，往往是多个因素共同造成不良后果。通常需要找出并处理所有相关因素，才能防止问题重演。找到第一个诱因便停止根因分析，会遗漏其他促成因素。更糟的是，有些组织很快就会把所谓的单一根本原因定为「人为失误」。<sup><a id="ref-id1944-marker"></a>[1](#ref-id1944)</sup> SRE 工程师都知道，归咎于个人解决不了问题。
 >
 > 经过充分讨论，本章仍沿用「根本原因」和「根因分析」，以减少读者理解新术语的负担。光改名无法解决组织文化上的问题。我们要强调，多种因素几乎总会共同促成一次事件，就像杂草往往有复杂的根系。本章还会说明，改变对事件成因的看法，可以让我们更深入地发现系统设计缺陷。
 
@@ -116,7 +116,7 @@ The first event in the causal chain is typically designated the *root cause*. Th
 When the assigned root cause for a chain of events involves a human’s actions (or lack of action), root cause analysis can be tricky. Even in a blameless culture, avoiding individual blame should not hinder us from understanding the reasons for individual actions. Our learning is not complete if we stop at “change containing a bug is submitted.” The effectiveness of our corrective actions is the true measure of our learning. Therefore, we should ask a more precise question: will a simple measure, like ensuring a test catches a specific bug, prevent similar future incidents?
 -->
 
-如果事件链上认定的根本原因涉及某人的作为或不作为，根因分析就可能比较棘手。无责文化要求避免归咎个人，也允许我们弄清个人采取某项行动的理由。仅仅指出「有人提交了含有缺陷的变更」，还不足以说明我们从中学到了什么。衡量学习成效，要看改进措施是否有效。一个更具体的问题是，让测试能捕获这一个缺陷，足以防止未来发生类似事件吗？
+如果认定的根本原因涉及某人做了什么或没做什么，根因分析就会比较棘手。在不指责的文化中，我们仍要弄清当事人为什么会那么做。只查到「有人提交了含有缺陷的变更」，分析还没有做完。复盘能学到多少，要看后续的改进措施是否有效。比如，让测试能检出这个缺陷，足以防止同类事件重演吗？
 
 <!-- English original
 The primary limitation of the chain of events model is its flawed assumption that a sequential order of events implies a causal relationship. In complex systems, eliminating a preceding event is not sufficient to prevent the subsequent event, as there may be other ways in which that event can happen. Additionally, while a timeline describes what happened, it fails to explain the *causal factors* behind the events. Causality in complex incidents is more nuanced than simply identifying which event came before another.
@@ -154,7 +154,7 @@ Analyses based on chain of events causality rarely ask these questions, because 
 We will now explore an alternative model for understanding why accidents or incidents occur.
 -->
 
-接下来，我们考察另一种理解事故或事件成因的模型。
+接下来，我们考察另一种理解如何导致事故或事件的模型。
 
 <!-- English original
 <a id="sec-2"></a>
@@ -178,13 +178,13 @@ As we’ve established, the chain of events causality model is insufficient to a
 The field of <a id="ref-id1949"></a>systems theory gained traction starting in the 1950s, when people realized that it was impossible to fully analyze the properties of increasingly complex systems by breaking them down into component parts. System properties that emerge from the interaction of many components, such as services, products, infrastructure, and the humans who interact with them in a software company, are often referred <a id="ref-id1950"></a>to as *emergent properties*. These properties can only be understood by analyzing the system as a whole, not the individual components. Importantly, *safety is an emergent property*. For example, given the specification for an API, it’s impossible to tell whether it is safe without understanding the system around the API and how the API will be used in that system. In other words, to truly anticipate the incidents that might occur with the API, you need to look at it in the context of the whole system.
 -->
 
-系统理论<a id="ref-id1949"></a>在 20 世纪 50 年代开始受到重视。当时人们逐渐发现，仅凭拆解和研究单个组件，无法充分解释日益复杂的系统所呈现的属性。在一家软件公司，服务、产品、基础设施以及与它们交互的人共同作用，由此形成的整体属性通常称为<a id="ref-id1950"></a>*涌现属性*。要理解这些属性，必须分析整个系统。重要的是，*安全性就是一种涌现属性*。例如，只看 API 规格，无法判断它是否安全。还要弄清它处于怎样的系统中，以及这个系统会怎样使用它。把 API 放回整个系统中考察，才能预判实际可能发生的事件。
+系统理论<a id="ref-id1949"></a>在 20 世纪 50 年代开始受到重视。当时人们逐渐发现，仅凭拆解和研究单个组件，无法充分解释日益复杂的系统所呈现的属性。在一家软件公司，服务、产品、基础设施以及与它们交互的人共同作用，由此形成的整体属性通常称为<a id="ref-id1950"></a>*涌现属性*。要理解这些属性，必须分析整个系统。重要的是，*安全性就是一种涌现属性*。例如，只看应用程序编程接口（API）的规格，无法判断接口是否安全。还要弄清它处于怎样的系统中，以及这个系统会怎样使用它。把 API 放回整个系统中考察，才能预判实际可能发生的事件。
 
 <!-- English original
 [*System-Theoretic Accident Model and Processes* (STAMP)](https://oreil.ly/QkYqB), is a <a id="ref-stampcausmod"></a><a id="ref-scausmod"></a><a id="ref-causmods_stmp"></a>modern causality model that attributes incidents not to a chain of events but to a system design that doesn’t safely constrain its components’ behaviors. In STAMP, an event results from multiple causal factors influencing a component’s behavior. A *causal factor* is an <a id="ref-cslfact"></a>element within the system’s design that can lead to unsafe behavior—either by humans or by automation—and possibly to an incident. STAMP fundamentally rejects the notion of a single root cause. Instead, it recognizes that incidents are rarely caused by a single human mistake or a single component failure. More often, they are caused by system design flaws that allow unsafe behaviors to emerge. Human and software errors are therefore symptoms, not causes, and preventing these requires a focus on the larger system in which people and software operate.
 -->
 
-[*系统理论事故模型与过程*（STAMP）](https://oreil.ly/QkYqB)是一种<a id="ref-stampcausmod"></a><a id="ref-scausmod"></a><a id="ref-causmods_stmp"></a>现代因果模型。它从系统设计入手，考察设计为何没能将各组成部分的行为约束在安全范围内。按 STAMP 的观点，一个事件是多个因果因素共同影响某个组成部分行为的结果。*因果因素*<a id="ref-cslfact"></a>指系统设计中可能使人或自动化系统采取不安全行为、进而引发事件的因素。STAMP 认为，单个人员的失误或单个组件的失效很少足以解释一次事件。更常见的情况是，系统设计存在缺陷，容许不安全行为出现。人的失误和软件错误因此是设计缺陷的表现。预防这类问题，要关注人与软件所处的整个系统。
+[*系统理论事故模型与过程*（STAMP）](https://oreil.ly/QkYqB)是一种<a id="ref-stampcausmod"></a><a id="ref-scausmod"></a><a id="ref-causmods_stmp"></a>现代因果模型。它从系统设计入手，考察设计为何没能将各组成部分的行为约束在安全范围内。按 STAMP 的观点，多个因果因素可能共同影响某个组成部分的行为，进而引发事件。*因果因素*<a id="ref-cslfact"></a>指系统设计中可能使人或自动化系统采取不安全行为、进而引发事件的因素。STAMP 认为，单个人员的失误或单个组件的失效很少足以解释一次事件。更常见的情况是，系统设计存在缺陷，容许不安全行为出现。人的失误和软件错误因此是设计缺陷的表现。预防这类问题，要关注人与软件所处的整个系统。
 
 <!-- English original
 [Figure 12-2](#ref-ch12_fig02) illustrates this with the hypothetical production service incident we introduced previously.
@@ -250,7 +250,7 @@ These causal factors explain why the decision<a id="ref-id1951"></a><a id="ref-i
 Now that we have a causality model that’s better suited for today’s complex software-based systems, we need methods for analyzing system safety based on this model. There are two approaches to<a id="ref-hazanalys"></a><a id="ref-accidanals"></a><a id="ref-causmod_analysmeth"></a> take here. *Hazard analysis* is forward-looking, focusing on trying to figure out all the ways an accident or incident can happen for a given system design. *Accident analysis* is backward-looking, aiming to figure out why an accident or incident occurred.
 -->
 
-有了适合复杂软件系统的因果模型，接下来需要用它来分析系统安全。有两种<a id="ref-hazanalys"></a><a id="ref-accidanals"></a><a id="ref-causmod_analysmeth"></a>分析方法。*危险分析*面向未来，考察特定设计可能通过哪些途径引发事故或事件。*事故分析*回顾过去，追查已经发生的事故或事件为何发生。
+有了适合复杂软件系统的因果模型，接下来就要用它来分析系统的安全性。有两种<a id="ref-hazanalys"></a><a id="ref-accidanals"></a><a id="ref-causmod_analysmeth"></a>分析方法。*前瞻性危害分析*考察在既定系统设计下，事故或事件可能怎样发生。*回顾性事故分析*追查已经发生的事故或事件为何发生。
 
 <!-- English original
 <a id="sec-4"></a>
@@ -262,13 +262,13 @@ Now that we have a causality model that’s better suited for today’s complex 
 ### STPA: Forward-Looking Hazard Analysis
 -->
 
-### STPA：面向未来的危险分析
+### STPA：前瞻性危害分析
 
 <!-- English original
 The forward-looking method <a id="ref-stpahaz"></a>based on STAMP is System-Theoretic Process Analysis (STPA). STPA is a top-down hazard analysis method that identifies systemic flaws, not just component failures. As defined by STAMP, the core idea is that accidents happen due to inadequate control over the way interactions occur in a complex system. Consider the hypothetical production service incident: there were many interactions between humans and software, and then internally between large software systems, that enabled the incident to occur. At each of those interaction points, the system design could have applied a constraint that prevented further damage. The key idea in STPA is that you can carefully study those interactions to identify and apply the proper constraints before anything bad happens.
 -->
 
-基于 STAMP 的前瞻性方法叫<a id="ref-stpahaz"></a>系统理论过程分析（STPA）。它自顶向下开展危险分析，范围涵盖组件失效，以及更广泛的系统性缺陷。按 STAMP 的观点，复杂系统之所以发生事故，是因为系统没有充分约束各部分的交互方式。以假设的生产服务事件为例，人与软件之间、大型软件系统之间的多次交互都为事件发生创造了条件。设计者可以在其中任何一个交互点施加约束，避免危害扩大。STPA 的核心思想是，仔细研究这些交互，事先找出并实施适当的约束。
+基于 STAMP 的前瞻性危害分析方法叫<a id="ref-stpahaz"></a>系统理论过程分析（STPA）。它采用自顶向下的方法识别危害，既考察组件失效，也关注更广泛的系统性缺陷。按 STAMP 的观点，复杂系统之所以发生事故，是因为系统没有充分约束各部分的交互方式。以假设的生产服务事件为例，人与软件之间、大型软件系统之间的多次交互都为事件发生创造了条件。设计者可以在其中任何一个交互点施加约束，限制危害。STPA 的核心是仔细研究这些交互，让团队能事先找出并落实适当的约束。
 
 <!-- English original
 As a proactive method for assessing system safety, STPA is unique in that you can run it when all you have is a design on paper. A robust system design prevents an unacceptable outcome even if the engineers try to submit code containing a bug.
@@ -286,7 +286,7 @@ STPA 是一种主动评估系统安全的方法。只要有一份纸面设计就
 ### CAST: Backward-Looking Accident Analysis
 -->
 
-### CAST：回溯事故分析
+### CAST：回顾性事故分析
 
 <!-- English original
 The backward-looking method based on STAMP is Causal Analysis based on Systems Theory (CAST). CAST <a id="ref-id1956"></a>refocuses the goal of accident analysis (or postmortems) from a search for failures to identifying why the system as a whole didn’t prevent the incident from occurring. CAST differs from other postmortem methods in three important ways:
@@ -296,10 +296,10 @@ The backward-looking method based on STAMP is Causal Analysis based on Systems T
 - It focuses on system design, viewing human error as a symptom of flawed design, not the root cause of an incident.
 -->
 
-基于 STAMP 的回顾性方法叫基于系统理论的因果分析（CAST）。CAST <a id="ref-id1956"></a>将事故分析或事后复盘的重点从寻找失效点，转到解释整个系统为什么没能防止事件。CAST 有三个特点。
+基于 STAMP 的回顾性事故分析方法叫基于系统理论的因果分析（CAST）。CAST <a id="ref-id1956"></a>将事故分析或事后复盘的重点从寻找失效点，转到解释整个系统为什么没能防止事件。CAST 有三个特点。
 
-- 它追问系统设计为何容许不安全行为出现。它把因果关系理解为各组成部分相互作用的复杂过程。
-- 它着眼于决策为什么在当时合情合理，符合无责复盘的文化。
+- 它追问系统设计为何容许不安全行为出现。它通过考察各组成部分如何相互作用来解释事件的成因。
+- 它结合事发时的情境，解释当事人为何认为自己的决定合理。这与不指责的复盘所倡导的做法一致。
 - 它聚焦系统设计，将人为失误视为设计缺陷的表现。
 
 <!-- English original
@@ -335,7 +335,7 @@ CAST 帮助我们深入理解因果因素，从而有针对性地修改系统设
 
 |  | **STPA** | **CAST** |
 | --- | --- | --- |
-| **分析重点** | 危险分析 | 事故分析 |
+| **分析重点** | 危害分析 | 事故分析 |
 | **时间方向** | 前瞻，预判可能发生的事件 | 回顾，分析已发生事件的成因 |
 | **参与者** | 与熟悉系统的负责人共同分析 | 与事件参与者共同分析，包括涉事系统的负责人 |
 | **分析范围** | 现有生产系统和拟采用的系统设计 | 事件发生时的系统 |
@@ -374,13 +374,13 @@ Here, we present a <a id="ref-hazana_stpa"></a>high-level overview of the four s
 In step 1, we<a id="ref-id1960"></a> scope the analysis and define the unacceptable outcomes the system must avoid. Scoping the analysis involves identifying the stakeholders who are invested in the system, including SREs, developers, the company, customers, users, and so on. These stakeholders then define the overall goals of the system, and the *losses*, or unacceptable outcomes, they want to avoid. For many software products, these are high-level business outcomes such as loss of the ability to meet the goal of the system—we typically call this a *loss of mission*. An example loss of mission would be if a Google Maps user loses the ability to navigate in the real world. Other losses include loss of revenue, loss of brand trust, etc.
 -->
 
-第一步是<a id="ref-id1960"></a>划定分析范围，明确系统必须避免哪些不可接受的结果。先识别关心这个系统的各方，包括 SRE、开发人员、公司、客户和用户等。这些利益相关方共同确定系统的总体目标和应避免的*损失*。在许多软件产品中，损失表现为高层业务目标未能实现。例如，系统丧失实现其目标的能力，通常称为*使命丧失*。如果 Google 地图用户无法在现实世界中导航，就是这种损失。其他损失还包括收入下降和品牌信任受损。
+第一步是<a id="ref-id1960"></a>划定分析范围，明确系统必须避免哪些不可接受的结果。先识别关心这个系统的各方，包括 SRE 工程师、开发人员、公司、客户和用户等。这些利益相关方共同确定系统的总体目标和应避免的*损失*。在许多软件产品中，损失表现为高层业务目标未能实现。例如，系统丧失实现其目标的能力，通常称为*使命丧失*。如果 Google 地图用户无法在现实世界中导航，就是这种损失。其他损失还包括收入下降和品牌信任受损。
 
 <!-- English original
 The next part of this step is the <a id="ref-id1961"></a>identification of *hazard states*. A hazard state is a detectable system state that could lead to losses under worst-case conditions. For Google Maps, one hazard state is when the published map is inconsistent with the real world. This state doesn’t necessarily lead to a loss—for example, if we catch it quickly and correct it before it impacts users—but as time goes on, the chances of negative effects increase. (For more on hazard states and why they are so useful for SREs, see <a id="ref-id1962"></a><a id="ref-id1963"></a>Tim Falzone and Ben Treynor Sloss’s *;login:* article [“The Evolution of SRE at Google”](https://oreil.ly/OLrkl).)
 -->
 
-接着识别<a id="ref-id1961"></a>*危险状态*，即系统中可以察觉、且在最坏情况下可能导致损失的状态。对 Google 地图来说，已发布地图与现实情况不符，就是一种危险状态。只要在影响用户前及时发现并修正，就可能避免损失。但这种状态持续越久，产生负面影响的可能性就越大。关于危险状态及其对 SRE 的价值，可参阅<a id="ref-id1962"></a><a id="ref-id1963"></a> Tim Falzone 和 Ben Treynor Sloss 在 *;login:* 发表的[《SRE 在 Google 的演进》](https://oreil.ly/OLrkl)。
+接着识别<a id="ref-id1961"></a>*危险状态*，即系统中可以察觉、且在最坏情况下可能导致损失的状态。对 Google 地图来说，已发布地图与现实情况不符，就是一种危险状态。只要在影响用户前及时发现并修正，就可能避免损失。但这种状态持续越久，产生负面影响的可能性就越大。关于危险状态为何对 SRE 工程师有用，可参阅<a id="ref-id1962"></a><a id="ref-id1963"></a> Tim Falzone 和 Ben Treynor Sloss 在 *;login:* 发表的[《SRE 在 Google 的演进》](https://oreil.ly/OLrkl)。
 
 <!-- English original
 <a id="sec-8"></a>
@@ -398,13 +398,13 @@ The next part of this step is the <a id="ref-id1961"></a>identification of *haza
 In step 2, we build a *hierarchical control structure*, or *control structure* for short, which models *functional* behavior in a system. This is a key <a id="ref-stpafuncbehav"></a><a id="ref-hcsm"></a>difference from other kinds of models that are common in software engineering contexts. Typically, the types of models SREs create and work with are *structural models* of the system—they describe class hierarchies or data flows between network-connected services. In contrast, an abstract functional model captures behavior, grouping different structural elements that serve a common behavioral purpose. There might be five different teams that can all deploy updates to a running server. Functionally, we can group them together into a single abstracted entity that deploys updates, even though they may be organized very differently, use different mechanisms, and receive different feedback.
 -->
 
-第二步是建立*分层控制结构*，简称*控制结构*，用来描述系统的*功能行为*。它与软件工程常见的其他模型存在一个关键区别。<a id="ref-stpafuncbehav"></a><a id="ref-hcsm"></a>SRE 通常建立和使用系统的*结构模型*，例如类的层次结构或联网服务之间的数据流。抽象的功能模型则着重描述行为，把承担同一种行为的结构要素归到一起。假设五个团队都能把更新部署到运行中的服务器。即使组织方式、部署机制和收到的反馈各不相同，仍可将它们归为一个负责发布更新的功能实体。
+第二步是建立*分层控制结构*，简称*控制结构*，用来描述系统的*功能行为*。它与软件工程常见的其他模型存在一个关键区别。<a id="ref-stpafuncbehav"></a><a id="ref-hcsm"></a>SRE 工程师通常建立和使用系统的*结构模型*，例如类的层次结构或联网服务之间的数据流。抽象的功能模型则着重描述行为，把承担同一种行为的结构要素归到一起。假设五个团队都能把更新部署到运行中的服务器。即使组织方式、部署机制和收到的反馈各不相同，仍可将它们归为一个负责发布更新的功能实体。
 
 <!-- English original
 STPA calls these abstracted functional entities *controllers*. Each controller has responsibilities intended to prevent some of the hazard states. For example, there must be a controller in Google Maps with the responsibility of ensuring the published map is consistent with the real world. To decide what actions to take, software and hardware controllers have a *control algorithm*—e.g., how to update the published model—and humans perform *decision making*. Controllers also have a current belief about the state of the system, called a *process model* (or, for humans, a *mental model*)—e.g., believing that the published model is currently consistent with the real world. Note that this belief might at times be incorrect!
 -->
 
-STPA 称这些抽象的功能实体为*控制器*。每个控制器都承担一定职责，以防止部分危险状态出现。例如，Google 地图中应有控制器负责确保已发布地图与现实一致。软件或硬件控制器依据*控制算法*决定采取什么行动，例如如何更新已发布的地图模型。人则通过*决策*来选择行动。控制器对系统当前状态有一个判断，称为*过程模型*，在人身上则称为*心智模型*。例如，控制器可能认为已发布的地图目前和现实一致。这项判断有时会错。
+STPA 称这些抽象的功能实体为*控制器*。每个控制器都承担一定职责，以防止部分危险状态出现。例如，Google 地图中应有控制器负责确保已发布地图与现实一致。软件或硬件控制器依据*控制算法*决定采取什么行动，例如如何更新已发布的地图模型。人则通过*决策*来选择行动。控制器会根据自己掌握的信息判断系统当前的状态。这个判断称为*过程模型*。当控制器是人时，也称为*心智模型*。例如，控制器可能认为已发布的地图目前和现实一致。这项判断有时会错。
 
 <!-- English original
 Each controller takes actions—referred to as *control actions* in STPA—to meet its responsibilities. These actions are taken based on the control algorithm and mental or process model (correct or not), which is updated by *feedback*. The safety of a decision comes down to the correctness of the control algorithm or the decision making and the accuracy of the mental or process model as compared to the true system state. This accuracy depends on the feedback that updates that model (i.e., whether it is correct, complete, and timely).
@@ -414,11 +414,11 @@ Each controller takes actions—referred to as *control actions* in STPA—to me
 > Typical software systems are so complex that it is almost impossible for humans to understand them deeply enough to reason about possible design issues. Hierarchical control structures, through their use of abstraction and control–feedback loops, enable complex systems to be represented by a small number of controllers. We typically see Google analyses with 5–10 boxes—this is in contrast to a dataflow diagram, which might have 10 times as many boxes and arrows, and doesn’t typically include the humans in the system. We find that the act of bringing together SREs and product developers from several different teams to build a control structure frequently results in a deeper shared understanding of the system among all involved. The control structure then becomes a common language when considering further changes or feature additions, reducing the possibility of design issues due to separate teams understanding the system differently.
 -->
 
-控制器采取*控制动作*来履行职责。它依据控制算法和心智模型或过程模型采取行动，无论模型是否准确，模型都会随*反馈*更新。一个决定是否安全，取决于控制算法或决策是否正确，以及模型与真实状态有多吻合。模型的准确性又取决于用来更新它的反馈是否正确、完整、及时。
+控制器通过采取*控制动作*履行职责。软件或硬件依据控制算法和过程模型采取行动，人依据自身的判断和心智模型采取行动。控制器使用的模型可能有误，需要根据*反馈*更新。决策是否安全，取决于控制算法或人的判断是否正确，以及模型能否准确反映系统的实际状态。这又取决于反馈是否准确、完整、及时。
 
 > **用分层控制结构管理复杂性**
 >
-> 软件系统通常非常复杂，人很难把所有细节都弄清到足以推断设计问题。分层控制结构利用抽象和控制—反馈回路，用少量控制器来表示复杂系统。在 Google 的分析中，控制结构通常只有 5～10 个方框。数据流图可能有十倍之多的方框和箭头，却通常不表示系统中的人。让来自不同团队的 SRE 和产品开发人员一起构建控制结构，往往能加深大家对系统的共同理解。此后考虑变更或增加功能时，可以用控制结构作为共同语言，减少各团队理解不同所造成的设计问题。
+> 软件系统通常非常复杂，人很难把所有细节都弄清到足以推断设计问题。分层控制结构利用抽象和控制—反馈回路，用少量控制器来表示复杂系统。在 Google 的分析中，控制结构通常只有 5～10 个方框。数据流图可能有十倍之多的方框和箭头，却通常不表示系统中的人。让来自不同团队的 SRE 工程师和产品开发人员一起构建控制结构，往往能加深大家对系统的共同理解。此后考虑变更或增加功能时，可以用控制结构作为共同语言，减少各团队理解不同所造成的设计问题。
 
 <!-- English original
 Using the hypothetical production service incident as an example, let’s look at the fundamental building block of a control structure: a single control–feedback loop (shown in [Figure 12-3](#ref-ch12_fig03)). Specifically, we’ll examine the decision of whether to roll back the production service to the previous software version, after the release version containing the bug was rolled out.
@@ -447,28 +447,28 @@ This simple loop, including a human <a id="ref-id1966"></a>decision maker (the �
 - *THEN* I roll back the recent version because I believe it will mitigate the incident.
 -->
 
-这个简单回路包括一位人类<a id="ref-id1966"></a>决策者和系统中受其控制的一部分。这里，控制器是「工程师」，受控过程是「生产服务」。进行这项分析时，只需要这个回路。典型的控制结构由多个这类回路组成。工程师可能来自产品开发团队、SRE 团队或两者，他们按某种流程决定何时回滚，例如：
+这个简单回路包括一名负责<a id="ref-id1966"></a>作出决策的工程师和系统中受其控制的一部分。这里，控制器是「工程师」，受控过程是「生产服务」。进行这项分析时，只需要这个回路。典型的控制结构由多个这类回路组成。工程师可能来自产品开发团队、SRE 团队或两者，他们按某种流程决定何时回滚，例如：
 
 - *如果*告警和客户升级反馈共同表明生产服务异常，并且很快发现问题首次出现的时间与近期一次版本发布吻合；
-- *就*回滚该版本，因为判断回滚能缓解事件影响。
+- *就*回滚该版本，因为我判断回滚能为这次事件止血。
 
 <!-- English original
 Later, in step 3, we will thoroughly analyze the contexts in which this decision to roll back can lead to the system entering the hazard states defined in step 1. But just from this simple model, we can see that the safety of the decision depends on what the engineers believe the state of the production service to be—in other words, their mental model. This mental model is informed by feedback coming from production itself, including error responses and customer escalations. The choice of whether to roll back is also guided by whatever they rely on in the decision-making process (e.g., procedures, playbooks, expert knowledge), and it is directly influenced by their responsibility to maintain service performance goals (availability, latency, etc.). A rollback is often the required response when these goals are compromised by the current state of the production service.
 -->
 
-第三步会详细分析在哪些情境下，回滚决定会让系统进入第一步定义的危险状态。从这个简单模型也能看出，决定是否安全，取决于工程师对生产服务当前状态的判断，也就是他们的心智模型。错误响应和客户升级反馈等生产信息会更新这个模型。回滚决定也受处置流程、操作手册和专家经验的指导，同时还要满足工程师保障可用性、延迟等服务目标的职责。如果生产服务的当前状态威胁到这些目标，回滚往往是必要的处置。
+第三步会详细分析在哪些情境下，回滚决定会让系统进入第一步定义的危险状态。从这个简单模型也能看出，决定是否安全，取决于工程师对生产服务当前状态的判断，也就是他们的心智模型。错误响应和客户升级反馈等生产信息会更新这个模型。工程师决定是否回滚时，会参考处置流程、操作手册和专家经验，还要考虑自己是否能履行职责，让服务达到可用性、延迟等目标。如果生产服务的当前状态威胁到这些目标，回滚往往是必要的处置。
 
 <!-- English original
 Let’s say our production service implements an API. The primary goal of this system can be summarized as “API request fulfillment.” This requires the production service to meet certain criteria: responding to all incoming client requests within the specified latency limits, ensuring all responses conform to the API specification, maintaining a low rate of server-side error codes, ensuring the correctness and freshness of data in the response, and so on.
 -->
 
-假设生产服务实现了一个 API。系统的主要目标可以概括为「正确处理 API 请求」。服务要在规定的延迟范围内响应所有进入的客户端请求，确保响应符合 API 规格，维持较低的服务端错误率，并保证响应数据正确、及时等。
+假设生产服务实现了一个 API。系统的主要目标可以概括为「正确处理 API 请求」。服务要在规定的延迟范围内响应所有进入的客户端请求，确保响应符合 API 规格，维持较低的服务端错误率，并保证响应中的数据正确、足够新。
 
 <!-- English original
 Without an engineer *controlling* the production service, the goals of the system could be violated for any number of reasons—a software bug, an environmental condition (e.g., a networking or hardware disruption), a pathological request (e.g., an overly large request, an unauthorized request), etc. We can think of this as the controller *constraining* the behavior of the controlled process to ensure the system meets its goals. As well as goals of its own that it seeks to achieve or maintain, the controller has a responsibility in the system, and it takes actions to constrain the controlled process in order to fulfill that responsibility. In this example, the engineers have a responsibility to ensure the production service returns error-free responses to incoming requests. To fulfill this responsibility, the engineers constrain the behavior of the production service to keep it from entering an unsafe state. One way they do that is by rolling back the erroring production service to a previous version.
 -->
 
-如果没有工程师*控制*生产服务，软件缺陷、网络或硬件中断等运行条件，以及超大请求或未经授权的请求等异常输入，都可能让系统无法达到目标。可以把工程师看作控制器，它通过*约束*受控过程的行为来确保系统实现目标。控制器除了自身要实现或维持的目标，还承担系统赋予的职责，并据此采取控制动作。本例中，工程师要确保生产服务无错响应传入请求。他们可以约束服务行为，避免服务进入不安全状态。例如，把正在返回错误的服务回滚到上一版本。
+如果没有工程师*控制*生产服务，软件缺陷、运行环境（网络或硬件中断），异常输入（超大请求或未经授权的请求）都会导致系统无法达到目标。在这个模型里，可以认为工程师是控制器，通过*约束*受控过程的行为，确保系统实现目标。控制器除了自身要实现或维持的目标，还承担系统赋予的职责，并据此采取控制动作来达成这个职责。本例中，工程师要确保生产服务正确响应请求。他们可以约束服务行为，避免服务进入不安全状态。例如，把正在返回错误的服务回滚到上一版本。
 
 <!-- English original
 Even without<a id="ref-id1967"></a> taking the STPA analysis further, this model contains rich information that is missing from a structural network model. The dynamic feedback loop helps us think about *why* a rollback might occur. We can compare this abstract functional model to the real system and ask questions like:
@@ -508,7 +508,7 @@ Step 3 uses <a id="ref-id1968"></a><a id="ref-id1969"></a>this kind of questioni
 By itself, the decision to roll back or not roll back the production service to a previous version is neither safe nor unsafe. However, not rolling back the production service to a previous version *when the current version is causing errors in excess of acceptable levels* (the all-important context) causes a hazard and violates the API request fulfillment goal of the system. The timing of a control action should also be considered. Depending on the context, performing an action too early or too late (or for the wrong duration) could also be unsafe.
 -->
 
-单看是否回滚，无法判断这个决定安全与否。关键在于当前情境。如果*当前版本返回的错误超过了可接受水平*，却未将服务回滚到上一版本，就会造成危险状态，系统也无法实现正确处理 API 请求的目标。还要考虑控制动作的时机和持续时间。视具体情境而定，动作过早、过晚，或持续过久、过短，都可能不安全。
+单看是否回滚，无法判断这个决定安全与否。关键在于当前情境。如果*当前版本导致的错误超出可接受水平*，工程师此时仍未将服务回滚到上一版本，系统就会进入危险状态，系统也无法实现正确处理 API 请求的目标。还要考虑控制动作的时机和持续时间。视具体情境而定，动作过早、过晚，或持续过久、过短，都可能不安全。
 
 <!-- English original
 By studying all the control actions in the system, we can anticipate other UCAs that can contribute to an incident.
@@ -556,7 +556,7 @@ The engineer might or might not know about the errors, but for this example, let
 工程师可能知道，也可能不知道错误已经超标。本例假定他们知情。要分析的场景是，工程师明知服务在返回大量错误，仍未回滚。我们可以把这一情境交给熟悉系统的人，一起分析可能的原因。例如：
 
 - 工程师习惯先调试问题，排查耗时无法确定，因而没能先回滚、再调试。
-- 工程师知道有些系统变更与上一版本不兼容，只能采用前向滚动修复，需要时间。
+- 工程师知道有些系统变更与上一版本不兼容，只能通过「前向滚动」修复，也就是部署后续修复版本，这需要时间。
 - 工程师没有将生产服务回滚到上一版本的权限。
 - 发布系统上线不久，工程师不熟悉新的生产服务回滚方式。
 
@@ -594,7 +594,7 @@ Next, we’ll walk through a real-world example of how this model can be applied
 Following a major<a id="ref-id1972"></a><a id="ref-gog_mduainc"></a> incident, retrospective <a id="ref-id1973"></a>CAST is the typical analysis choice in fast-paced tech environments due to its speed and lower cost. Factors influencing this include:
 -->
 
-发生重大事件<a id="ref-id1972"></a><a id="ref-gog_mduainc"></a>后，在节奏快的技术环境中，团队通常选择回顾性的<a id="ref-id1973"></a>CAST，主要因为分析较快，成本也较低。影响选择的因素包括以下两点。
+发生重大事件<a id="ref-id1972"></a><a id="ref-gog_mduainc"></a>后，在快节奏的技术环境中，团队通常选择回顾性的<a id="ref-id1973"></a>CAST，主要因为 CAST 分析较快，成本也较低。影响选择的因素包括以下两点：
 
 <!-- English original
 **Limited participation**
@@ -606,7 +606,7 @@ Following a major<a id="ref-id1972"></a><a id="ref-gog_mduainc"></a> incident, r
 CAST requires only subject matter experts (SMEs) with direct knowledge of the incident or the involved systems, minimizing the number of participants. STPA, conversely, often requires broader representation across different teams and roles, raising the bar for leadership approval.
 -->
 
-CAST 只需要直接了解事件或涉事系统的领域专家参加。STPA 通常需要不同团队和角色派代表参与，因而更难获得管理层批准。
+CAST 参与的人数很少，只需要直接了解事件和涉事系统的领域专家。STPA 通常需要不同团队和角色派代表参与，因而更难获得管理层批准。
 
 <!-- English original
 **Restricted scope**
@@ -624,7 +624,7 @@ CAST 深入分析促成这次事件的具体决策。STPA 则从广度和深度�
 However, for the incident we discuss here, the team chose to run STPA. They wanted to see if STPA could find the same flaws that the postmortem did—and, importantly, whether they could gain these insights from a forward-looking method that could be applied proactively, before an incident happens. In addition, the team wanted to more deeply understand the hazards involved in the incident, which they thought might help them identify other hazards and causal scenarios and potentially enable them to prevent future incidents. They engaged [Dr. John Thomas](https://oreil.ly/wdA39) an STPA expert and the executive director of MIT’s Partnership for Systems Approaches to Safety and Security, to guide their effort. They then spent a few weeks learning and executing STPA.
 -->
 
-针对本节讨论的事件，团队选择了 STPA。他们想知道，STPA 能否找出事后复盘发现的缺陷，更重要的是，这种方法能否在事件发生前就发现问题。团队还想进一步弄清事件涉及的危险状态，以识别其他危险状态和因果场景，预防未来的事件。他们邀请了 STPA 专家、麻省理工学院系统安全与安保合作项目执行主任 [John Thomas 博士](https://oreil.ly/wdA39)指导，随后花了几周学习和开展 STPA。
+针对本节讨论的事件，团队选择了 STPA。他们想知道，STPA 能否同样找出事后复盘发现的缺陷，更重要的是，这种方法能否在事件发生前就发现问题。团队还想进一步弄清事件涉及的危险状态，以识别其他危险状态和因果场景，预防未来的事件。他们邀请了 STPA 专家、麻省理工学院系统安全与安保合作项目执行主任 [John Thomas 博士](https://oreil.ly/wdA39)指导，随后花了几周学习和开展 STPA。
 
 <!-- English original
 <a id="sec-12"></a>
@@ -642,7 +642,7 @@ However, for the incident we discuss here, the team chose to run STPA. They want
 Before giving an <a id="ref-id1974"></a>overview of the Maps data updates approval STPA, let’s review what happened in the incident.
 -->
 
-介绍地图数据更新审批流程的<a id="ref-id1974"></a>STPA 之前，先回顾事件经过。
+介绍地图数据更新审批流程的<a id="ref-id1974"></a> STPA 之前，先回顾事件经过。
 
 <!-- English original
 In 2019, Google embarked on an effort to shift from using third-party data to using Google intellectual property for the map of Japan. On the surface, the Maps incident appeared to have been caused when Google made a large update to map features representing Japan’s internal administrative divisions (e.g., prefectures, municipal divisions). These geographical features are a nested set of polygons containing all the other features in Japan. That is, every other feature on the map—schools, roads, parks, office buildings, etc.—has relationships to these administrative features. We use these relationships during searches to ensure we return the correct result. For example, a map feature might be in Chūō Ward, which is in Osaka Prefecture, which is in the Kansai Region of Japan. The incident occurred when all of the connections between places and their administrative divisions were dropped. Without these relationships, search results were confusing at best and totally wrong in the worst cases.
@@ -710,9 +710,9 @@ When the batch of updates that dropped all administrative connections was applie
 > To understand this success story, it is important to know that Google Maps uses an eventually consistent data model to build a “digital twin” of the real world. This data model is periodically (and frequently) published to Google’s search index. The design-time assumption was that any inconsistency in the data model—and therefore the hazard—would be localized in both time and space, with processes constantly running to repair inconsistencies. While interviewing the system experts, the STPA analysis team realized that no one had ever tried to validate this design assumption. Among the many insights the STPA process produced, one of the biggest surprises was that both parts of it turned out to be wrong: inconsistencies affected very large numbers of features, sometimes for periods lasting multiple weeks. One of the recommendations that emerged from the process was to build a simple heuristic to measure inconsistency levels in real time.
 -->
 
-删去所有行政区划关联的那批更新生效后，地图数据更新审批流程进入了这一危险状态。只有满足特定条件时，它才会造成损失。本例中，用户要搜索的日本地图要素恰好与行政区划失去了关联。我们可以在设计上防止这种危险状态。若做不到，至少要确保能发现它，并迅速缓解影响。
+删去所有行政区划关联的那批更新生效后，地图数据更新审批流程使系统进入了这一危险状态。只有满足特定条件时，它才会造成损失。本例中，用户要搜索的日本地图要素恰好与行政区划失去了关联。我们可以在设计上防止这种危险状态。若做不到，至少要确保能及时发现它，并迅速控制其影响。
 
-> **改进实例：度量不一致**
+> **改进实例：衡量数据不一致的程度**
 >
 > Google 地图用最终一致的数据模型构建现实世界的「数字孪生」，并定期将它发布到 Google 的搜索索引中，发布较为频繁。设计时的假设是，任何数据不一致及其带来的危险状态，在时间和地理范围上都很有限，因为系统会持续修复不一致。访谈领域专家时，STPA 团队发现从未有人验证过这项假设。更意外的是，假设的两方面都不成立。不一致可能波及大量地图要素，有时会持续数周。分析团队随后建议，开发一种简单的启发式方法，实时衡量不一致的程度。
 
@@ -752,7 +752,7 @@ In step 2, we created a control structure for the system. We modeled the key sof
 Complex Maps data updates go through a review and approval process involving several teams of people. First, a geospatial data specialist prepares the change. Once the change is ready, they submit it to a team of reviewers. This team consists of two groups: approvers and SMEs. The approvers are ultimately responsible for the decision to publish the change. They often work with local SMEs in the geographical areas included in the update, to ensure the changes are correct.
 -->
 
-复杂的地图数据更新需要多个团队参与审查和审批。首先由地理空间数据专员准备变更，再提交给由审批人和领域专家组成的审查团队。审批人最终决定是否发布，通常会与更新涉及地区的本地领域专家合作，确认变更正确。
+复杂的地图数据更新需要多个团队参与审查和审批。首先由地理空间数据专员准备变更，再提交给由审批人和领域专家组成的审查团队。审批人最终决定是否发布，通常会与更新涉及地区的本地领域专家合作，确认数据变更正确。
 
 <!-- English original
 Human geospatial data specialists handle particularly tricky, often very large-scale changes that need to be carefully prepared and evaluated. As we mentioned earlier, one such change was updating all of the administrative divisions in Japan. The geospatial data specialists performed many rounds of data evaluation to verify that the update would result in a correct map in Japan. Once they believed the change was ready to submit, they followed the normal procedure of getting the data update approved for publication by the team of reviewers. Those reviewers in turn reached out to SMEs based in Japan to help them verify the correctness of the changes. This crucial set of interactions between the geospatial data specialists, the approvers, and the SMEs had never been modeled before and was not analyzed as part of the postmortem following the incident. However, we did analyze these interactions with STPA.
@@ -854,7 +854,7 @@ These findings were a surprise to us, but they helped explain what had happened 
 However, back in the United States the 24 hours had elapsed, and the review team had already approved the update. By the time the feedback from the expert in Japan reached the review team, the geospatial data specialists had already started submitting the changes, and the system had been in the hazard state for some time.
 -->
 
-但在美国，24 小时期限已经过去，审查团队也批准了更新。日本专家的反馈到达时，地理空间数据专员已经开始提交变更，系统也已进入危险状态一段时间。
+在美国，24 小时的反馈期限已经过去，审查团队也已批准更新。日本专家的反馈到达时，地理空间数据专员已经开始提交变更，系统也已进入危险状态一段时间。
 
 <!-- English original
 This was clearly the wrong outcome, and in hindsight it’s easy to see how this decision making was flawed. However, no one had ever documented any of this. These questions had never been asked until we decided to run STPA. Although clearly we need to make the software as robust and resilient as possible, we are working at a significant disadvantage if the human decision-making process is unsafe. Starting with the review process, we were able to determine several ways to strengthen it. Adding these to all the other system improvements STPA led us to make (e.g., implementing monitoring and alerting for data inconsistency) resulted in an overall system design that was <a id="ref-id1977"></a><a id="ref-id1978"></a>much safer than before the analysis.
@@ -884,7 +884,7 @@ The entire STPA process was<a id="ref-id1979"></a><a id="ref-id1980"></a> carrie
 Because STPA identified so many scenarios, it produced many more recommendations to improve the Maps data updates approval process—34, compared to only 7 from the postmortem. This enabled the product developers to design effective solutions that covered a much larger portion of the scenario space. By contrast, spending a similar amount of effort addressing the relatively small number of defects identified in the postmortem could have left many of the STPA scenarios unmitigated.
 -->
 
-由于识别出的场景更多，STPA 为地图数据更新审批流程提出了 34 项改进建议，而事后复盘提出了 7 项。产品开发人员因而能设计覆盖更多场景的有效措施。如果把同样的精力都用来解决事后复盘找出的少数缺陷，许多 STPA 识别出的场景仍可能得不到缓解。
+由于识别出的场景更多，STPA 为地图数据更新审批流程提出了 34 项改进建议，而事后复盘提出了 7 项。产品开发人员因而能设计覆盖更多场景的有效措施。如果把同样的精力都用来解决事后复盘找出的少数缺陷，STPA 识别出的许多场景仍可能缺乏应对措施。
 
 <!-- English original
 For a relatively small investment, the rate of return was terrific. This was also one of the *slowest* STPA projects we’ve ever conducted, because we had to learn the method as we went. Since then, we’ve seen even better rates of return as we have gained experience with STPA and streamlined the process. More importantly, we’ve been able to proactively identify and remediate design flaws in complex <a id="ref-id1981"></a>software systems before they led to incidents.
@@ -950,7 +950,7 @@ One day in 2024, we <a id="ref-id1985"></a><a id="ref-id1986"></a>began receivin
 SRE responded to the incident, and after everything was resolved, the engineers conducted a postmortem. As discussed in the previous case study, Google Maps maintains accuracy by having internal geospatial data specialists evaluate all incoming data, from both internal and external sources, before it’s imported. The postmortem found that the “(balance)” tags came from a US Census Bureau dataset that we imported into Google Maps. [Figure 12-6](#ref-ch12_fig06) graphically represents the traditional chain of events model used in this postmortem, illustrating the events both leading up to and following the incident.
 -->
 
-SRE 团队响应了事件，问题解决后，工程师开展了事后复盘。前一个案例提到，为保证地图准确，Google 地图的内部地理空间数据专员会在导入前评估来自内部和外部的所有数据。复盘发现，「(balance)」标签来自导入 Google 地图的一份美国人口普查局数据集。[图 12-6](#ref-ch12_fig06)用传统的事件链模型展示了这次复盘涉及的事件经过，包括事发前和事发后。
+SRE 团队响应了事件，问题解决后，工程师开展了事后复盘。前一个案例提到，为保证地图准确，Google 地图的内部地理空间数据专员会在导入前评估来自内部和外部的所有数据。复盘发现，「(balance)」标签来自一份美国人口普查局的数据集。[图 12-6](#ref-ch12_fig06)用传统的事件链模型展示了这次复盘涉及的事件经过，包括事发前和事发后。
 
 <!-- English original
 <a id="ref-ch12_fig06"></a>
@@ -988,7 +988,7 @@ The postmortem described the individual events in detail:
 It identified<a id="ref-gogmci_rtcs"></a><a id="ref-cast_gmmnci_rtcs"></a> two root causes, the first being imperfect data sampling. Because a full manual review was not feasible due to the immense volume of data, the geospatial data specialists limited their review to four states where they had local expertise (WA, CA, TX, and NY). This sample did not include any of the six states with misnamed cities (MT, KS, IN, KY, TN, and GA), as shown in [Figure 12-7](#ref-ch12_fig07).
 -->
 
-复盘找出了<a id="ref-gogmci_rtcs"></a><a id="ref-cast_gmmnci_rtcs"></a>两个根本原因，第一个是数据抽样不充分。由于数据量太大，无法逐条人工检查，地理空间数据专员只审查了有当地经验的四个州（WA、CA、TX 和 NY）。如[图 12-7](#ref-ch12_fig07)所示，这些样本未覆盖城市名称出现错误的六个州（MT、KS、IN、KY、TN 和 GA）。
+复盘找出了<a id="ref-gogmci_rtcs"></a><a id="ref-cast_gmmnci_rtcs"></a>两个根本原因，第一个是数据抽样不充分。由于数据量太大，无法逐条人工检查，地理空间数据专员只审查了有当地生活经验的四个州（WA、CA、TX 和 NY）。如[图 12-7](#ref-ch12_fig07)所示，这些样本未覆盖城市名称出现错误的六个州（MT、KS、IN、KY、TN 和 GA）。
 
 <!-- English original
 <a id="ref-ch12_fig07"></a>
@@ -1246,7 +1246,7 @@ The engineers are responsible for managing the data ingestion infrastructure and
 We assume it made sense for each controller, whether human or software, to behave the way they or it did. This avoids hindsight bias and blame, which impedes learning. As Nancy Leveson famously said, “Blame is the enemy of safety.”<sup><a id="ref-id1989-marker"></a>[4](#ref-id1989)</sup> Blaming human controllers, directing them to avoid mistakes, or replacing them with someone else are not effective ways to prevent a future incident; the same system that made the original decision seem reasonable will likely lead someone else to make the same choice.
 -->
 
-我们首先假定，在当时的条件下，各个人工或软件控制器的行为都有其理由。这样做可以避免事后偏见和归责妨碍学习。正如 Nancy Leveson 所说，「归咎是安全的敌人。」<sup><a id="ref-id1989-marker"></a>[4](#ref-id1989)</sup> 指责人员、要求他们别再犯错，或者换一个人负责，都难以防止事件重演。原本让这个决定看起来合理的系统，也很可能让接替者作出同样的选择。
+我们首先假定，无论是人还是软件，控制器在当时都有理由那么做。这样可以减少事后偏见，避免指责个人妨碍团队从事件中学习。正如 Nancy Leveson 所说，「指责是安全的敌人。」<sup><a id="ref-id1989-marker"></a>[4](#ref-id1989)</sup> 指责当事人、要求他们别再犯错，或者换一个人负责，都难以防止事件重演。同一个系统既然让原来的决定看起来合理，也很可能让接替者作出同样的选择。
 
 <!-- English original
 Understanding the causal factors behind unsafe behavior allows us to create more effective recommendations. Rather than simply telling people to “stick to the instructions,” we can redesign the control structure—and therefore the system—to help them make safer decisions.
@@ -1258,7 +1258,7 @@ Understanding the causal factors behind unsafe behavior allows us to create more
 The first part of the individual controller analysis establishes what happened by examining the controller’s responsibilities and how the controller’s actions or inactions contributed to the incident. The contributions are described neutrally, avoiding subjective or judgmental words like “should have” or “failed to,” which introduce hindsight bias.
 -->
 
-单个控制器分析的第一部分是弄清发生了什么。先回顾控制器的职责，再考察它采取或没有采取的行动怎样影响了事件。描述贡献时，应避免使用「本该」或「未能」等带有评判的措辞，以减少事后偏见。
+分析单个控制器时，先弄清发生了什么。回顾控制器的职责，再考察它采取或没有采取的行动怎样影响了事件。描述这些影响时，避免使用「本该」或「未能」等带有评判的措辞，以减少事后偏见。
 
 <!-- English original
 The second part of the analysis explains why the behavior occurred, focusing on the mental model gaps and other contextual causal factors. The gaps in mental models, such as incorrect beliefs about the system, lead to unsafe decisions. These models are often shaped by contextual factors such as delayed feedback, misaligned incentives, ineffective training, limited resources, or conflicting goals.
@@ -1318,7 +1318,7 @@ The CAST analysis of the misnamed cities incident provided a more complete expla
 >
 > 对事件的影响包括：
 >
-> - 制定的数据导入策略主要关注美国人口普查数据集中的大范围问题。
+> - 制定的数据导入策略主要在美国人口普查数据集中大范围出现问题时有效。
 > - 导入了包含错误城市名称的美国人口普查数据集。
 >
 > **为什么会这样**
@@ -1428,13 +1428,13 @@ So far the CAST analysis has followed this layered model, starting with the inci
 By identifying these systemic factors, we gain a wider view of causality and can implement more effective measures that prevent a range of future incidents, not just the one being analyzed. For example, fixing a single causal factor—like reducing the technical debt in the part of the codebase where a bug was introduced—won’t address the systemic factor of prioritizing development speed over product stability. Systemic factors like this one can manifest in other unsafe behaviors across the organization, such as superficial design reviews or neglected testing.
 -->
 
-识别系统性因素后，我们就能更全面地理解成因，并制定可以预防一系列事件的措施。例如，在引入缺陷的那部分代码中减少技术债务，只解决了一个因果因素。如果整个组织仍把开发速度置于产品稳定性之上，同一个系统性因素还会通过其他不安全行为表现出来，例如设计审查流于形式，或测试被忽视。
+识别系统性因素后，我们就能更全面地理解成因，并制定可以预防一系列事件的措施而不是只解决了一个因果因素，如在引入缺陷的那部分代码中减少技术债务。未识别出开发速度置于产品稳定性之上这个系统因素，整个组织还会因为同一个系统性因素导致其他不安全行为，例如设计审查流于形式，或测试被忽视。
 
 <!-- English original
 CAST’s focus on systemic factors is the reason it is particularly well suited to finding emergent flaws due to complex component interactions. Because postmortems often trace a chain of events, they rarely identify the top-level systemic factors that CAST is designed to uncover.
 -->
 
-CAST 注重系统性因素，因此尤其适合发现组件复杂交互所产生的缺陷。事后复盘如果主要追踪事件链，就很难找出 CAST 要识别的高层系统性因素。
+CAST 注重系统性因素，因此尤其适合发现组件相互作用时才会显现的缺陷。事后复盘如果主要追踪事件链，就很难找出 CAST 要识别的高层系统性因素。
 
 <!-- English original
 The CAST analysis of the misnamed cities identified several systemic factors, with environmental changes being the most critical.
@@ -1446,7 +1446,7 @@ The CAST analysis of the misnamed cities identified several systemic factors, wi
 Incidents often happen after a change. In this case, the primary systemic factor was an unplanned, gradual increase in the size of the external datasets the team received over several years. As the datasets grew, the control structure that had previously handled them effectively migrated to a higher-risk state, gradually rendering all the existing controls less effective and causing ripple effects across the entire system. [Figure 12-10](#ref-ch12_fig10) illustrates this effect.
 -->
 
-事件经常发生在变化之后。本案主要的系统性因素是，团队收到的外部数据集在数年间逐渐增大，而设计并未预计这种变化。随着数据集变大，原本有效的控制结构逐渐进入更高风险的状态。既有控制陆续失去成效，影响扩散到整个系统。见[图 12-10](#ref-ch12_fig10)。
+事件经常发生在变化之后。本案主要的系统性因素是，团队收到的外部数据集在数年间逐渐增大，而设计并未预计这种变化。随着数据集变大，原本有效的控制结构逐渐进入更高风险的状态。各项既有控制措施逐渐失效，影响扩散到整个系统。见[图 12-10](#ref-ch12_fig10)。
 
 <!-- English original
 <a id="ref-ch12_fig10"></a>
@@ -1471,8 +1471,8 @@ Here are two examples of how the existing controls became ineffective:
 
 下面是既有控制措施失效的两个例子。
 
-- 数据集的增长超出了导入策略的处理能力，策略也没有明确的抽样规则。庞大的美国人口普查数据集无法得到全面评估。地理空间数据专员偏离了既定流程，只能依靠容易出错的人工检查。
-- 评估工具仍按旧要求设计，地理空间数据专员按导入策略执行评估时，工具无法有效应对变大的数据集。美国人口普查数据拆成州一级的数据集后，原本用于检测大规模退化的工具误把每份数据都归为「小规模」。如果归为「大规模」，就会触发并排比对，本有机会发现城市名称错误。
+- 数据集的增长超出了导入策略的处理能力，策略也没有明确的抽样规则。庞大的美国人口普查数据集无法得到全面评估。地理空间数据专员偏离了既定流程，只能依靠人工检查，但人工检查容易出错。
+- 评估工具仍按旧要求设计，地理空间数据专员按导入策略执行评估时，工具无法有效应对变大的数据集。美国人口普查数据拆成州一级的数据集后，原本用于检测大规模数据质量下降的工具误把每份数据都归为「小规模」。如果归为「大规模」，就会触发并排比对，就有机会发现城市名称错误。
 
 <!-- English original
 Over time, the assumption that the system design could handle datasets of any size was proven invalid. To prevent control degradation, design assumptions must be continuously monitored and revisited as the system and its environment change.
@@ -1516,7 +1516,7 @@ To prevent a class of incidents caused by the increasing external dataset size, 
 
 为了防止外部数据集持续变大引发一整类事件，CAST 的建议着眼于整个数据导入系统，也就是它的控制结构。因此，建议比事后复盘更多，影响范围也更广，而且能追溯到相应的因果因素和系统性因素。具体建议包括：
 
-- 重新设计数据导入策略。数据量不断增加时，按照数据变更率做有组织的抽样，减少对随机抽样的依赖。为此需要先确定如何计算变更率。
+- 重新设计数据导入策略。数据量不断增加时，按数据变更率制定抽样方案，减少对随机抽样的依赖。为此需要先确定如何计算变更率。
 - 为经常呈现的地图要素单独设置探测告警，城市以外的要素也要考虑。这样，原本稳定的数据一发生变化，团队就能迅速获知。
 - 制定策略，将错误数据告知数据提供方（例如美国人口普查局）并建议修正。这会增加初期成本，但能改善周期性导入的数据质量和覆盖范围，让此类公共数据集的所有<a id="ref-id1991"></a><a id="ref-id1992"></a>使用者受益。
 
@@ -1536,7 +1536,7 @@ To prevent a class of incidents caused by the increasing external dataset size, 
 As every SRE learns, we <a id="ref-id1993"></a><a id="ref-id1994"></a>are only as good as our last major incident. A corollary to this is that it is difficult to talk about the value of ensuring that nothing breaks. Successful SRE teams avoid purely reactive engagements. We don’t wait for things to happen before we do our jobs. At the same time, we have measures of reliability—for example, cumulative bad customer hours, or a count of the unique users that received an error during some time period—that provide a high-level view of system reliability from the user’s perspective. When we meet our goals for these measures of reliability, one of the hardest questions to answer is, “How do you know that you weren’t just lucky?” How can we connect the engineering work that SRE does back to the outcomes that the business cares about? As SREs, we are always happy to benefit from luck. But we also know that “hope is not a strategy.” We spend significant effort on careful and impactful engineering, designing our systems to prevent problems from ever reaching the user, and—where possible—to prevent problems from happening in the first place.
 -->
 
-每位站点可靠性工程师都知道，<a id="ref-id1993"></a><a id="ref-id1994"></a>大家往往通过最近一次重大事件来判断团队的表现，而防止故障的价值很难说清。做得好的 SRE 团队会主动参与可靠性工作。我们也有一些从用户角度反映系统可靠性的指标，例如客户受影响的累计小时数，或某段时间内收到错误的独立用户数。指标达标时，最难回答的问题之一是「怎么知道这不是运气好？」SRE 团队如何把工程工作和业务关心的结果联系起来？站点可靠性工程师当然乐见好运，但也清楚「希望并不是策略」。我们投入大量精力做有效的工程改进，让系统把问题挡在用户之前，并尽可能让问题在源头上就不发生。
+每位 SRE 工程师都知道，<a id="ref-id1993"></a><a id="ref-id1994"></a>大家往往通过最近一次重大事件来判断团队的表现，而防止故障的价值很难说清。做得好的 SRE 团队会主动参与可靠性工作。我们也有一些从用户角度反映系统可靠性的指标，例如客户受影响的累计小时数，或某段时间内收到错误的独立用户数。指标达标时，最难回答的问题之一是「怎么知道这不是运气好？」SRE 团队如何把工程工作和业务关心的结果联系起来？SRE 工程师当然乐见好运，但也清楚「希望并不是策略」。我们投入大量精力做有效的工程改进，让系统把问题挡在用户之前，并尽可能让问题在源头上就不发生。
 
 <!-- English original
 The practical challenge of safety engineering—or, if you like, “proactive reliability engineering”—in production systems is their massive complexity. By the time SREs are involved, the system is likely to have anywhere from tens to thousands of engineers working on all parts of it. The design is constantly being updated. The operational environment is changing and evolving. Products are launching, customers are using them in unexpected ways, and engineers are redeploying all of it as fast as possible.
@@ -1560,19 +1560,19 @@ The practical challenge of safety engineering—or, if you like, “proactive re
 Imagine if you could travel to the future to explore the different kinds of incidents a system might experience, and then travel back to the present to prevent those failures. With a well-defined set of possible failure scenarios, you could redesign the system to eliminate most of them. The ones that remained would likely be unavoidable, due to conditions outside your control, but you would be able to design effective mitigations to limit the harm they might cause, along with feedback channels that would help humans and automation recognize exactly what mitigations were needed in context. You could ensure that if the system did start to fail in some way, all the subsequent actions would be designed to minimize the fallout from that failure. You would know exactly what to monitor, which alerts should fire and at what thresholds, and which tests to run to verify assumptions about how the system should behave.
 -->
 
-设想你能先到未来看看一个系统会发生哪些事件，再回到现在防止它们发生。有了一组清楚的故障场景，就能修改系统设计，消除其中的大多数。余下的可能受不可控条件影响，难以完全避免，但你可以设计有效的缓解措施来限制损害，也可以设计反馈渠道，让人员和自动化系统根据实际情境识别需要的措施。系统以某种方式开始失效时，后续动作也都能以减小影响为目标。你会知道要监控什么、到什么阈值该发出哪种告警，以及该做哪些测试来验证系统行为的假设。
+设想你能先到未来看看一个系统会发生哪些事件，再回到现在防止它们发生。有了一组清楚的故障场景，就能修改系统设计，消除其中的大多数。余下的可能受不可控条件影响，难以完全避免，但你可以事先设计有效的止血措施来限制损害，也可以设计反馈渠道，让人员和自动化系统知道当前情境该用哪项措施。系统以某种方式开始失效时，后续动作也都能以减小影响为目标。你会知道要监控什么、到什么阈值该发出哪种告警，以及该做哪些测试来验证系统行为的假设。
 
 <!-- English original
 All that may sound like impossible science fiction. It is, however, close to what you get from a thorough <a id="ref-haza_stpa_advs"></a><a id="ref-stpa_advant"></a>hazard analysis with STPA. While no method is perfect, we’ve seen that STPA can identify significantly more system flaws than other methods—especially those involving complex system interactions.
 -->
 
-这听起来像科幻故事，却接近一次充分的<a id="ref-haza_stpa_advs"></a><a id="ref-stpa_advant"></a>STPA 危险分析所能提供的结果。方法总有限制，但我们的经验表明，STPA 可以发现比其他方法更多的系统缺陷，尤其是复杂交互引起的缺陷。
+这听起来像科幻故事，却接近一次充分的<a id="ref-haza_stpa_advs"></a><a id="ref-stpa_advant"></a>STPA 危害分析所能提供的结果。方法总有限制，但我们的经验表明，STPA 可以发现比其他方法更多的系统缺陷，尤其是复杂交互引起的缺陷。
 
 <!-- English original
 Hazard analysis fills gaps that exist in the other techniques that SREs use to engineer reliability into the system. It is a useful complement to these techniques, not a replacement for them. In fact, using them in combination is immensely powerful. Take Disaster Resilience Testing<a id="ref-id1995"></a> (see [“Training and Development”](10-Incident-Management-and-On-Call.md#ref-ch10_training_and_practice)), for example. A well-designed test provides actionable information about how a system responds when failures occur. SREs can see the repercussions of a violated assumption like “the database will always be available” or “the system will fail open when the quota manager is down.”
 -->
 
-危险分析可以填补 SRE 设计可靠性时其他技术留下的空白。把它们结合起来，效果很好。以灾难韧性测试<a id="ref-id1995"></a>（DiRT）为例，参见[培训与发展](10-incident-management-and-on-call.md#ref-ch10_training_and_practice)。设计良好的测试能提供可据以行动的信息，让团队了解故障发生时系统会怎样响应。站点可靠性工程师也能看到，当「数据库始终可用」或「配额管理器停机时系统将默认放行」等假设不成立，会发生什么。
+危害分析可以弥补 SRE 工程师在设计可靠系统时所用其他方法的不足。把它们结合起来，效果很好。以灾难韧性测试<a id="ref-id1995"></a>（DiRT）为例，参见[培训与发展](10-incident-management-and-on-call.md#ref-ch10_training_and_practice)。设计良好的测试能提供可据以行动的信息，让团队了解故障发生时系统会怎样响应。SRE 工程师也能看到，当「数据库始终可用」或「配额管理器停机时系统将默认放行」等假设不成立，会发生什么。
 
 <!-- English original
 The first limitation on DiRT test effectiveness is our imagination. Coming up with testable scenarios and knowing which ones to execute is more art than science. We often realize that a test would be useful in the aftermath of a bad incident—one in which our assumptions about how the system should behave were violated in a way that maximized surprise. Of course, the old maxim that “the best time to run a DiRT test is before the incident happens, and the next best time is right now” holds true. However, using a hazard analysis technique like STPA will *uncover the assumptions in the system design* and give you all the information you need to design and execute a DiRT test without the incident actually occurring. STPA produces the details you need to execute complex sequences of actions that could lead to failures, including multistep actions, coordination between multiple controllers, feedback-driven initiation, and *n*th-order indirect effects. This rich dataset replaces the open-ended imagination process in DiRT test design with something more rigorous and comprehensive.
@@ -1584,7 +1584,7 @@ DiRT 测试首先受限于我们的想象力。构思可测试的场景、选择
 Another reason to add hazard analysis to the SRE discipline is that most other techniques can be applied only after a system has been built (or at least after the development process). There is no way to DiRT test a design document or to run fault injection on a design. In contrast, we can run STPA on a design that exists on paper, modeling the system as a control structure and looking for unsafe behavior just as we would in a fully implemented system.
 -->
 
-把危险分析纳入 SRE 实践还有一个理由：多数技术要在系统建成后才能运用，至少也要等到开发完成。设计文档无法运行 DiRT 测试，更无法接受故障注入。STPA 则可以分析纸面设计。我们能像分析已实现的系统一样，为设计建立控制结构，查找其中可能出现的不安全行为。
+把危害分析纳入 SRE 实践还有一个理由：多数技术要在系统建成后才能运用，至少也要等到开发完成。设计文档无法运行 DiRT 测试，更无法接受故障注入。STPA 则可以分析纸面设计。我们能像分析已实现的系统一样，为设计建立控制结构，查找其中可能出现的不安全行为。
 
 <!-- English original
 The cost-effectiveness<a id="ref-id1996"></a> of catching problems during the design phase is obvious and well supported in the data. The cost of identifying and fixing a design flaw in the operational phase of a project—when the system is already running in production—is orders of magnitude higher than during the requirements or design phases. For example, a flaw that might take a team of engineers a full month to understand, fix, and deploy in a production system might take just one engineer one afternoon to fix in a design document. However, SRE has few tools that can be applied to design documents, aside from relying on experience to spot problems.
@@ -1602,7 +1602,7 @@ The cost-effectiveness<a id="ref-id1996"></a> of catching problems during the de
 >
 > 一位 Google 员工分享了自己的经历。
 >
-> > 我担任 Google 文档 SRE 团队负责人时，有位资深工程师特别善于预见设计问题。团队每逢要评审大型新设计，都会邀请这位同事参加。对方总能找出某个明显的薄弱点，例如遗漏的需求，或一种难以缓解的失效方式。大家很看重这项能力，经常请这位工程师教给其他 SRE。对方在设计文档读书会和培训中尝试了很多次，最终还是没人能接近对方的水平。STPA 则是一种人人都能学习、也能在整个组织中反复应用的方法。在 Google，我们发现，工程师学会 STPA 后，即使不做正式分析，也会用系统思维发现设计问题。
+> > 我担任 Google 文档 SRE 团队负责人时，有位资深工程师特别善于预见设计问题。团队每逢要评审大型新设计，都会邀请这位同事参加。对方总能找出某个明显的薄弱点，例如遗漏的需求，或一种发生后很难控制影响的失效方式。大家很看重这项能力，经常请这位工程师教给其他 SRE 工程师。对方在设计文档读书会和培训中尝试了很多次，最终还是没人能接近对方的水平。STPA 则是一种人人都能学习、也能在整个组织中反复应用的方法。在 Google，我们发现，工程师学会 STPA 后，即使不做正式分析，也会用系统思维发现设计问题。
 
 <!-- English original
 Another aspect of most SRE techniques that’s so obvious it’s easy to miss is that traditional techniques *all start with a failure*. Wheel of Misfortune trainings, fault injection, DiRT tests—these all start with something that fails or is in an abnormal state. This is so obvious that it hardly seems worth pointing out. However, if we really want to anticipate all the ways a system can fail, we have to include scenarios where no component fails but the system still can’t meet its goals. This is exactly how the Google Maps incident played out. No one component failure led to the problem—the people making the update followed established procedure, and the software ran as normal, but the incident occurred anyway. A good top-down hazard analysis technique like STPA can identify cases where components work as designed but interact in a way that results in a loss.
@@ -1698,7 +1698,7 @@ In contrast, traditional postmortems based on linear causality often produce rec
 
 - 补齐测试，防止同一种缺陷再次引入。哪些开发实践让缺陷当初进入了系统？
 - 把值班交给有能力应对服务可用性问题的新团队。公司层面的支持模式为什么容许人员不足的团队接手业务关键服务？
-- 修复导致 API 延迟增加的性能退化。生产就绪评审为什么没有在公开 API 上线时强制落实性能目标？
+- 修复导致 API 延迟增加的性能退化。生产就绪评审为什么在公开 API 上线时没有强制落实性能目标？
 
 <!-- English original
 Incident postmortems allow you to inspect the spills and shattered glass on the table’s surface. The focus is on cleaning up the mess (fixing the events) and applying a fresh protective coat to that specific area, hoping the same mess won’t happen again.
@@ -1759,12 +1759,12 @@ To conclude <a id="ref-id2006"></a><a id="ref-id2007"></a><a id="ref-id2008"></a
 
 | **传统 SRE 方法** | **安全工程（STPA／CAST）** |
 | --- | --- |
-| 事件难以完全避免。投入监控、工具和培训，快速发现事件并缓解影响。 | 用 STPA 预判事件，识别系统缺陷，并在事件发生前优先修正最严重的缺陷。 |
+| 事件难以完全避免。投入监控、工具和培训，在事件发生时迅速发现并止血。 | 用 STPA 预判事件，识别系统缺陷，并在事件发生前优先修正最严重的缺陷。 |
 | 开展事后复盘并跟进发现的问题。这往往属于事后处理症状。 | 从系统整体出发，在事件发生前找出并处理可能导致事件的因果因素。 |
-| 按过往证明能减少事件的最佳实践和生产准则设计系统。 | 对设计开展危险分析，找出并补上保障系统安全运行所需的缺失要求。 |
+| 按过往证明能减少事件的最佳实践和生产准则设计系统。 | 对系统设计开展危害分析，找出并补齐保障系统安全运行所需的要求。 |
 | 自底向上识别问题，从单个事件推断系统中的共性问题。 | 自顶向下识别问题，先明确系统正确运行必须具备的条件，再找出系统行为不满足这些条件的各处。 |
 | 处理复盘找出的所有根本原因，争取避免同类事件再发生。 | 用 CAST 识别影响事发决策的因果因素和系统性因素。处理这些因素，可以预防整类事件。 |
-| 通过无责复盘建立心理安全感，让团队尽可能多地学习。 | 建立既无责又有分析深度的*有效*复盘文化。避免评判个人，用 CAST 找出影响其决策的因素。 |
+| 不指责的复盘有助于建立心理安全感，让团队尽可能从事件中学习。 | 要建立*有效*的复盘文化，既要避免指责个人，也要深入分析。用 CAST 找出影响当事人决策的因素。 |
 
 <!-- English original
 <a id="sec-31"></a>
@@ -1782,7 +1782,7 @@ To conclude <a id="ref-id2006"></a><a id="ref-id2007"></a><a id="ref-id2008"></a
 In this section, we present some lessons we’ve learned as we have introduced forward-looking STPA and retrospective CAST to Google SREs. More than just introducing techniques, this involves a fundamental shift to systems thinking that, in many cases, changes how engineers look at a production system or design—even if they only participate in a single analysis.
 -->
 
-本节分享我们向 Google 的站点可靠性工程师介绍前瞻性的 STPA 和回顾性的 CAST 时积累的经验。采用这些方法也意味着转向系统思维。工程师哪怕只参加一次分析，对生产系统或设计的看法也可能发生改变。
+本节介绍我们在 Google 的 SRE 团队中推广 STPA 前瞻性危害分析和 CAST 回顾性事故分析时积累的经验。采用这些方法也意味着转向系统思维。工程师哪怕只参加一次分析，对生产系统或设计的看法也可能发生改变。
 
 <!-- English original
 <a id="sec-32"></a>
@@ -1806,13 +1806,13 @@ Google has <a id="ref-id2009"></a>seen significant benefit from applying STPA, e
 One of the biggest challenges with pitching STPA to your organization is that its value is not immediately clear or easy to grasp. The value of STPA is diverse and nuanced—it includes the new perspective gained from systems thinking, a new way to model software systems that enables deeper understanding, a method to thoroughly explore the space of unknown unknowns, and more. For someone involved in making decisions about resources and funding who sees many project proposals in a given planning period, a 15-minute pitch on STPA might initially make it sound like a miracle cure, leading to skepticism. We have encountered many industry stories of STPA advocates working for years to convince their organizations to adopt it—this is not an isolated challenge.
 -->
 
-在组织内介绍 STPA 时，一大难点是它的价值难以在短时间内说清。它带来的收益有多个层次，包括系统思维提供的新视角、能加深理解的软件系统建模方法，以及有助于系统查找那些事前连风险本身都意识不到的问题的方法。资源和经费的决策者在一个规划周期里往往要看很多提案。仅用 15 分钟介绍 STPA，很容易讲得像在推销一种包治百病的办法，引发质疑。我们听说过多个行业的推广者花了数年才说服组织采用它。这并不是个别情况。
+在组织内介绍 STPA 时，一大难点是它的价值难以在短时间内说清。它带来的收益有多个层次，包括系统思维提供的新视角、能加深理解的软件系统建模方法，以及有助于系统查找那些事前连风险本身都意识不到的问题的方法。决策者在一个规划周期里往往要看很多资源和经费相关的提案。仅用 15 分钟介绍 STPA，很容易讲得像在推销一种包治百病的办法，引发质疑。我们听说过多个行业的推广者花了数年才说服组织采用它，这并不是个别情况。
 
 <!-- English original
 Starting from <a id="ref-stpa_intorg_cst"></a>the top, one crucial selling point for adopting STPA is the immense return on investment achieved by applying it during the design phase. Leaders universally recognize that learning from incidents is inherently expensive, with costs manifesting in two ways: the direct impact cost (lost revenue, damaged customer trust, regulatory exposure) and the often more significant opportunity cost as engineering bandwidth is diverted from feature development to implementing postmortem remediation tasks. This illustrates the hidden cost of incidents: the cost of design flaws increases exponentially over time. [Figure 12-11](#ref-ch12_fig11) visually confirms this principle, demonstrating qualitatively how the opportunity cost of fixes increases as flaw discovery shifts later in the development cycle.
 -->
 
-从管理层推动采用时，<a id="ref-stpa_intorg_cst"></a>一个有说服力的理由是，设计阶段应用 STPA 能带来很高的投资回报。管理者普遍明白，从已经发生的事件中学习代价很高。除了收入损失、客户信任受损和监管风险等直接成本，还要考虑工程人员因此暂停功能开发、转去实施事后改进措施的机会成本，后者往往更高。这就是事件的一项隐性成本，设计缺陷处理得越晚，成本就可能以指数级增长。[图 12-11](#ref-ch12_fig11)定性展示了在开发周期的不同阶段才发现缺陷时，修复的机会成本如何变化。
+从管理层推动采用时，<a id="ref-stpa_intorg_cst"></a>一个有说服力的理由是，设计阶段应用 STPA 能带来很高的投资回报。管理者普遍明白，从已经发生的事件中学习代价很高。除了收入损失、客户信任受损和监管风险等直接成本，还要考虑工程人员因此暂停功能开发、转去实施事后改进措施的机会成本，这比直接成本要更高。这就是事件的一项隐性成本，设计缺陷处理得越晚，成本就可能以指数级增长。[图 12-11](#ref-ch12_fig11)定性展示了在开发周期的不同阶段才发现缺陷时，修复的机会成本如何变化。
 
 <!-- English original
 <a id="ref-ch12_fig11"></a>
@@ -1870,7 +1870,7 @@ As you talk to others about STPA, you’ll encounter people who have heard or re
 **Misconception: An STPA project requires weeks or months of investment from many engineers.**
 -->
 
-**误解一。一次 STPA 分析需要很多工程师投入数周甚至数月**
+**误解一：一次 STPA 分析需要很多工程师投入数周甚至数月**
 
 <!-- English original
 This misconception likely comes from STPA’s original application to safety-critical systems, such as in the aerospace and nuclear power industries. In these industries, where design flaws can lead to loss of life, there are strict requirements for safety analysis, and months of exhaustive analysis are justified. Outside of these requirements, the duration of an STPA project is primarily governed by scope and SME availability. For noncritical software and human systems, you can reduce the time required to run STPA by narrowing the scope of the analysis—for example, by prioritizing only the most critical UCAs. At Google, thanks to investment in training a few STPA experts and increased efficiency through experience, we have successfully completed limited-scope STPAs in less than a week, with only one or two SMEs.
@@ -1882,7 +1882,7 @@ This misconception likely comes from STPA’s original application to safety-cri
 **Misconception: STPA does not identify novel design flaws.**
 -->
 
-**误解二。STPA 找不出原本未知的设计缺陷**
+**误解二：STPA 找不出原本未知的设计缺陷**
 
 <!-- English original
 When we run STPA, domain experts outside the analysis often look at the results and say that the identified design flaws are obvious. This is another example of hindsight bias. Our experience shows that when SMEs participate in STPA and model their systems using control–feedback loops, they frequently find design problems that were previously unknown. This method is effective for two main reasons. First, it shifts the focus from data flow (what the system does to achieve its goals) to inadequate control (what the system is not doing to prevent incidents). This is a helpful contrast to traditional analyses that focus only on how data moves through the system. Second, STPA allows for the analysis of interactions between *people* and software, in contrast to traditional analyses that focus on just the software parts. These human factors analyses are a significant source of novel design flaw discoveries.
@@ -1894,13 +1894,13 @@ When we run STPA, domain experts outside the analysis often look at the results 
 **Misconception: If I run STPA, I’ll end up with a huge list of issues and vulnerabilities. My backlog is filled with fixes for things I already know about, so it will be difficult or impossible to justify addressing all those issues.**
 -->
 
-**误解三。STPA 会找出大量问题，而现有待办任务已经排满，没办法处理这么多新问题**
+**误解三：STPA 会找出大量问题，而现有待办任务已经排满，没办法处理这么多新问题**
 
 <!-- English original
 Again, you don’t necessarily have to run an exhaustive STPA. You might end up with only a few findings, but those findings might involve significant risks! However, there’s a more subtle argument here: suppose you do end up with a long list of findings. While seeing so many vulnerabilities listed together might be scary, it’s also really powerful—you might realize that the known risk you’ve been spending significant resources to mitigate pales in comparison to a newly discovered risk. Even more impactful, we often discover patterns in STPA results where a single mitigation eliminates an entire class of vulnerabilities.
 -->
 
-STPA 可以在有限范围内开展。即使只找到几个问题，也可能涉及重大风险。如果发现确实很多，集中看到这些薄弱点也有价值。团队可能会意识到，自己一直投入大量资源缓解的已知风险，其重要性远低于新发现的风险。进一步观察还常能发现共性，从而用一项缓解措施消除整类薄弱点。
+STPA 可以在有限范围内开展。即使只找到几个问题，也可能涉及重大风险。如果发现确实很多，集中看到这些薄弱点也有价值。团队可能在集中梳理时意识到，自己一直投入大量资源控制的已知风险，其重要性远低于 STPA 新发现的风险。进一步观察还常能发现共性，从而用一项改进措施消除整类薄弱点。
 
 <!-- English original
 Additionally, applying STPA during the design phase can produce a list of design flaws that are often simple to resolve, sometimes requiring only minor edits to the design document or diagrams. Making these simple fixes at this stage represents the most economical use of engineering resources, compared to more costly incident response and post-incident remediation efforts.
@@ -1912,13 +1912,13 @@ Additionally, applying STPA during the design phase can produce a list of design
 Finally, consider the core objective of your analysis: is the goal to maximize learning about the system, or merely to minimize the number of required mitigations? If the objective is learning, then a comprehensive list of causal factors and associated required mitigations is expected. Moreover, not all required mitigations need immediate action; some will be quick wins, while others will be long-term projects. Therefore, the outputs of STPA are useful for organizing your plans and allocating resources.
 -->
 
-最后，先明确分析的主要目标。团队是想充分了解系统，还是只想把需要采取的缓解措施减到最少？如果目标是学习，那么得到一份完整的因果因素及相应缓解措施清单很正常。清单上的措施也可以分期落实，有的可快速完成，有的需要长期项目。STPA 的结果正好能帮助团队安排计划和分配资源。
+最后，先明确分析的主要目标。团队是想充分了解系统，还是只想把必须实施的风险控制措施减到最少？如果目标是学习，那么得到一份完整的因果因素及相应风险控制措施的清单很正常。清单上的措施也可以分期落实，有的可快速完成，有的需要长期项目。STPA 的结果正好能帮助团队安排计划和分配资源。
 
 <!-- English original
 **Misconception: To lead an analysis using STPA, you need years of formal training.**
 -->
 
-**误解四。主导 STPA 分析需要多年正规培训**
+**误解四：主导 STPA 分析需要多年正规培训**
 
 <!-- English original
 While it’s true that you can’t learn to run a maximally efficient and effective STPA process from a single tutorial or class, you can still achieve benefits from your first efforts to apply STPA. The Maps data updates approval STPA, described earlier in this chapter, is an example of an early STPA we ran. The Googlers running the analysis had little experience with STPA, and although it took longer than it might have with an experienced team, the analysis was still successful. When you’re in the early stages of learning STPA, it’s important to seek expert guidance (e.g., the courses and certification from the [STAMP Institute](https://home.stamp-institute.com)) to ensure that you are following the methodology correctly. In our case, this initial success provided the momentum to keep going with additional STPA projects in other areas. Since these initial analyses, we have gained enough experience to run STPA on our own, and we are continually improving our efficiency and <a id="ref-id2012"></a>effectiveness.
@@ -2056,7 +2056,7 @@ Leaders often question whether CAST is scalable enough for complex sociotechnica
 Leaders also want to know if CAST can be executed quickly in a fast-paced environment. Although CAST can take longer than a traditional postmortem, we mitigate this by sharing the findings and recommendations as they are produced. This provides rapid insights without waiting for a final report. We also provide descriptive statistics on the effort required for CAST and postmortems to illustrate the return on investment of both methods over time.
 -->
 
-管理层也关心 CAST 能否跟上紧凑的工作节奏。CAST 可能比传统复盘耗时，但可以随着分析推进随时分享发现和建议，让团队不用等最终报告就能获得有用信息。我们还记录并比较两种方法的投入，以说明它们长期的投资回报。
+管理层也关心 CAST 能否跟上紧凑的工作节奏。CAST 可能比传统复盘耗时，但可以随着分析推进随时分享发现和建议，让团队不用等最终报告就能获得有用信息。我们还汇总两种方法各自所需的投入，以便说明它们的长期投资回报。
 
 <!-- English original
 The CAST analysis of the misnamed cities incident described earlier showed that CAST is more expensive in terms of time, but it provides many more insights than a traditional postmortem (see [Table 12-4](#ref-ch12_table_04)). In addition, the insights from CAST are broader in scope than what we find when we look at the software components alone. CAST identified much deeper systemic issues that contributed to the incident, enabling us to see system-wide flaws and<a id="ref-id2015"></a> longer-term issues.
@@ -2106,7 +2106,7 @@ The CAST analysis of the misnamed cities incident described earlier showed that 
 This chapter provided an overview of how forward-looking STPA and retrospective CAST work, and why SREs should be interested. We showed the impact these methods can have through real-world examples, and we discussed some of the challenges to adopting STPA and CAST in an organization along with ways to address these challenges. We can’t teach you how to run STPA or CAST in a single chapter, but there are many online resources that can help you build knowledge and even achieve certification. For more information, see the [MIT Partnership for Systems Approaches to Safety and Security](https://oreil.ly/V6OrQ).
 -->
 
-本章概述了前瞻性的 STPA 和回顾性的 CAST 怎样开展，以及它们对站点可靠性工程师有什么价值。我们通过实例展示了两种方法的成效，也讨论了组织采用它们时可能遇到的困难和应对方式。本章只能提供入门概览，网上还有不少资料可以帮助读者深入学习或取得认证。详情可参阅[麻省理工学院系统安全与安保合作项目](https://oreil.ly/V6OrQ)。
+本章介绍了如何用 STPA 开展前瞻性危害分析、如何用 CAST 开展回顾性事故分析，以及这两种方法对 SRE 工程师的价值。我们通过实例展示了两种方法的成效，也讨论了组织采用它们时可能遇到的困难和应对方式。本章只能提供入门概览，网上还有不少资料可以帮助读者深入学习或取得认证。详情可参阅[麻省理工学院系统安全与安保合作项目](https://oreil.ly/V6OrQ)。
 
 <!-- English original
 STPA and CAST have the potential to transform Site Reliability Engineering. As Ben Treynor Sloss discussed in [season 3, episode 3 of *The Prodcast*](https://sre.google/prodcast/#season3-episode3), STPA shifts proactive reliability toward pure engineering:

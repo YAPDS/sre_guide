@@ -490,7 +490,7 @@ Because of Google’s size and scale, it’s safe to assume that at any given mo
 Large-scale systems are inherently hazardous because changes to individual components can combine to form unexpected emergent properties.<sup><a id="ref-id1917-marker"></a>[13](#ref-id1917)</sup> These systems undergo continuous changes while under continuous usage, making it impossible to isolate system components in either space or time. For example, at any point in time, Google’s systems are continuously reconciling the production environment with the current state of the monorepo.<sup><a id="ref-id1918-marker"></a>[14](#ref-id1918)</sup>
 -->
 
-大规模系统本质上是危险的，因为单个组件的改变可以结合形成出乎意料的出现属性。 <sup><a id="ref-id1917-marker"></a>[13](#ref-id1917)</sup> 这些系统在持续使用时会经历持续的变化，使得系统组件无法在空间或时间上孤立。例如，在任何时间点，Google 的系统都在不断调和生产环境与单列波的当前状态。 <sup><a id="ref-id1918-marker"></a>[14](#ref-id1918)</sup>
+大规模系统本身就存在危险，因为不同组件的变更相互作用，可能产生意料之外的涌现属性。<sup><a id="ref-id1917-marker"></a>[13](#ref-id1917)</sup> 系统在持续运行的同时不断变化，很难在空间或时间上将各组件隔开。例如，Google 的系统持续将生产环境与单体代码库的当前状态同步。<sup><a id="ref-id1918-marker"></a>[14](#ref-id1918)</sup>
 
 <!-- English original
 **Reliability and other quality attributes (e.g., performance, security) are a high priority.**
@@ -550,7 +550,7 @@ Since many of our platforms need to support a multitude of both known existing a
 For complex sociotechnical systems, traditional accident causality models based on a linear chain of events can be inadequate. An alternative approach is to use systems theory, as in <a id="ref-id1926"></a>Nancy Leveson’s<a id="ref-id1927"></a><a id="ref-id1928"></a> Systems-Theoretic Accident Model and Processes (STAMP) causality model.<sup><a id="ref-id1929-marker"></a>[16](#ref-id1929)</sup> STAMP provides techniques for deeper system analysis, such as CAST,<sup><a id="ref-id1930-marker"></a>[17](#ref-id1930)</sup> for retrospective incident analysis and STPA<sup><a id="ref-id1931-marker"></a>[18](#ref-id1931)</sup> for proactive hazard analysis. We discuss STAMP, STPA, and CAST in more detail, with real-life examples, in [Chapter 12](12-Safety-Engineering-for-SRE-with-STPA-and-CAST.md#ref-ch12).
 -->
 
-对于复杂的社会技术系统，基于线性事件链的传统事故因果模型可能不够完善。另一种思路是运用系统理论，例如 <a id="ref-id1926"></a>Nancy Leveson 提出的<a id="ref-id1927"></a><a id="ref-id1928"></a>系统理论事故模型与过程（STAMP）因果模型。<sup><a id="ref-id1929-marker"></a>[16](#ref-id1929)</sup> STAMP 提供了深入分析系统的技术，例如用于回顾性事件分析的 CAST<sup><a id="ref-id1930-marker"></a>[17](#ref-id1930)</sup> 和用于主动分析危险的 STPA<sup><a id="ref-id1931-marker"></a>[18](#ref-id1931)</sup>。我们将在[第 12 章](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-ch12)结合真实案例详细讨论 STAMP、STPA 和 CAST。
+对于复杂的社会技术系统，基于线性事件链的传统事故因果模型可能不够完善。另一种思路是运用系统理论，例如 <a id="ref-id1926"></a>Nancy Leveson 提出的<a id="ref-id1927"></a><a id="ref-id1928"></a>系统理论事故模型与过程（STAMP）因果模型。<sup><a id="ref-id1929-marker"></a>[16](#ref-id1929)</sup> STAMP 提供了深入分析系统的技术，例如用于回顾性事件分析的 CAST<sup><a id="ref-id1930-marker"></a>[17](#ref-id1930)</sup> 和用于开展前瞻性危害分析的 STPA<sup><a id="ref-id1931-marker"></a>[18](#ref-id1931)</sup>。我们将在[第 12 章](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-ch12)结合真实案例详细讨论 STAMP、STPA 和 CAST。
 
 <!-- English original
 <a id="ref-ch11_case_studies"></a>
