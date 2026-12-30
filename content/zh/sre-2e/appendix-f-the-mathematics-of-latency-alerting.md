@@ -32,13 +32,13 @@ Formally, assume that there <a id="ref-lat-alrtstats"></a><a id="ref-alrtstats_l
 You partition the workloads $W$ into $N$ distinct and disjoint cohorts $C_i$, where $1 \le i \le N$, such that $\bigcup_{i \le N} C_i = W$.
 -->
 
-将工作量$W$分成$N$ 不同且不相连的组群$C_i$，其中$1 \le i \le N$，即$\bigcup_{i \le N} C_i = W$。
+将工作量$W$分成$N$ 不同且不相连的组群$C_\mathit{i}$，其中$1 \le i \le N$，即$\bigcup_\mathit{i \le N} C_\mathit{i} = W$。
 
 <!-- English original
 Because each workload is (essentially) unique—they may write to different files, compute on different data, be executed on different clusters, etc.—you must cluster workloads in a fuzzy way that captures human expectations of equivalence. Cohorts need to be fine-grained enough to separate workloads with distinct behavior and coarse enough to maintain a reasonable signal-to-noise ratio. A cohort $C_i$ is considered “meaningful” if it meets a minimum cardinality threshold $B$ (e.g., $B \ge 10{,}000$), and its variance is small relative to its mean:
 -->
 
-由于每项工作量（基本上）都是独特的，它们可能写到不同的文件，根据不同的数据计算，在不同组别上执行，因此，必须模糊地将工作量分组，以体现人类对等的期望。科霍特需要精细的分泌，以区分具有不同行为和粗糙性的工作量，以保持合理的信号对噪比。一组$C_i$如果符合最低临界值，则被视为“有意义的”。$B$（例如，$B \ge 10{,}000$），其差异与其平均值相比很小：
+由于每项工作量（基本上）都是独特的，它们可能写到不同的文件，根据不同的数据计算，在不同组别上执行，因此，必须模糊地将工作量分组，以体现人类对等的期望。科霍特需要精细的分泌，以区分具有不同行为和粗糙性的工作量，以保持合理的信号对噪比。一组$C_\mathit{i}$如果符合最低临界值，则被视为“有意义的”。$B$（例如，$B \ge 10{,}000$），其差异与其平均值相比很小：
 
 <!-- English original
 $$
@@ -47,7 +47,7 @@ $$
 -->
 
 $$
-\operatorname{CV}(C_i) = \frac{\sqrt{\operatorname{Var}(m(C_i))}}{\bar{m}(C_i)} \le K
+\operatorname{CV}(C_\mathit{i}) = \frac{\sqrt{\operatorname{Var}(m(C_\mathit{i}))}}{\bar{m}(C_\mathit{i})} \le K
 $$
 
 <!-- English original
@@ -76,7 +76,7 @@ The goal is to maximize the number of workloads that fall into these meaningful 
 Once cohorts have been defined, compute baseline performance expectations. For simplicity, you can assume that for a given cohort $C_i$, the performance of its workloads is independent and identically distributed, following an underlying normal distribution:
 -->
 
-一旦确定了组别，就计算基线业绩预期值。简而言之，你可以假设，对于某一组人$C_i$，其工作量的履行是独立和相同的分配，遵循一个基本的正常分配：
+一旦确定了组别，就计算基线业绩预期值。简而言之，你可以假设，对于某一组人$C_\mathit{i}$，其工作量的履行是独立和相同的分配，遵循一个基本的正常分配：
 
 <!-- English original
 $$
@@ -85,14 +85,14 @@ $$
 -->
 
 $$
-m(w) \sim N(\mu_i, \sigma_i^2) \quad \text{for } w \in C_i
+m(w) \sim N(\mu_\mathit{i}, \sigma_\mathit{i}^2) \quad \text{for } w \in C_\mathit{i}
 $$
 
 <!-- English original
 In practice, we use a 30- to 60-day baseline dataset to estimate the mean $\mu_i$ and standard deviation $\sigma_i$ of the measure for each cohort.
 -->
 
-实际上，我们使用一个 30-60 天的基准数据集来估计每组的计量的平均值$\mu_i$和标准偏差$\sigma_i$。
+实际上，我们使用一个 30-60 天的基准数据集来估计每组的计量的平均值$\mu_\mathit{i}$和标准偏差$\sigma_\mathit{i}$。
 
 <!-- English original
 This statistical model enables you to compute the likelihood of any particular observation using the standard score, or *z*-score, which measures the number of standard deviations an observation is from the mean:
@@ -107,14 +107,14 @@ $$
 -->
 
 $$
-z_w = \frac{m(w) - \mu_i}{\sigma_i}, \quad \text{for } w \in C_i
+z_\mathit{w} = \frac{m(w) - \mu_\mathit{i}}{\sigma_\mathit{i}}, \quad \text{for } w \in C_\mathit{i}
 $$
 
 <!-- English original
 For stationary, well-behaved measures, *z*-scores will follow a standard normal ($N(0,1)$) distribution. For a given *z*-score threshold, $z_{\mathrm{thr}}$ (e.g., $z_{\mathrm{thr}} = 2$), we define our detection metric as the observed proportion of workloads in a test set, $W_{\mathrm{test}}$, with *z*-scores greater than $z_{\mathrm{thr}}$:
 -->
 
-对于固定的，行为良好的措施，*编号* - 得分会遵循标准的正常（$N(0,1)$）分布。对于一个给定*编号*-分数阈值，$z_{\mathrm{thr}}$（例如$z_{\mathrm{thr}} = 2$），我们定义了检测度量，即检测组中观察到的工作量比例，$W_{\mathrm{test}}$，*编号*-分数大于$z_{\mathrm{thr}}$：
+对于固定的，行为良好的措施，*编号* - 得分会遵循标准的正常（$N(0,1)$）分布。对于一个给定*编号*-分数阈值，$z_\mathit{thr}$（例如$z_\mathit{thr} = 2$），我们定义了检测度量，即检测组中观察到的工作量比例，$W_\mathit{test}$，*编号*-分数大于$z_\mathit{thr}$：
 
 <!-- English original
 $$
@@ -123,7 +123,7 @@ $$
 -->
 
 $$
-D(W_{\mathrm{test}}, z_{\mathrm{thr}}) = \frac{\left\lvert \{w \in W_{\mathrm{test}} : z_w > z_{\mathrm{thr}}\} \right\rvert}{\left\lvert W_{\mathrm{test}} \right\rvert}
+D(W_\mathit{test}, z_\mathit{thr}) = \frac{\left\lvert \{w \in W_\mathit{test} : z_\mathit{w} > z_\mathit{thr}\} \right\rvert}{\left\lvert W_\mathit{test} \right\rvert}
 $$
 
 <!-- English original

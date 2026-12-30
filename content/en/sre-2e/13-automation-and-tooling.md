@@ -253,11 +253,11 @@ Deciding <a id="ref-autom_frmwrkdec"></a>when to automate requires a balanced ap
 The foundation of any automation decision is a cost-benefit analysis. While the inputs often require estimation, this formula provides a clear starting point:
 
 $$
-\text{Costs} = \text{cost}_{\text{initial}} + \text{cost}_{\text{ongoing}} \times \text{system lifespan}
+\text{Costs} = \text{cost}_\mathit{initial} + \text{cost}_\mathit{ongoing} \times \text{system lifespan}
 $$
 
 $$
-\text{Savings} = \text{time}_{\text{task}} \times \text{frequency} \times \text{system lifespan}
+\text{Savings} = \text{time}_\mathit{task} \times \text{frequency} \times \text{system lifespan}
 $$
 
 While savings exceeding costs is a great initial indicator for the viability of a project, engineers tend to underestimate both initial and ongoing costs—especially the effort needed to adapt automation to evolving systems—so you must take care when performing this estimation. Furthermore, a positive return on investment is not a green light; it is simply an input into the final decision-making process. Not only must you evaluate the nonquantifiables, as described in the next section, but you also must always weigh an automation project against other potential automation projects to ensure the team is tackling the highest-impact work first.

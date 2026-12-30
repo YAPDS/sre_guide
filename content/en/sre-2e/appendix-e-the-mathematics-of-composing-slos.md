@@ -24,28 +24,28 @@ Assume you have a Service A that calls Service B and then Service C. Their avail
 - Service B has 80% availability, so its failure probability is:
 
   $$
-  p_{\mathrm{fail}(B)} = 1 - 0.80 = 0.2
+  p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(B)} = 1 - 0.80 = 0.2
   $$
 - Service C has 90% availability, so its failure probability is:
 
   $$
-  p_{\mathrm{fail}(C)} = 1 - 0.90 = 0.1
+  p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(C)} = 1 - 0.90 = 0.1
   $$
 
 Assuming their failures are statistically independent, the probability of a successful call to Service A is the product of the success probabilities of its dependencies:
 
 $$
-P(A_{\mathrm{success}}) = P(B_{\mathrm{success}}) \times P(C_{\mathrm{success}})
+P(A_\mathit{success}) = P(B_\mathit{success}) \times P(C_\mathit{success})
 $$
 
 $$
-P(A_{\mathrm{success}}) = (1 - p_{\mathrm{fail}(B)}) \times (1 - p_{\mathrm{fail}(C)})
+P(A_\mathit{success}) = (1 - p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(B)}) \times (1 - p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(C)})
 $$
 
 Plugging in our numbers:
 
 $$
-P(A_{\mathrm{success}}) = (1 - 0.2) \times (1 - 0.1) = 0.8 \times 0.9 = 0.72
+P(A_\mathit{success}) = (1 - 0.2) \times (1 - 0.1) = 0.8 \times 0.9 = 0.72
 $$
 
 This means the highest possible availability for Service A is 72%.
@@ -56,22 +56,22 @@ This means the highest possible availability for Service A is 72%.
 
 In a parallel hedging <a id="ref-id2967"></a>pattern, a request fails only if *all* parallel calls fail.
 
-Use the same Services B and C. The probability that Service A fails, $p_{\mathrm{fail}(A)}$, is the probability that both B and C fail. Assuming independent failures, you can calculate this by multiplying their individual failure probabilities:
+Use the same Services B and C. The probability that Service A fails, $p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(A)}$, is the probability that both B and C fail. Assuming independent failures, you can calculate this by multiplying their individual failure probabilities:
 
 $$
-p_{\mathrm{fail}(A)} = p_{\mathrm{fail}(B)} \times p_{\mathrm{fail}(C)}
+p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(A)} = p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(B)} \times p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(C)}
 $$
 
 Plugging in our numbers:
 
 $$
-p_{\mathrm{fail}(A)} = 0.2 \times 0.1 = 0.02
+p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(A)} = 0.2 \times 0.1 = 0.02
 $$
 
 This gives Service A a failure probability of only 2%. The resulting availability for Service A is:
 
 $$
-P(A_{\mathrm{success}}) = 1 - p_{\mathrm{fail}(A)} = 1 - 0.02 = 0.98
+P(A_\mathit{success}) = 1 - p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(A)} = 1 - 0.02 = 0.98
 $$
 
 With this architecture, Service A can achieve 98% availability.

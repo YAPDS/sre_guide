@@ -66,12 +66,12 @@ Assume you have a Service A that calls Service B and then Service C. Their avail
 - 服务 B 的可用性为 80%，因此失败概率为：
 
   $$
-  p_{\mathrm{fail}(B)} = 1 - 0.80 = 0.2
+  p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(B)} = 1 - 0.80 = 0.2
   $$
 - 服务 C 的可用性为 90%，因此失败概率为：
 
   $$
-  p_{\mathrm{fail}(C)} = 1 - 0.90 = 0.1
+  p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(C)} = 1 - 0.90 = 0.1
   $$
 
 <!-- English original
@@ -87,7 +87,7 @@ $$
 -->
 
 $$
-P(A_{\mathrm{success}}) = P(B_{\mathrm{success}}) \times P(C_{\mathrm{success}})
+P(A_\mathit{success}) = P(B_\mathit{success}) \times P(C_\mathit{success})
 $$
 
 <!-- English original
@@ -97,7 +97,7 @@ $$
 -->
 
 $$
-P(A_{\mathrm{success}}) = (1 - p_{\mathrm{fail}(B)}) \times (1 - p_{\mathrm{fail}(C)})
+P(A_\mathit{success}) = (1 - p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(B)}) \times (1 - p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(C)})
 $$
 
 <!-- English original
@@ -113,7 +113,7 @@ $$
 -->
 
 $$
-P(A_{\mathrm{success}}) = (1 - 0.2) \times (1 - 0.1) = 0.8 \times 0.9 = 0.72
+P(A_\mathit{success}) = (1 - 0.2) \times (1 - 0.1) = 0.8 \times 0.9 = 0.72
 $$
 
 <!-- English original
@@ -144,7 +144,7 @@ In a parallel hedging <a id="ref-id2967"></a>pattern, a request fails only if *a
 Use the same Services B and C. The probability that Service A fails, $p_{\mathrm{fail}(A)}$, is the probability that both B and C fail. Assuming independent failures, you can calculate this by multiplying their individual failure probabilities:
 -->
 
-仍然使用上面的服务 B 和 C。服务 A 的失败概率 $p_{\mathrm{fail}(A)}$ 等于 B 和 C 同时失败的概率。假设故障相互独立，将两者各自的失败概率相乘即可：
+仍然使用上面的服务 B 和 C。服务 A 的失败概率 $p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(A)}$ 等于 B 和 C 同时失败的概率。假设故障相互独立，将两者各自的失败概率相乘即可：
 
 <!-- English original
 $$
@@ -153,7 +153,7 @@ $$
 -->
 
 $$
-p_{\mathrm{fail}(A)} = p_{\mathrm{fail}(B)} \times p_{\mathrm{fail}(C)}
+p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(A)} = p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(B)} \times p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(C)}
 $$
 
 <!-- English original
@@ -169,7 +169,7 @@ $$
 -->
 
 $$
-p_{\mathrm{fail}(A)} = 0.2 \times 0.1 = 0.02
+p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(A)} = 0.2 \times 0.1 = 0.02
 $$
 
 <!-- English original
@@ -185,7 +185,7 @@ $$
 -->
 
 $$
-P(A_{\mathrm{success}}) = 1 - p_{\mathrm{fail}(A)} = 1 - 0.02 = 0.98
+P(A_\mathit{success}) = 1 - p_{\small{\rule{0pt}{0.8em}}\mathit{fail}(A)} = 1 - 0.02 = 0.98
 $$
 
 <!-- English original
