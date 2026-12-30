@@ -15,6 +15,7 @@
 {{ with .Params.previous }}{{ with $book.GetPage . }}<a href="{{ .RelPermalink }}" rel="prev"><small>← {{ T "previous" }}</small>{{ .Title }}</a>{{ end }}{{ end }}
 {{ with .Params.following }}{{ with $book.GetPage . }}<a href="{{ .RelPermalink }}" rel="next"><small>{{ T "next" }} →</small>{{ .Title }}</a>{{ end }}{{ end }}
 </nav>
+{{ partial "review-comments.html" . }}
 </main>
 <aside class="toc">{{ if .Fragments.Headings }}<strong>{{ T "onpage" }}</strong>{{ partial "toc.html" .Fragments.Headings }}{{ end }}</aside>
 </div>

@@ -7,6 +7,45 @@ const filter = dialog.querySelector('select');
 const results = dialog.querySelector('.results');
 let pages;
 
+const commentThread = document.querySelector('#comment-thread');
+if (commentThread) {
+  const commentToggle = document.querySelector('#comment-toggle');
+  const commentLoading = document.querySelector('#comment-loading');
+  const commentError = document.querySelector('#comment-error');
+  const commentScript = commentThread.querySelector('script');
+  let commentTimeout;
+  const finishCommentLoading = failed => {
+    clearTimeout(commentTimeout);
+    commentLoading.hidden = true;
+    commentError.hidden = !failed;
+  };
+  commentScript.addEventListener('error', () => finishCommentLoading(true));
+  addEventListener('message', event => {
+    if (event.origin !== 'https://utteranc.es' || event.data?.type !== 'resize' || !(event.data.height > 0)) return;
+    const frame = commentThread.querySelector('.utterances-frame');
+    if (frame && event.source === frame.contentWindow) finishCommentLoading(false);
+  });
+  const setCommentsOpen = open => {
+    commentThread.hidden = !open;
+    commentToggle.setAttribute('aria-expanded', open);
+    if (open && !commentLoading.hidden) {
+      commentTimeout ??= setTimeout(() => finishCommentLoading(true), 15000);
+    }
+  };
+  commentToggle.addEventListener('click', () => setCommentsOpen(commentThread.hidden));
+  document.querySelector('#comment-jump').addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    setCommentsOpen(true);
+    requestAnimationFrame(() => commentToggle.focus({preventScroll:true}));
+  });
+  const openCommentLink = () => {
+    if (location.hash === '#comments') setCommentsOpen(true);
+  };
+  addEventListener('hashchange', openCommentLink);
+  openCommentLink();
+  if (new URLSearchParams(location.search).has('utterances')) setCommentsOpen(true);
+}
+
 function showSide(open) {
   if (!side) return;
   side.classList.toggle('open', open);
