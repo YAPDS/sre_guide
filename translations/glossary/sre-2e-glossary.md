@@ -53,7 +53,8 @@ SRE 的含义随上下文变化。指学科时用“站点可靠性工程”，�
 | on-call rotation | | 轮值 |
 | outage | | 服务中断 |
 | downtime | | 停机时间 |
-| mitigation | | 缓解措施（名词），缓解影响（动作） |
+| mitigation | | 止血措施（名词），止血（动作） |
+| mitigate | | 止血 |
 | root cause | | 根本原因 |
 | root cause analysis | | 根因分析 |
 | postmortem | | 事后复盘 |
