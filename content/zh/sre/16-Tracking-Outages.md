@@ -12,9 +12,9 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-撰稿人：加布-克拉贝
+撰稿人：Gabe Krabbe
 
-编辑：丽莎-凯里
+编辑：Lisa Carey
 
 <a id="idm46158848657944"></a>只有从已知基线出发并跟踪进展情况，才有可能逐步提高可靠性。我们的停电跟踪器 "Outalator "就是我们用来实现这一目标的工具之一。Outalator 是一个被动接收我们的监控系统发送的所有警报的系统，允许我们对这些数据进行注释、分组和分析。
 

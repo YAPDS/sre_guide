@@ -12,9 +12,9 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-编剧：亚历克斯-佩里和马克斯-卢贝
+编剧：Alex Perry 和 Max Luebbe
 
-编辑：戴安娜-贝茨
+编辑：Diane Bates
 
 > 如果没试过，就当它坏了。
 >
@@ -570,7 +570,7 @@ $$0.99^{\frac{1}{2 \times 21000}}$$
 
 <a id="idm46158848473736"></a>
 
-<sup><a href="#idm46158848473736-marker">7</a></sup>关于这一主题的更多信息，我们强烈推荐我们的前同事、前 Googler 麦克-布兰德（Mike Bland）所写的<a href="../bibliography/#Bla14">[Bla14]</a>。
+<sup><a href="#idm46158848473736-marker">7</a></sup>关于这一主题的更多信息，我们强烈推荐我们的前同事、前 Googler Mike Bland所写的<a href="../bibliography/#Bla14">[Bla14]</a>。
 
 <a id="idm46158848463896"></a>
 

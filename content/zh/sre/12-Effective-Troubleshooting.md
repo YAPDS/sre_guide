@@ -12,15 +12,15 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-作者：克里斯-琼斯
+作者：Chris Jones
 
 > 请注意，成为专家不仅仅是了解一个系统应该如何工作。  要想成为专家，就必须研究系统失灵的原因。
 >
-> 布莱恩-雷德曼
+> Brian Redman
 
 > 事情做对的方式是事情做错的方式的特例。
 >
-> 约翰-阿尔斯波
+> John Allspaw
 
 <a id="idm46158849153960"></a>对于操作分布式计算系统的人来说，故障排除是一项至关重要的技能，特别是对于 SRE 而言，但它通常被视为一项与生俱来的技能，有些人具备，有些人则不具备。  造成这种假设的原因之一是，对于那些经常排除故障的人来说，这是一个根深蒂固的过程；解释<em>如何</em>排除故障很难，就像解释如何骑自行车一样。然而，我们相信故障排除是可学可教的。
 
@@ -247,9 +247,9 @@ CPU 时间用在了服务器的<strong>什么地方</strong>？  对服务器进
 
 ## 负面结果具有魔力 {#section-17}
 
-作者：兰德尔-博塞蒂
+作者：Randall Bosetti
 
-编辑：琼-温特
+编辑：Joan Wendt
 
 <a id="idm46158849008984"></a>负面 "结果是指没有达到预期效果的实验结果，也就是任何没有按计划进行的实验。  这包括新的设计、启发式方法或人类流程未能改进其所替代的系统。
 
@@ -379,7 +379,7 @@ CPU 时间用在了服务器的<strong>什么地方</strong>？  对服务器进
 
 <a id="idm46158849126792"></a>
 
-<sup><a href="#idm46158849126792-marker">4</a></sup>由马里兰大学医学院的西奥多-伍德沃德于 20 世纪 40 年代提出。 <a href="https://en.wikipedia.org/wiki/Zebra_(medicine)"><em>见 https://en.wikipedia.org/wiki/Zebra_(医学)</em></a>。  这在某些领域行之有效，但在某些系统中，整类故障可能是可以消除的：例如，使用设计良好的集群文件系统意味着延迟问题不太可能是由单个死磁盘引起的。
+<sup><a href="#idm46158849126792-marker">4</a></sup>由马里兰大学医学院的 Theodore Woodward 于 20 世纪 40 年代提出。 <a href="https://en.wikipedia.org/wiki/Zebra_(medicine)"><em>见 https://en.wikipedia.org/wiki/Zebra_(医学)</em></a>。  这在某些领域行之有效，但在某些系统中，整类故障可能是可以消除的：例如，使用设计良好的集群文件系统意味着延迟问题不太可能是由单个死磁盘引起的。
 
 <a id="idm46158849124536"></a>
 

@@ -12,9 +12,9 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-作者：亚历杭德罗-福雷罗-库埃沃
+作者：Alejandro Forero Cuervo
 
-编辑：莎拉-查维斯
+编辑：Sarah Chavis
 
 <a id="DCload20"></a>本章重点讨论数据中心内的负载平衡。具体来说，它讨论了在给定数据中心内为查询流分配工作的算法。我们将介绍将请求路由到能够处理这些请求的各个服务器的应用级策略。底层网络原理（如交换机、数据包路由）和数据中心选择不在本章讨论范围之内。
 

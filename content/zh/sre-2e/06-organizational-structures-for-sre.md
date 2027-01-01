@@ -70,7 +70,7 @@ An SRE team’s practical success is heavily influenced by how lines of control 
 > Organizations which design systems (in the broad sense used here) are constrained to produce designs which are copies of the communication structures of these organizations.
 -->
 
-An SRE 团队的实际成功受到如何划分控制线和沟通线的很大影响。与大部分关于组织结构的讨论一样，我们首先引用康威的法律：<sup><a id="ref-id1387-marker"></a>[2](#ref-id1387)</sup>
+An SRE 团队的实际成功受到如何划分控制线和沟通线的很大影响。与大部分关于组织结构的讨论一样，我们首先引用 Conway 的法律：<sup><a id="ref-id1387-marker"></a>[2](#ref-id1387)</sup>
 
 > 设计系统（广义上此处使用）的组织不得不制作这些组织的通讯结构复制件。
 
@@ -78,7 +78,7 @@ An SRE 团队的实际成功受到如何划分控制线和沟通线的很大影�
 Conway’s law recognizes that the social pathways between roles and teams are reflected in the products they produce and support. This scenario is certainly of concern during the initial design and implementation of a product, but it also can produce echoes long into its lifecycle. Standing up an SRE practice is a multiyear endeavor, and your decisions about organizational structure matter: once an approach has been established, it can be difficult to change direction, and you can’t expect reality to quickly realign.
 -->
 
-康威的法律承认，角色和团队之间的社会途径体现在他们生产和支持的产品中。这种情景在产品的初步设计和实施过程中当然引起关注，但也会在其生命周期中产生长的回声。站立 SRE 实践是多年的努力，你关于组织结构的决定是一件大事：一旦确立了一种方法，就可能很难改变方向，而你无法期望现实会迅速调整。
+Conway 的法律承认，角色和团队之间的社会途径体现在他们生产和支持的产品中。这种情景在产品的初步设计和实施过程中当然引起关注，但也会在其生命周期中产生长的回声。站立 SRE 实践是多年的努力，你关于组织结构的决定是一件大事：一旦确立了一种方法，就可能很难改变方向，而你无法期望现实会迅速调整。
 
 <!-- English original
 <a id="sec-2"></a>
@@ -1496,7 +1496,7 @@ Scorecards are a <a id="ref-id1433"></a><a id="ref-kpi_scrcrd"></a>popular mecha
 W. Edwards Deming wrote, “It is wrong to suppose that if you can’t measure it, you can’t manage it—a costly myth.”<sup><a id="ref-id1434-marker"></a>[7](#ref-id1434)</sup> Yet, measuring can make some things easier to manage. And there’s also the risk that if you don’t measure something, it tends to become worse.
 -->
 
-W.爱德华兹·德明写道 ：“ 假设你无法测量，<sup><a id="ref-id1434-marker"></a>[7](#ref-id1434)</sup>然而，测量可以使一些事情更容易管理。也存在风险，如果你不测量某物，它就会变得更糟。
+W.Edwards Deming 写道 ：“ 假设你无法测量，<sup><a id="ref-id1434-marker"></a>[7](#ref-id1434)</sup>然而，测量可以使一些事情更容易管理。也存在风险，如果你不测量某物，它就会变得更糟。
 
 <!-- English original
 So, while measurement isn’t a prerequisite for management, a set of KPIs can help simplify a complex problem. They build alignment within the group on what is important and how to measure success. Agreed-upon objective metrics can reduce interpersonal conflict driven by subjective perception. If your SLOs are green, SRE and product development should not have to debate whether the service is healthy or not.
@@ -1532,7 +1532,7 @@ Almost all KPIs are proxy metrics. They don’t measure the elusive business per
 This mismatch can have negative consequences in both directions. First, leadership may “weaponize” the metrics to put pressure on the engineering teams. Teams that don’t have sufficiently good numbers may face consequences. Leaders may not be interested in understanding the situation the team is in, or why it was not in a position that allowed it to make the desired progress. “Managing by numbers” without empathy or deeper understanding undermines psychological safety and spreads fear instead of nurturing change. As Jeff Bezos once put it: “When the data and the anecdotes disagree, the anecdotes are usually right.”<sup><a id="ref-id1436-marker"></a>[8](#ref-id1436)</sup>
 -->
 
-这种不匹配现象可能给双方带来负面后果。首先，领导层可能“武器化”的衡量标准，对工程团队施加压力。人数不足的团队可能会面临后果。领导人可能不感兴趣于了解团队所处的状况，或为什么团队无法取得预期进展。“按数字管理”，没有同情心或更深刻的理解，会损害心理安全感，并散布恐惧，而不是培育变化。正如杰夫·贝佐斯曾经说过的：“当数据和传闻有分歧时，传闻通常是对的。” <sup><a id="ref-id1436-marker"></a>[8](#ref-id1436)</sup>
+这种不匹配现象可能给双方带来负面后果。首先，领导层可能“武器化”的衡量标准，对工程团队施加压力。人数不足的团队可能会面临后果。领导人可能不感兴趣于了解团队所处的状况，或为什么团队无法取得预期进展。“按数字管理”，没有同情心或更深刻的理解，会损害心理安全感，并散布恐惧，而不是培育变化。正如 Jeff Bezos 曾经说过的：“当数据和传闻有分歧时，传闻通常是对的。” <sup><a id="ref-id1436-marker"></a>[8](#ref-id1436)</sup>
 
 <!-- English original
 Second, teams that are not committed to the spirit of the scorecards may find opportunities to game the metrics. When you measure your CI/CD performance via deployment frequency, as the widely adopted [DORA metrics](https://oreil.ly/uLeaN) suggest, a team may choose to deploy the same binary every hour instead of releasing new binaries more often. That doesn’t actually improve CI/CD performance, but it looks great on the scorecard.
@@ -1544,7 +1544,7 @@ Second, teams that are not committed to the spirit of the scorecards may find op
 [Goodhart’s law](https://oreil.ly/pwFdA), which states that “when a measure becomes a target, it ceases to be a good measure,” also applies to scorecards. When an organization treats them at face value without considering their inherent limitations and chooses to chase target numbers blindly, scorecards can do more harm than good.
 -->
 
-[古德哈特的法律](https://oreil.ly/pwFdA)，其中指出，“当某项措施成为目标时，它就不再是一项好措施”，也适用于计分卡。当一个组织在对待它们时，不考虑它们固有的局限性，选择盲目追逐目标数时，记分卡会比好更有害。
+[Goodhart 定律](https://oreil.ly/pwFdA)，其中指出，“当某项措施成为目标时，它就不再是一项好措施”，也适用于计分卡。当一个组织在对待它们时，不考虑它们固有的局限性，选择盲目追逐目标数时，记分卡会比好更有害。
 
 <!-- English original
 Finally, a scorecard is always a selection of KPIs. You cannot measure everything. The scorecard narrows the view, and things that are not being measured may get overlooked or even entirely forgotten over time. This “tunnel vision” can be quite risky, because long-term production health may deteriorate unnoticed. When problems eventually surface, the situation is often so bad that it takes tremendous effort and time to get back on track.
@@ -1622,7 +1622,7 @@ While ProdEx is highly data-driven, the reviewers are trained to take the team�
 This combination of data and empathy has helped establish the ProdEx program as a cornerstone of the Google SRE organization’s strategic situational awareness, with Ben Treynor Sloss describing it as “one of SRE leadership’s most important bits of telemetry about the health of SRE teams.” At the same time, ProdEx remains popular with the vast majority of reviewed teams—not bad for what is essentially an audit program.
 -->
 
-数据与同情的结合有助于将 ProdEx 方案确立为 GoogleSRE 组织战略形势意识的基石，本·特雷诺·斯洛斯称其为“SRE 领导层对 SRE 团队健康最重要的遥测之一。与此同时，ProdEx 仍然受到绝大多数被审查团队的欢迎 — — 对本质上审计方案来说并不坏。
+数据与同情的结合有助于将 ProdEx 方案确立为 GoogleSRE 组织战略形势意识的基石，Ben Treynor Sloss 称其为“SRE 领导层对 SRE 团队健康最重要的遥测之一。与此同时，ProdEx 仍然受到绝大多数被审查团队的欢迎 — — 对本质上审计方案来说并不坏。
 
 <!-- English original
 <a id="sec-30"></a>
@@ -1786,7 +1786,7 @@ Since the journey is long, keeping track of progress is crucial. A maturity mode
 -->
 
 <a id="ref-id1401"></a>
-<sup>[4](#ref-id1401-marker)</sup> 见[*寻求 SRE* 第七章国家](https://www.oreilly.com/library/view/seeking-sre/9781491978856/ch07.html)，由 David N. 编导和编辑。布兰克-埃德尔曼（O'Reilly，2018）。
+<sup>[4](#ref-id1401-marker)</sup> 见[*寻求 SRE* 第七章国家](https://www.oreilly.com/library/view/seeking-sre/9781491978856/ch07.html)，由 David N. Blank-Edelman 选编（O'Reilly，2018）。
 
 <!-- English original
 <a id="ref-id1414"></a>
@@ -1818,7 +1818,7 @@ Since the journey is long, keeping track of progress is crucial. A maturity mode
 -->
 
 <a id="ref-id1436"></a>
-<sup>[8](#ref-id1436-marker)</sup> Roger Dooley，[“杰夫·贝佐斯的二米级大师级——五大力量洞察力”](https://oreil.ly/vvAEt)，*福布斯语 Name*，2024 年 12 月 9 日。
+<sup>[8](#ref-id1436-marker)</sup> Roger Dooley，[“Jeff Bezos 的二米级大师级——五大力量洞察力”](https://oreil.ly/vvAEt)，*福布斯语 Name*，2024 年 12 月 9 日。
 
 <!-- English original
 ---

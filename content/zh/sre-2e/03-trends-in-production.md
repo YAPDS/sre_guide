@@ -850,7 +850,7 @@ Faced with unique, but not dissimilar, challenges, many organizations have ultim
 -->
 
 <a id="ref-id1183"></a>
-<sup>[9](#ref-id1183-marker)</sup> 瑞秋·波特文和乔什·列文伯格，[“为什么 Google 将数十亿条准则储存在单一仓库中”](https://oreil.ly/4e4Dl)，*来文 ACM* 59，No. 7 （2016）：78–87。
+<sup>[9](#ref-id1183-marker)</sup> Rachel Potvin 和 Josh Levenberg，[“为什么 Google 将数十亿条准则储存在单一仓库中”](https://oreil.ly/4e4Dl)，*来文 ACM* 59，No. 7 （2016）：78–87。
 
 <!-- English original
 <a id="ref-id1184"></a>
@@ -882,7 +882,7 @@ Faced with unique, but not dissimilar, challenges, many organizations have ultim
 -->
 
 <a id="ref-id1201"></a>
-<sup>[13](#ref-id1201-marker)</sup> 瓦伦·梅赫拉和赖登·长谷川，[“在 Google 数据中心 支持有需求反应的电网”](https://oreil.ly/ifQpo)，*Google Cloud 博客*，2023 年 10 月 4 日。
+<sup>[13](#ref-id1201-marker)</sup> Varun Mehra 和 Raiden Hasegawa，[“在 Google 数据中心 支持有需求反应的电网”](https://oreil.ly/ifQpo)，*Google Cloud 博客*，2023 年 10 月 4 日。
 
 <!-- English original
 <a id="ref-id1202"></a>

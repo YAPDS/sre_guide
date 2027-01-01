@@ -67,7 +67,7 @@
 <tbody>
 <tr>
 <td>作者</td>
-<td>史蒂文·瑟古德</td>
+<td>Steven Thurgood</td>
 </tr>
 <tr>
 <td>日期</td>
@@ -75,11 +75,11 @@
 </tr>
 <tr>
 <td>审稿人</td>
-<td>大卫弗格森</td>
+<td>David 弗格森</td>
 </tr>
 <tr>
 <td>批准人</td>
-<td>贝西·拜尔</td>
+<td>Betsy Beyer</td>
 </tr>
 <tr>
 <td>批准日期</td>

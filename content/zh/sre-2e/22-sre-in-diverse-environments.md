@@ -588,7 +588,7 @@ In some cases,<a id="ref-id2923"></a> automation may unlock entirely new use cas
 While automation is a core pillar of SRE, it is not a “set and forget” solution that yields immediate time dividends. As noted by Lisanne Bainbridge in her work on the “Ironies of Automation” (see the sidebar [“The Ironies of Automation”](13-Automation-and-Tooling.md#ref-ch13_lessons_from_the_ironies_of_automaton_by_lisanne_bainbridge)), shifting tasks from humans to machines often replaces simple manual work with more complex supervisory and maintenance tasks. Every automated system introduces a new surface area for debugging, integration challenges, and the eventual need for rewrites as the underlying environment evolves. Therefore, the goal of automation isn’t just to eliminate toil but to intentionally trade high-frequency manual labor for the lower-frequency, higher-value work of maintaining the automation itself.
 -->
 
-虽然自动化是 SRE 的核心支柱，但这不是一个“设定和遗忘”的解决办法，它会产生即时时间红利。正如利桑·班布里奇在她关于"自动化的铁冠"（参见侧栏[“自动化的讽刺”](13-automation-and-tooling.md#ref-ch13_lessons_from_the_ironies_of_automaton_by_lisanne_bainbridge)）的作品中所指出的，将任务从人类转移到机器上，往往用更加复杂的监督和维护任务来取代简单的手工工作。每个自动化系统都引入了一个新的表面积来进行调试，集成挑战，以及随着基础环境的演化最终需要重写。自动化的目标不仅仅是消除琐务，而是故意为低频、高价值的工作进行高频人工交易，以维持自动化本身。
+虽然自动化是 SRE 的核心支柱，但这不是一个“设定和遗忘”的解决办法，它会产生即时时间红利。正如 Lisanne Bainbridge 在她关于"自动化的铁冠"（参见侧栏[“自动化的讽刺”](13-automation-and-tooling.md#ref-ch13_lessons_from_the_ironies_of_automaton_by_lisanne_bainbridge)）的作品中所指出的，将任务从人类转移到机器上，往往用更加复杂的监督和维护任务来取代简单的手工工作。每个自动化系统都引入了一个新的表面积来进行调试，集成挑战，以及随着基础环境的演化最终需要重写。自动化的目标不仅仅是消除琐务，而是故意为低频、高价值的工作进行高频人工交易，以维持自动化本身。
 
 <!-- English original
 Another approach is to integrate incident responders into the postmortem and action item process. If the support team’s insights fail to translate into system improvements, it is usually because their experiences are not being formalized or recorded as organizational knowledge. This can also occur when the primary responders are disconnected from the product development team and its knowledge. The SRE model uses postmortems as the formal mechanism for closing these gaps and driving systematic change. (See [Chapter 10](10-Incident-Management-and-On-Call.md#ref-ch10) for an in-depth discussion of blameless postmortems.)
@@ -1678,7 +1678,7 @@ Implementing SRE principles outside of major tech companies requires a cultural 
 -->
 
 <a id="ref-id2946"></a>
-<sup>[6](#ref-id2946-marker)</sup> 关于威胁模型的概述，主要在安全背景下，参见[第 14 章](https://oreil.ly/E2lLz) Heather Adkins et al.的*建立安全和可靠的系统* （O'Reilly，2020）和 Gayathri Mohan 和 Jim Gumbley 的[“2025 年条款“软件团队威胁示范指南”](https://oreil.ly/qjF3b)。隐私背景，见卡拉·布鲁姆的 PEPR22 话 [“隐蔽威胁模型”](https://oreil.ly/yZOCP)。可靠性方面，见[第 12 章](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-ch12)。
+<sup>[6](#ref-id2946-marker)</sup> 关于威胁模型的概述，主要在安全背景下，参见[第 14 章](https://oreil.ly/E2lLz) Heather Adkins et al.的*建立安全和可靠的系统* （O'Reilly，2020）和 Gayathri Mohan 和 Jim Gumbley 的[“2025 年条款“软件团队威胁示范指南”](https://oreil.ly/qjF3b)。隐私背景，见 Cara Bloom 的 PEPR22 话 [“隐蔽威胁模型”](https://oreil.ly/yZOCP)。可靠性方面，见[第 12 章](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-ch12)。
 
 <!-- English original
 <a id="ref-id2947"></a>
@@ -1686,7 +1686,7 @@ Implementing SRE principles outside of major tech companies requires a cultural 
 -->
 
 <a id="ref-id2947"></a>
-<sup>[7](#ref-id2947-marker)</sup> 参见莉娅·基斯纳在 PEPR 大会上的发言[“当事情发生错误时”](https://oreil.ly/mZat1) 隐私问题事件响应。关于（广义）安全反应考虑的概述，见 Alex Nelson 等人[“事件响应 网络安全风险管理的建议和考虑”](https://oreil.ly/xAfwD)，NIST 特别出版物 800-61 Review 3， 2025；和[*建立安全和可靠的系统* 第 17 章国家](https://oreil.ly/CDHo8) Heather Adkins 等人（O ' Reilly，2020）。
+<sup>[7](#ref-id2947-marker)</sup> 参见 Lea Kissner 在 PEPR 大会上的发言[“当事情发生错误时”](https://oreil.ly/mZat1) 隐私问题事件响应。关于（广义）安全反应考虑的概述，见 Alex Nelson 等人[“事件响应 网络安全风险管理的建议和考虑”](https://oreil.ly/xAfwD)，NIST 特别出版物 800-61 Review 3， 2025；和[*建立安全和可靠的系统* 第 17 章国家](https://oreil.ly/CDHo8) Heather Adkins 等人（O ' Reilly，2020）。
 
 <!-- English original
 <a id="ref-id2951"></a>

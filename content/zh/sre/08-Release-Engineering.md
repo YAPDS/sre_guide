@@ -12,9 +12,9 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-作者：戴娜-麦克纳特
+作者：Dinah McNutt
 
-编辑：贝茜-拜尔和蒂姆-哈维
+编辑：Betsy Beyer 和 Tim Harvey
 
 <a id="idm46158843278600"></a>发布工程是软件工程中一门相对较新且发展迅速的学科，可以简洁地描述为构建和交付软件<a href="../bibliography/#McN14a">[McN14a]</a>。发布工程师对源代码管理、编译器、构建配置语言、自动构建工具、软件包管理器和安装程序有着扎实（即使不是专业）的了解。他们的技能组合包括多个领域的深厚知识：开发、配置管理、测试集成、系统管理和客户支持。
 

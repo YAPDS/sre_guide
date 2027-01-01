@@ -12,9 +12,9 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-作者：杰米-威尔金森
+作者：Jamie Wilkinson
 
-编辑：卡维塔-古利亚尼
+编辑：Kavita Guliani
 
 > 愿问询源源不断，传呼机保持沉默。
 >

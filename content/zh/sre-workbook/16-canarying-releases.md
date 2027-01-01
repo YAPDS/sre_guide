@@ -1158,7 +1158,7 @@ You can use a number of tools and approaches to automate your releases and intro
 <a id="ref-ch16fn5"></a><sup>[5](#ref-ch16fn5-marker)</sup> As British statistician George Box said, “Essentially, all models are wrong, but some are useful.” George E. P. Box and Norman R. Draper, <em>Empirical Model-Building and Response Surfaces</em> (New York: John Wiley and Sons, 1987).
 -->
 
-<a id="ref-ch16fn5"></a><sup>[5](#ref-ch16fn5-marker)</sup> 正如英国统计学家乔治·博克斯所说，“基本上，所有模型都是错误的，但有些是有用的。” George E. P. Box 和 Norman R. Draper，<em>经验模型构建和响应表面</em>（纽约：John Wiley and Sons，1987 年）。
+<a id="ref-ch16fn5"></a><sup>[5](#ref-ch16fn5-marker)</sup> 正如英国统计学家 George Box 所说，“基本上，所有模型都是错误的，但有些是有用的。” George E. P. Box 和 Norman R. Draper，<em>经验模型构建和响应表面</em>（纽约：John Wiley and Sons，1987 年）。
 
 <!-- English original
 <a id="ref-ch16fn6"></a><sup>[6](#ref-ch16fn6-marker)</sup> See a discussion of real-world outages at [<em>http://bit.ly/2LgorFz</em>](http://bit.ly/2LgorFz).

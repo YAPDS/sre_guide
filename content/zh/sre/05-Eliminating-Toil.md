@@ -162,7 +162,7 @@
 
 <a id="idm46158843739976"></a>
 
-<sup><a href="#idm46158843739976-marker">1</a></sup>我们使用的是由英特尔公司的安迪-格鲁夫（Andy Grove）首创的 "目标与关键成果 "系统；见<a href="../bibliography/#Kla12">[Kla12]</a>。
+<sup><a href="#idm46158843739976-marker">1</a></sup>我们使用的是由英特尔公司的Andy Grove首创的 "目标与关键成果 "系统；见<a href="../bibliography/#Kla12">[Kla12]</a>。
 
 <a id="idm46158843738360"></a>
 

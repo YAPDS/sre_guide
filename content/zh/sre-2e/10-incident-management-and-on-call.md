@@ -1148,7 +1148,7 @@ The idea <a id="ref-id1817"></a><a id="ref-id1818"></a>behind root cause analysi
 The OODA model, first <a id="ref-id1819"></a><a id="ref-id1820"></a>introduced by US Air Force Colonel John Boyd, addresses the downsides of root cause analysis by organizing the investigation efforts around understanding the situation and taking action, regularly recalibrating your mental model based on new information. Incident responders use alerts, dashboards, logs, and system diagrams to observe and orient themselves. They decide on a course of action, execute it, and learn from how the system responds.
 -->
 
-OODA 模式，第一<a id="ref-id1819"></a><a id="ref-id1820"></a>由 US 空军上校约翰·博伊德引入，通过组织调查工作围绕了解情况并采取行动，解决了根因分析的缺点，根据新信息定期重新校正你的心理模型。事件应对器使用告警，仪表板，日志，以及系统图表来观察和定位自己。他们决定行动方针，执行，学习系统如何应对。
+OODA 模式，第一<a id="ref-id1819"></a><a id="ref-id1820"></a>由 US 空军上校 John Boyd 引入，通过组织调查工作围绕了解情况并采取行动，解决了根因分析的缺点，根据新信息定期重新校正你的心理模型。事件应对器使用告警，仪表板，日志，以及系统图表来观察和定位自己。他们决定行动方针，执行，学习系统如何应对。
 
 <!-- English original
 Critics of the OODA approach point out that it still suggests a linear model of incident response, in which responders are working with one mental model and action at a time. Additionally, the *orient* and *decide* parts of the approach are complex cognitive activities, and the model does not provide guidance on how best to approach them. Finally, in highly complex systems, it can be difficult to understand whether an action actually led to perceived change in system behavior—the observed effect might have been a coincidence.
@@ -1382,7 +1382,7 @@ Encouraging responders to wait to be paged and to disengage if they are no longe
 >
 > Courtney Nash 研究了公开的事故报告[数据 VOID](https://www.thevoid.community)，甚至提出，衡量和*最小化*参与的人数或独特团队是衡量事件响应效果的更好的尺度，比普通的衡量标准如 MTTR。这似乎与直觉相反，因为许多人认为，采取“一手抓”的做法表明了正确的组织文化。然而，事件响应的“更好”办法忽视了让太多工程师参与的机会成本，并增加了协调成本。
 >
-> 事实上，医生。劳拉·麦克奎尔谈到"[“协调费用”](https://oreil.ly/40d9s)"，以此来解释反应效果。虽然没有单一的衡量标准来记录这一成本，但了解一些方面，如新回应者需要多长时间才能跟上速度，响应者多久被打断才能提供状态更新，而参与响应的不同沟通渠道或工具的数量，可以导致关于如何改进响应的更深入的见解。
+> 事实上，医生。Laura Mcguire 谈到"[“协调费用”](https://oreil.ly/40d9s)"，以此来解释反应效果。虽然没有单一的衡量标准来记录这一成本，但了解一些方面，如新回应者需要多长时间才能跟上速度，响应者多久被打断才能提供状态更新，而参与响应的不同沟通渠道或工具的数量，可以导致关于如何改进响应的更深入的见解。
 >
 > 审视所涉人数、协调费用或其他与活动有关的衡量标准，是找到可导致改进进程和工具的模式的良好途径。这些模式可以提供比高层次的度量标准更深的洞察力，如 MTTR 或 MTTM。
 

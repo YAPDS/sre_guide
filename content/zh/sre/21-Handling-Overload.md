@@ -12,9 +12,9 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-作者：亚历杭德罗-福雷罗-库埃沃
+作者：Alejandro Forero Cuervo
 
-编辑：莎拉-查维斯
+编辑：Sarah Chavis
 
 <a id="idm46158847754856"></a>避免过载是负载平衡策略的一个目标。但无论负载平衡策略多么有效，系统的某些部分<em>终究会</em>过载。优雅地处理过载情况是运行一个可靠的服务系统的基础。
 

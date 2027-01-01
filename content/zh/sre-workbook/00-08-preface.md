@@ -440,25 +440,25 @@ While the authors and technical writers are specifically acknowledged in each ch
 - <strong>[Chapter 21](21-organizational-change-management-in-sre.md#ref-organizational_change_management_in_sre):</strong> Dave Rensin, JC Van Winkel, Max Luebbe, Ronen Louvton, Stephen Thorne, Tom Feiner, Tsiki Rosenman
 -->
 
-- <strong>[第 2 章](02-implementing-slos.md#ref-implementing_slos)：</strong> 哈维尔·科恩、帕特里克·伊顿、理查德·邦迪、亚尼夫·阿克宁
-- <strong>[第 4 章](04-monitoring.md#ref-monitoring)：</strong> 亚历克斯·马蒂、克林特·保琳、科迪·史密斯、JC·范·温克尔、奥拉·科拉普西卡、Štěpán Davidovič
-- <strong>[第 5 章](05-alerting-on-slos.md#ref-alerting_on_slos)：</strong>亚历克斯·马蒂，克林特·保琳，科迪·史密斯，伊恩·库克
-- <strong>[第 6 章](06-eliminating-toil.md#ref-eliminating_toil)：</strong>德莫特·达菲，詹姆斯·奥基夫，斯蒂芬·索恩
-- <strong>[第 7 章](07-simplicity.md#ref-simplicity)：</strong>马克·布罗迪
-- <strong>[第 8 章](08-on-call.md#ref-on_call)：</strong>亚历克斯·佩里，亚历克斯·希达尔戈，大卫·胡斯卡，塞巴斯蒂安·克尔希，萨布丽娜·法默，史蒂文·卡斯滕森，丽兹·方琼斯，南都沙阿（Evernote），罗伯特·霍利 （Evernote）
-- <strong>[第 9 章](09-incident-response.md#ref-incident_response)：</strong> 亚历克斯·马蒂，亚历克斯·佩里，戴夫·伦辛，马特·布朗，托尔·冈纳尔·霍兰德
-- <strong>[第 10 章](10-postmortem-culture-learning-from-failure.md#ref-postmortem_culture_learning_from_failure)：</strong>约翰·T·里斯
-- <strong>[第 11 章](11-managing-load.md#ref-managing_load)：</strong> Daniel E. Eisenbud, Dave Rensin, Dmitry Nefedkin, Dževad Trumić, Edward Wu (Niantic), JC Van Winkel, Lucas Pereira, Luke 斯通，马特·布朗，纳塔莉亚·萨科夫斯卡，尼尔·理查德·墨菲，菲尔·凯斯林（Niantic），丽塔·索德，斯科特·德诺，西蒙·多诺万，托马斯·库尔钦斯基
-- <strong>[第 12 章](12-introducing-non-abstract-large-system-design.md#ref-introducing_non_abstract_large_system_des)：</strong>伊沃·克尔卡，马特·布朗，尼基·尼科洛西，坦尼娅·赖利
-- <strong>[第 13 章](13-data-processing-pipelines.md#ref-data_processing_pipelines)：</strong> Bartosz Janota (Spotify)、Cara Donnelly、Chris Farrar、Johannes Rußek(Spotify)、Max Charas、Max Luebbe、Michelle Duffy、Nelson 阿拉佩（Spotify），Riccardo Petrocco（Spotify），Rickard Zwahlen（Spotify），Robert Stephenson（Spotify），Steven Thurgood
-- <strong>[第 14 章](14-configuration-design-and-best-practices.md#ref-configuration_design_and_best_practices)：</strong> 夏琳·佩雷斯，戴夫·坎宁安，戴夫·伦辛，JC 范温克尔，约翰·里斯，斯蒂芬·索恩
-- <strong>[第 15 章](15-configuration-specifics.md#ref-configuration_specifics)：</strong>亚历克斯·马蒂，博石，夏琳·佩雷斯，戴夫·伦辛，埃里克·约翰逊，朱丽叶·本顿，拉尔斯·沃德，纳拉扬·德赛，尼尔·理查德·墨菲，斯蒂芬·索恩
-- <strong>[第 16 章](16-canarying-releases.md#ref-canarying_releases)：</strong> 亚历克斯·马蒂，丽兹·方琼斯，马克斯·卢贝
-- <strong>[第 17 章](17-identifying-and-recovering-from-overload.md#ref-identifying_and_recovering_from_overload)：</strong>安德鲁·哈维，亚历山大·塞内克，布拉德·克拉托克维尔，埃德·韦尔韦恩，邓肯·萨金特，杰西卡·雷斯兰，马特·布朗，皮奥特西克勒基和托马斯·亚当西克
-- <strong>[第 18 章](18-sre-engagement-model.md#ref-sre_engagement_model)：</strong>布莱恩·巴尔瑟（<em>纽约时报</em>），深卡帕迪亚（<em>纽约时报</em>），米歇尔·达菲，泽维尔·洛洛拉
-- <strong>[第 19 章](19-sre-reaching-beyond-your-walls.md#ref-sre_reaching_beyond_your_walls)：</strong>马特·布朗
-- <strong>[第 20 章](20-sre-team-lifecycles.md#ref-sre_team_lifecycles)：</strong>布莱恩·巴尔瑟（<em>纽约时报</em>），克里斯托夫·卡尔特，丹尼尔·罗杰斯，马克斯·卢贝，尼尔·理查德·墨菲，拉蒙·梅德拉诺·拉马斯，理查德邦迪，史蒂文·卡斯滕森，斯蒂芬·索恩，史蒂文·瑟古德，托马斯·赖特
-- <strong>[第 21 章](21-organizational-change-management-in-sre.md#ref-organizational_change_management_in_sre)：</strong>戴夫·伦辛，JC 范温克尔，马克斯·卢贝，罗南·卢夫顿，斯蒂芬·索恩，汤姆·费纳，齐基·罗森曼
+- <strong>[第 2 章](02-implementing-slos.md#ref-implementing_slos)：</strong> Javier Kohen、Patrick Eaton、Richard Bondi、Yaniv Aknin
+- <strong>[第 4 章](04-monitoring.md#ref-monitoring)：</strong> Alex Matey、Clint Pauline、Cody Smith、JC van Winkel、Ola Kłapcińska、Štěpán Davidovič
+- <strong>[第 5 章](05-alerting-on-slos.md#ref-alerting_on_slos)：</strong>Alex Matey，Clint Pauline，Cody Smith，Iain Cooke
+- <strong>[第 6 章](06-eliminating-toil.md#ref-eliminating_toil)：</strong>Dermot Duffy，James O’Keeffe，Stephen Thorne
+- <strong>[第 7 章](07-simplicity.md#ref-simplicity)：</strong>Mark Brody
+- <strong>[第 8 章](08-on-call.md#ref-on_call)：</strong>Alex Perry，Alex Hidalgo，David Huska，Sebastian Kirsch，Sabrina Farmer，Steven Carstensen，Liz Fong-Jones，Nandu Shah（Evernote），Robert Holley （Evernote）
+- <strong>[第 9 章](09-incident-response.md#ref-incident_response)：</strong> Alex Matey，Alex Perry，Dave Rensin，Matt Brown，Tor Gunnar Houeland
+- <strong>[第 10 章](10-postmortem-culture-learning-from-failure.md#ref-postmortem_culture_learning_from_failure)：</strong>John T. Reese
+- <strong>[第 11 章](11-managing-load.md#ref-managing_load)：</strong> Daniel E. Eisenbud, Dave Rensin, Dmitry Nefedkin, Dževad Trumić, Edward Wu (Niantic), JC Van Winkel, Lucas Pereira, Luke Stone，Matt Brown，Natalia Sakowska，Niall Richard Murphy，Phil Keslin（Niantic），Rita Sodt，Scott Devoid，Simon Donovan，Tomasz Kulczyński
+- <strong>[第 12 章](12-introducing-non-abstract-large-system-design.md#ref-introducing_non_abstract_large_system_des)：</strong>Ivo Krka，Matt Brown，Nicky Nicolosi，Tanya Reilly
+- <strong>[第 13 章](13-data-processing-pipelines.md#ref-data_processing_pipelines)：</strong> Bartosz Janota (Spotify)、Cara Donnelly、Chris Farrar、Johannes Rußek(Spotify)、Max Charas、Max Luebbe、Michelle Duffy、Nelson Arapé（Spotify），Riccardo Petrocco（Spotify），Rickard Zwahlen（Spotify），Robert Stephenson（Spotify），Steven Thurgood
+- <strong>[第 14 章](14-configuration-design-and-best-practices.md#ref-configuration_design_and_best_practices)：</strong> Charlene Perez，Dave Cunningham，Dave Rensin，JC van Winkel，John Reese，Stephen Thorne
+- <strong>[第 15 章](15-configuration-specifics.md#ref-configuration_specifics)：</strong>Alex Matey，Bo Shi，Charlene Perez，Dave Rensin，Eric Johnson，Juliette Benton，Lars Wander，Narayan Desai，Niall Richard Murphy，Stephen Thorne
+- <strong>[第 16 章](16-canarying-releases.md#ref-canarying_releases)：</strong> Alex Matey，Liz Fong-Jones，Max Luebbe
+- <strong>[第 17 章](17-identifying-and-recovering-from-overload.md#ref-identifying_and_recovering_from_overload)：</strong>Andrew Harvey，Aleksander Szymanek，Brad Kratochvil，Ed Wehrwein，Duncan Sargeant，Jessika Reissland，Matt Brown，Piotr Sieklucki和 Thomas Adamcik
+- <strong>[第 18 章](18-sre-engagement-model.md#ref-sre_engagement_model)：</strong>Brian Balser（<em>纽约时报</em>），Deep Kapadia（<em>纽约时报</em>），Michelle Duffy，Xavier Llorà
+- <strong>[第 19 章](19-sre-reaching-beyond-your-walls.md#ref-sre_reaching_beyond_your_walls)：</strong>Matt Brown
+- <strong>[第 20 章](20-sre-team-lifecycles.md#ref-sre_team_lifecycles)：</strong>Brian Balser（<em>纽约时报</em>），Christophe Kalt，Daniel Rogers，Max Luebbe，Niall Richard Murphy，Ramón Medrano Llamas，Richard Bondi，Steven Carstensen，Stephen Thorne，Steven Thurgood，Thomas Wright
+- <strong>[第 21 章](21-organizational-change-management-in-sre.md#ref-organizational_change_management_in_sre)：</strong>Dave Rensin，JC van Winkel，Max Luebbe，Ronen Louvton，Stephen Thorne，Tom Feiner，Tsiki Rosenman
 
 <!-- English original
 We are also grateful to the following contributors, who supplied significant expertise or resources, or had some otherwise excellent effect on this work: Caleb Donaldson, Charlene Perez, Evan Leonard, Jennifer Petoff, Juliette Benton, and Lea Miller.
@@ -505,7 +505,7 @@ Finally, the editors would also like to personally thank the following people:
 -->
 
 - <strong>Betsy Beyer：</strong> 致祖母，我的鼓励、灵感、爆米花、鼓舞和令人费解的来源。你让这本书和我的日常生活变得更好！致 Duzzie、Hammer、Joan、Kiki 和 Mini（注意字母顺序——哈！），他们帮助我将我塑造成了今天的痴迷作家 Slash Person。当然，Riba 提供了 DMD 和其他为推动这项工作所必需的规定。
-- <strong>Niall Richard Murphy：</strong> 到 Léan、Oisín、Fiachra 和 Kay，North Stars。对于那些对自身利益的抗议完全不符合他的行为方式的人来说。对莎伦来说，比她所知道的更有影响力。致亚历克斯，在一个光明的客厅里，拿着一杯茶、一本书、一盒骰子和你。
-- <strong>斯蒂芬·索恩：</strong> 献给我的妈妈和爸爸，他们一直鼓励我推动自己。给我的妻子，埃尔斯佩斯。致我的同事们给了我比我认为的更多的尊重和鼓励：Ola、Štěpán、Perry 和 David。
+- <strong>Niall Richard Murphy：</strong> 到 Léan、Oisín、Fiachra 和 Kay，North Stars。对于那些对自身利益的抗议完全不符合他的行为方式的人来说。对莎伦来说，比她所知道的更有影响力。致 Alex，在一个光明的客厅里，拿着一杯茶、一本书、一盒骰子和你。
+- <strong>Stephen Thorne：</strong> 献给我的妈妈和爸爸，他们一直鼓励我推动自己。给我的妻子，埃尔斯佩斯。致我的同事们给了我比我认为的更多的尊重和鼓励：Ola、Štěpán、Perry 和 David。
 - <strong>Dave Rensin：</strong> 在我写了我的第一本书之后，我发誓我永远不会写另一本书。那是六本书前的事了，我每次都说同样的话。给我的妻子莉亚，她给了我做这件事的空间，从不说“我告诉过你”。（尽管她告诉我。）我在 Google 的同事——尤其是 SRE 大家庭——在过去几年里，他们教会了我更多关于生产工程的知识，而不是我在过去 20 年学到的知识。最后，感谢采访我并说服的 Benjamin Treynor Sloss 我首先来 Google。
 - <strong>Kent Kawahara：</strong> 感谢我的父母 Denby 和 Setsuko，以及我的 Asako 阿姨帮助我到达现在的位置。感谢我的兄弟姐妹兰迪和帕蒂，他们多年来的支持。感谢我的妻子安吉拉和我的儿子瑞恩、伊桑和布雷迪，感谢他们的爱和支持。最后，对于 Dave、Betsy、Niall、Juliette 和 Stephen 的核心团队，我很荣幸能与你一起参与这个项目。

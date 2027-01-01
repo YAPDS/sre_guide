@@ -12,7 +12,7 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-编剧：尼尔-墨菲、亚历克斯-罗德里格斯、卡尔-克鲁斯、达里奥-弗雷尼、迪伦-柯利、洛伦佐-布兰科、托德-安德伍德
+编剧：Niall Murphy、Alex Rodriguez、Carl Crous、Dario Freni、Dylan Curley、Lorenzo Blanco、Todd Underwood
 
 编辑：Betsy Beyer
 

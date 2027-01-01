@@ -134,6 +134,13 @@ code{font-size:.92em}
 pre{padding:16px;overflow:auto;border-radius:6px}
 pre code{background:transparent}
 .katex-display{overflow-x:auto;overflow-y:hidden;padding:6px 0}
+/* Keep short inline fractions together while letting long equations wrap. */
+article .katex:has(.mfrac):not(.katex-display *) {
+  display:inline-block;
+  max-inline-size:100%;
+  white-space:normal;
+  overflow-wrap:normal;
+}
 /* Thin the italic glyphs in KaTeX's lower script row without changing its metrics. */
 article :is(blockquote, th, .book-note) {
   --math-surface:var(--tint);

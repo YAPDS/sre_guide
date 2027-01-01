@@ -58,7 +58,7 @@
 
 > Google 的第一本书解释了 SRE 的内容和原因。本书向你展示了如何在任何公司、初创公司或巨头中实施 SRE。编辑团队的出色工作。
 >
-> 乔纳·霍洛维茨，SRE
+> Jonah Horowitz，SRE
 
 <!-- English original
 > In 2016, Google dropped <em>Site Reliability Engineering</em> on the operations world, and the operations world was never the same. For the first time people had access to over 500 pages of distilled information on what Google does to run its planet-wide infrastructure. Most people liked the book, a handful didn’t, but nobody ignored it. It became a seminal work and an important touchstone for how people thought about SRE (especially the Google implementation of it) from that point on. But it was missing something….

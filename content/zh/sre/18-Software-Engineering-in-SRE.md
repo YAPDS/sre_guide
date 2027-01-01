@@ -12,9 +12,9 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-编剧：戴夫-赫尔斯特鲁姆、特里莎-威尔、埃文-伦纳德、库尔特-德利蒙
+编剧：Dave Helstroom、Trisha Weir、Evan Leonard、Kurt Delimon
 
-编辑：卡维塔-古利亚尼
+编辑：Kavita Guliani
 
 <a id="idm46158848298184"></a>如果让别人说出谷歌软件工程的名字，他们很可能会列出面向消费者的产品，如 Gmail 或地图；有些人甚至会提到底层基础设施，如 Bigtable 或 Colossus。但事实上，有大量的幕后软件工程是消费者从未见过的。其中很多产品都是在 SRE 内部开发的。
 

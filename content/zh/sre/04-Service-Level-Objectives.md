@@ -12,7 +12,7 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-编剧：克里斯-琼斯、约翰-威尔克斯、尼尔-墨菲、科迪-史密斯
+编剧：Chris Jones、John Wilkes、Niall Murphy、Cody Smith
 
 编辑：Betsy Beyer
 
@@ -58,7 +58,7 @@
 
 ##### 全球小胖计划中断 {#section-4}
 
-作者：马克-阿尔维德雷斯
+作者：Marc Alvidrez
 
 <a id="idm46158849718520"></a>Chubby<a href="../bibliography/#Bur06">[Bur06]</a>是谷歌为松散耦合分布式系统提供的锁服务。在全局情况下，我们分布 Chubby 实例，使每个副本位于不同的地理区域。随着时间的推移，我们发现 Chubby 全局实例的故障会持续产生服务中断，其中许多中断对终端用户是可见的。事实证明，Chubby 真正的全局中断非常罕见，以至于服务所有者开始将依赖关系添加到 Chubby 上，并假定它永远不会宕机。Chubby 的高可靠性提供了一种虚假的安全感，因为当 Chubby 不可用时，服务无法正常运行，无论这种情况发生得多么少。
 

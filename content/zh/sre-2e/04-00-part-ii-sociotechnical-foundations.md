@@ -70,7 +70,7 @@ Together, these chapters provide the foundational framework for the human elemen
 -->
 
 <a id="ref-id1214"></a>
-<sup>[1](#ref-id1214-marker)</sup> 兰加·拉马努汉姆和卡伦内·H。Roberts，*组织可靠性* （斯坦福大学出版社，2018）。
+<sup>[1](#ref-id1214-marker)</sup> Ranga Ramanujam 和 Karlene H. Roberts，*组织可靠性* （斯坦福大学出版社，2018）。
 
 <!-- English original
 ---

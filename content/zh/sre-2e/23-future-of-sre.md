@@ -190,7 +190,7 @@ Over the last year, we have witnessed a profound transition from dialog-based in
 All this change marks an inflection point for SRE. To channel Marshall Goldsmith, “What got us here won’t get us there.”<sup><a id="ref-id2957-marker"></a>[1](#ref-id2957)</sup> What will? Well, to start:
 -->
 
-这些变化标志着 SRE 来到了一个转折点。借用马歇尔·戈德史密斯的话，「带我们走到今天的做法，无法带我们走到下一站。」<sup><a id="ref-id2957-marker"></a>[1](#ref-id2957)</sup> 接下来，可以从以下几方面着手。
+这些变化标志着 SRE 来到了一个转折点。借用 Marshall Goldsmith 的话，「带我们走到今天的做法，无法带我们走到下一站。」<sup><a id="ref-id2957-marker"></a>[1](#ref-id2957)</sup> 接下来，可以从以下几方面着手。
 
 <!-- English original
 **New solutions for release volume and velocity**
@@ -238,7 +238,7 @@ SRE 长期以来都在通过创新改进可靠性工程实践。本书第一版�
 We choose to take a view of the future that is based on abundance. As Demis Hassabis, CEO of Google DeepMind, recently stated: “Assuming we steward AGI safely and responsibly into the world, and we are trying to play our part in that, then we should enter an era of radical abundance. It would bring incredible productivity and prosperity for society and, perhaps for the first time in human history, we wouldn’t view things in the world as zero-sum.”<sup><a id="ref-id2958-marker"></a>[2](#ref-id2958)</sup>
 -->
 
-我们选择从资源和机会将更加充裕的角度看待未来。Google DeepMind 首席执行官德米斯·哈萨比斯（Demis Hassabis）最近说过，「如果我们能以安全、负责任的方式让通用人工智能（AGI）进入社会，而我们正在为此尽一份力，那么我们有望迎来一个前所未有的丰裕时代。它将为社会带来惊人的生产力和繁荣。也许，人类将第一次不再把世界上的事情看成零和博弈。」<sup><a id="ref-id2958-marker"></a>[2](#ref-id2958)</sup>
+我们选择从资源和机会将更加充裕的角度看待未来。Google DeepMind 首席执行官Demis Hassabis最近说过，「如果我们能以安全、负责任的方式让通用人工智能（AGI）进入社会，而我们正在为此尽一份力，那么我们有望迎来一个前所未有的丰裕时代。它将为社会带来惊人的生产力和繁荣。也许，人类将第一次不再把世界上的事情看成零和博弈。」<sup><a id="ref-id2958-marker"></a>[2](#ref-id2958)</sup>
 
 <!-- English original
 So while it is important to consider the impact AI might have on SRE, and on society more generally, we choose to lean into a future of abundance. Rather than SREs automating themselves out of jobs, we believe that we will be automating ourselves *into* jobs. The SRE role will look different in the future, much as the role today looks different than it did when the first edition of this book came out. Still, many of the traits of a great SRE remain the same: strong curiosity, broad technical expertise, and great judgment. The future will include less toil, less on-call, and more autonomy. But what is really exciting is that the future of SRE will allow us to spend much more time on what SRE does best: reliability <a id="ref-id2959"></a>engineering at scale, enabling reliability by default, ensuring that our systems “just work.”
@@ -260,7 +260,7 @@ So while it is important to consider the impact AI might have on SRE, and on soc
 -->
 
 <a id="ref-id2957"></a>
-<sup>[1](#ref-id2957-marker)</sup> 马歇尔·戈德史密斯（Marshall Goldsmith）、马克·赖特（Mark Reiter），*What Got You Here Won’t Get You There: How Successful People Become Even More Successful*（Hachette Books，2007 年）。
+<sup>[1](#ref-id2957-marker)</sup> Marshall Goldsmith、Mark Reiter，*What Got You Here Won’t Get You There: How Successful People Become Even More Successful*（Hachette Books，2007 年）。
 
 <!-- English original
 <a id="ref-id2958"></a>
@@ -268,7 +268,7 @@ So while it is important to consider the impact AI might have on SRE, and on soc
 -->
 
 <a id="ref-id2958"></a>
-<sup>[2](#ref-id2958-marker)</sup> 史蒂夫·罗斯（Steve Rose），[《德米斯·哈萨比斯谈 AI 的未来——其影响将是工业革命的十倍，速度也可能快十倍》](https://oreil.ly/GvLpf)，《卫报》（2025 年）。
+<sup>[2](#ref-id2958-marker)</sup> Steve Rose，[《Demis Hassabis 谈 AI 的未来——其影响将是工业革命的十倍，速度也可能快十倍》](https://oreil.ly/GvLpf)，《卫报》（2025 年）。
 
 <!-- English original
 ---

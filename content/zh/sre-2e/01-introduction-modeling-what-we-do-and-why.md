@@ -234,7 +234,7 @@ To be fully effective, every SRE should be able to write code, even if it’s as
 The methods and concepts of SRE are constantly evolving. This is intentional and stems from a culture of continuous improvement and learning inherent to the field (see [Chapter 4](04-The-Cultural-Context-of-SRE.md#ref-ch04)). Still, it is helpful to provide a snapshot of the scope and practices that define SRE. One of the earliest attempts to do this was the hierarchy of service <a id="ref-id1007"></a>reliability [defined by Mikey Dickerson in 2013](https://sre.google/sre-book/part-III-practices) (see [Figure 1-1](#ref-ch01_fig01)). It is inspired by Maslow’s hierarchy of needs.<sup><a id="ref-id1008-marker"></a>[4](#ref-id1008)</sup>
 -->
 
-SRE 的方法和概念在不断演变。这是有意的，源于外地固有的不断改进和学习的文化（见[第 4 章](04-the-cultural-context-of-sre.md#ref-ch04) ）。提供界定 SRE 的范围和做法的简况仍然很有帮助。最早的尝试之一是服务<a id="ref-id1007"></a>可靠性[由迈克·迪克森在 2013 年定义](https://sre.google/sre-book/part-III-practices)的等级（见[图 1-1](#ref-ch01_fig01)。其灵感来自马斯洛的需求等级。<sup><a id="ref-id1008-marker"></a>[4](#ref-id1008)</sup>
+SRE 的方法和概念在不断演变。这是有意的，源于外地固有的不断改进和学习的文化（见[第 4 章](04-the-cultural-context-of-sre.md#ref-ch04) ）。提供界定 SRE 的范围和做法的简况仍然很有帮助。最早的尝试之一是服务<a id="ref-id1007"></a>可靠性[由 Mikey Dickerson 在 2013 年定义](https://sre.google/sre-book/part-III-practices)的等级（见[图 1-1](#ref-ch01_fig01)。其灵感来自 Maslow 的需求等级。<sup><a id="ref-id1008-marker"></a>[4](#ref-id1008)</sup>
 
 <!-- English original
 <a id="ref-ch01_fig01"></a>
@@ -896,7 +896,7 @@ It’s important to remember that SRE is not a static set of rules and procedure
 -->
 
 <a id="ref-id1008"></a>
-<sup>[4](#ref-id1008-marker)</sup> [维基百科](https://oreil.ly/RpvbV) 认为，"马斯劳的需求等级是<a id="ref-id1070"></a> 激励人类行为的需要（或目标）的概念化，这是美国心理学家亚伯拉罕·马斯劳提出的。 ” 马斯劳的等级从空气和食物等生理需求基层开始，并积累到自我实现等心理需求。
+<sup>[4](#ref-id1008-marker)</sup> [维基百科](https://oreil.ly/RpvbV) 认为，"马斯劳的需求等级是<a id="ref-id1070"></a> 激励人类行为的需要（或目标）的概念化，这是美国心理学家 Abraham Maslow 提出的。 ” 马斯劳的等级从空气和食物等生理需求基层开始，并积累到自我实现等心理需求。
 
 <!-- English original
 <a id="ref-id1026"></a>
@@ -920,7 +920,7 @@ It’s important to remember that SRE is not a static set of rules and procedure
 -->
 
 <a id="ref-id1037"></a>
-<sup>[7](#ref-id1037-marker)</sup> 詹姆斯·布鲁克班克和史蒂夫·麦吉，[*企业路线图至 SRE*](https://sre.google/resources/practices-and-processes/enterprise-roadmap-to-sre)（O ' Reilly，2022 年）。
+<sup>[7](#ref-id1037-marker)</sup> James Brookbank 和 Steve McGhee，[*企业路线图至 SRE*](https://sre.google/resources/practices-and-processes/enterprise-roadmap-to-sre)（O ' Reilly，2022 年）。
 
 <!-- English original
 <a id="ref-id1050"></a>
@@ -936,7 +936,7 @@ It’s important to remember that SRE is not a static set of rules and procedure
 -->
 
 <a id="ref-id1055"></a>
-<sup>[9](#ref-id1055-marker)</sup> 见凯西·罗森塔尔和诺拉·琼斯，[*混沌工程：系统抗御力实践*](https://learning.oreilly.com/library/view/chaos-engineering/9781492043850/)（O'Reilly，2020）。
+<sup>[9](#ref-id1055-marker)</sup> 见 Casey Rosenthal 和 Nora Jones，[*混沌工程：系统抗御力实践*](https://learning.oreilly.com/library/view/chaos-engineering/9781492043850/)（O'Reilly，2020）。
 
 <!-- English original
 ---

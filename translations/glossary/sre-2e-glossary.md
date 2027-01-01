@@ -160,9 +160,11 @@ SRE 的含义随上下文变化。指学科时用“站点可靠性工程”，�
 | Fiat Cryptography | Fiat Cryptography |
 | BoringSSL | BoringSSL |
 | gShoe | gShoe |
+| Fastly | Fastly |
 
 ## 其他
 
 | 英文原文 | 缩写 | 简体中文 |
 | --- | --- | --- |
 | blameless culture | | 不指责的文化 |
+| Contributor Bio | | 贡献者经历 |

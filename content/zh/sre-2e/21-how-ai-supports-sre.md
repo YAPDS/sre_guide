@@ -592,7 +592,7 @@ In early 2026, Detectr matured from a prototype into core infrastructure. It has
 > I think Detectr has been one of the most meaningful projects/products under the AI Ops Program this year. \[It’s\] already shown significant business impact for multiple PAs—YouTube, Maps, Ads, GCP \[Google Cloud\]—providing significantly earlier detection for issues/outages and thus allowing SRE/SWE teams to address the issues earlier. The combination of revenue saved and reputation of reliability upheld by virtue of using Detectr cannot be overstated. It’s on a clear trajectory to become used almost universally across all Google PAs. As the executive sponsor of the AI Ops Program, I think it’s becoming one of the biggest breakout hits of 2025.
 -->
 
-2026 年初，探测器从原型机成熟成核心基础设施。它已被跨出所有主要 Google 产品的团队采用，并成功成为许多服务中断的主要升级方法。我们估计探测器在 Q4 2025 和 Q12026 年期间测量值——由于早期的探测和更深入的理解，这些事件对客户的影响减少了数千个累积小时。正如 SRE 的罗斯兰·梅申伯格 VP 所评论的那样：
+2026 年初，探测器从原型机成熟成核心基础设施。它已被跨出所有主要 Google 产品的团队采用，并成功成为许多服务中断的主要升级方法。我们估计探测器在 Q4 2025 和 Q12026 年期间测量值——由于早期的探测和更深入的理解，这些事件对客户的影响减少了数千个累积小时。正如 SRE 的 Ruslan Meshenberg VP 所评论的那样：
 
 > 我认为 Detectr 是今年 AI Ops 计划中最有意义的项目或产品之一。它已对 YouTube、地图、广告、GCP（Google Cloud）等多个产品领域产生了显著的业务影响。它能更早发现问题和服务中断，让 SRE 和软件工程团队及早处理。借助 Detectr 挽回的收入和维护的可靠性声誉，其价值怎么强调都不为过。它显然正在走向 Google 几乎所有产品领域。作为 AI Ops 计划的高管支持者，我认为它正成为 2025 年最引人瞩目的成功项目之一。
 

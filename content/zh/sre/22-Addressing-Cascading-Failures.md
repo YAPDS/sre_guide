@@ -12,7 +12,7 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-作者：迈克-乌尔里希
+作者：Mike Ulrich
 
 > 如果一开始不成功，就成倍地后退。
 >

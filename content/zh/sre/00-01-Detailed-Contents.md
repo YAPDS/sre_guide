@@ -371,7 +371,7 @@
 
 谷歌如何运行生产系统
 
-编辑：贝特西-拜尔、克里斯-琼斯、珍妮弗-佩托夫和尼尔-理查德-墨菲
+编辑：Betsy Beyer、Chris Jones、Jennifer Petoff 和 Niall Richard Murphy
 
 </details>
 
@@ -392,7 +392,7 @@
 
 > 自从离开谷歌的魔法城堡，我就一直在等待这本书。<br/>这是我在工作中向同行们宣扬的福音。
 >
-> 比约恩-拉宾斯坦（Björn Rabenstein），SoundCloud 生产工程团队负责人，普罗米修斯开发人员，2013 年之前一直担任谷歌 SRE 职务
+> Björn Rabenstein，SoundCloud 生产工程团队负责人，普罗米修斯开发人员，2013 年之前一直担任谷歌 SRE 职务
 
 > 发明网站可靠性工程概念的公司对网站可靠性工程进行了深入探讨。其中不仅包括技术细节，还包括思考过程、目标、原则和长期积累的经验教训。如果您想了解 SRE 的真正含义，请从这里开始。
 >
@@ -415,7 +415,7 @@
 
 <h4>网站可靠性工程</h4>
 
-编辑：贝特西  -拜尔、克里斯 -琼斯、珍妮弗-  佩托夫和尼尔-  理查德-  墨菲
+编辑：Betsy Beyer、Chris Jones、Jennifer Petoff 和 Niall Richard Murphy
 
 版权所有 © 2016 谷歌公司。保留所有权利。
 
@@ -426,14 +426,14 @@
 购买 O'Reilly 图书可用于教育、商业或销售推广。大多数图书还提供在线版本[(http://oreilly.com/safari)](http://oreilly.com/safari)。欲了解更多信息，请联系我们的企业/机构销售部门：800-998-9938 或<em>corporate@oreilly.com。</em>
 
 <ul>
-<li>编辑：布莱恩-安德森</li>
-<li>制作编辑克里斯汀-布朗</li>
-<li>校对金-科弗</li>
-<li>校对员雷切尔-莫纳汉</li>
-<li>索引员朱迪-麦康维尔</li>
-<li>室内设计师大卫-富塔图</li>
-<li>封面设计师凯伦-蒙哥马利</li>
-<li>插画家丽贝卡-德马雷斯特</li>
+<li>编辑：Brian Anderson</li>
+<li>制作编辑 Kristen Brown</li>
+<li>校对 Kim Cofer</li>
+<li>校对员 Rachel Monaghan</li>
+<li>索引员 Judy McConville</li>
+<li>室内设计师 David Futato</li>
+<li>封面设计师 Karen Montgomery</li>
+<li>插画家 Rebecca Demarest</li>
 </ul>
 
 <ul>

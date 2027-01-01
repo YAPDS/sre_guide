@@ -10,7 +10,7 @@
 
 <a id="appendix_service-best-practices"></a>
 
-作者：本-特雷纳-斯洛斯
+作者：Ben Treynor Sloss
 
 编辑：Betsy Beyer
 

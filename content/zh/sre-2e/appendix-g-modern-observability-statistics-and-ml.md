@@ -50,7 +50,7 @@ To move away from <a id="ref-id2970"></a><a id="ref-id2971"></a><a id="ref-id297
 The first step is to teach our system what “normal” looks like for each individual service. Instead of a one-size-fits-all threshold, we establish a dynamic baseline error probability by analyzing the last two weeks of traffic. Without diving too much into mathematical formalisms, we use Wilson’s confidence interval to describe the expected distribution of errors, and if we go above the maximum expected error range, we alert (many statistical methods could be used here with similar results, but we have found this one to be robust and easy to implement).<sup><a id="ref-id2973-marker"></a>[1](#ref-id2973)</sup>
 -->
 
-第一步是为每项服务确定什么算正常。我们分析过去两周的流量，估算各项服务的基线错误概率，并让基线随流量数据动态更新。我们用威尔逊置信区间为错误率划定预期范围。观测到的错误率一旦超过上限，系统就发出告警。其他统计方法也能得到类似结果。我们选择这种方法，因为它稳健且易于实现。<sup><a id="ref-id2973-marker"></a>[1](#ref-id2973)</sup>
+第一步是为每项服务确定什么算正常。我们分析过去两周的流量，估算各项服务的基线错误概率，并让基线随流量数据动态更新。我们用 Wilson 置信区间为错误率划定预期范围。观测到的错误率一旦超过上限，系统就发出告警。其他统计方法也能得到类似结果。我们选择这种方法，因为它稳健且易于实现。<sup><a id="ref-id2973-marker"></a>[1](#ref-id2973)</sup>
 
 <!-- English original
 This approach is naturally volume-aware. For a low-traffic service, the acceptable range of errors is wider, preventing alerts from a few random failures. For a high-volume service, the range becomes proportionally much tighter, making it sensitive to even minor upticks in the error rate that could impact thousands of users. This automatically solves the problem our old static thresholds never could, freeing SREs from tuning alerts and letting them trust that when an alarm does sound, it signifies a real deviation from the norm.
@@ -124,7 +124,7 @@ One area where we<a id="ref-id2976"></a><a id="ref-id2977"></a> have found ML to
 -->
 
 <a id="ref-id2973"></a>
-<sup>[1](#ref-id2973-marker)</sup> 关于威尔逊得分置信区间，参见[二项检验](08-service-level-objectives.md#ref-ch08_using_binomial_testing)一节。
+<sup>[1](#ref-id2973-marker)</sup> 关于 Wilson 得分置信区间，参见[二项检验](08-service-level-objectives.md#ref-ch08_using_binomial_testing)一节。
 
 <!-- English original
 ---

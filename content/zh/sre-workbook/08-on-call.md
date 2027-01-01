@@ -210,7 +210,7 @@ The new Mountain View SRE team came together quickly, assembling seven people:
 -->
 
 - Sara，SRE 技术负责人
-- 迈克，来自另一个 SRE 团队的经验丰富的 SRE
+- Mike，来自另一个 SRE 团队的经验丰富的 SRE
 - SRE 新手产品开发团队的转移
 - 四名新员工（“Nooglers”）
 

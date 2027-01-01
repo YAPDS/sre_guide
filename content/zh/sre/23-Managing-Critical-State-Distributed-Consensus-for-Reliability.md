@@ -12,9 +12,9 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-作者：劳拉-诺兰
+作者：Laura Nolan
 
-编辑：蒂姆-哈维
+编辑：Tim Harvey
 
 <a id="idm46158847232600"></a>进程崩溃或需要重启。硬盘驱动器故障。自然灾害可能会摧毁一个地区的多个数据中心。站点可靠性工程师需要预测这类故障，并制定策略使系统在发生故障时仍能正常运行。这些策略通常需要在多个站点运行此类系统。在地理位置上分布系统相对简单，但也需要保持对系统状态的一致看法，这是一项更加细致和困难的工作。
 
@@ -685,7 +685,7 @@ TCP/IP 慢启动对于组成共识群组的进程来说可能不是问题：它�
 
 <a id="idm46158847198568"></a>
 
-<sup><a href="#idm46158847198568-marker">1</a></sup>凯尔-金斯伯里（Kyle Kingsbury）撰写了大量关于分布式系统正确性的系列文章，其中包含许多此类数据存储中意外和不正确行为的例子。参见<a href="https://aphyr.com/tags/jepsen"><em>https://aphyr.com/tags/jepsen。</em></a>
+<sup><a href="#idm46158847198568-marker">1</a></sup>Kyle Kingsbury撰写了大量关于分布式系统正确性的系列文章，其中包含许多此类数据存储中意外和不正确行为的例子。参见<a href="https://aphyr.com/tags/jepsen"><em>https://aphyr.com/tags/jepsen。</em></a>
 
 <a id="idm46158847077208"></a>
 

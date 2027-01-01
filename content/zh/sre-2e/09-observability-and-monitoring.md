@@ -3228,7 +3228,7 @@ By embracing the observability principles outlined in this chapter, including in
 -->
 
 <a id="ref-id1767"></a>
-<sup>[6](#ref-id1767-marker)</sup> 杰弗里·迪恩和路易斯·安德烈·巴罗佐，[“比例的尾巴”](https://oreil.ly/Iqm7X)，*来文 ACM* 56，第 2 期（2013 年 2 月）：74–80。
+<sup>[6](#ref-id1767-marker)</sup> Jeffrey Dean 和 Luiz André Barroso，[“比例的尾巴”](https://oreil.ly/Iqm7X)，*来文 ACM* 56，第 2 期（2013 年 2 月）：74–80。
 
 <!-- English original
 ---

@@ -332,7 +332,7 @@ Moving topics to a simpler domain <a id="ref-id2618"></a><a id="ref-id2619"></a>
 > - [系统动态](https://oreil.ly/nmvKw)，一种以因果循环图，存量和流量图，模拟模拟的复杂系统建模技术。
 > - 草原的 12 个杠杆点可以干预一个系统 — — 尤其是缓冲、股票和流量的结构、延迟、反馈循环和信息流量的结构。<sup><a id="ref-id2627-marker"></a>[14](#ref-id2627)</sup> 没有这些杠杆点的系统可能比有意识地设计杠杆的系统更难管理。
 > - 阿什比的[必要种类的法律](https://oreil.ly/iPb9z)，他表示系统控制器必须至少拥有与其所控制的系统一样多的潜在状态。<sup><a id="ref-id2628-marker"></a>[15](#ref-id2628)</sup> 使系统更不复杂意味着其管理可以更简单，而那些与系统互动的人可以更容易地做到这一点。
-> - 班布里奇认为，讽刺的是，当事情出错时，自动化的增强会加重人类操作人员的负担。<sup><a id="ref-id2629-marker"></a>[16](#ref-id2629)</sup>
+> - Bainbridge 认为，讽刺的是，当事情出错时，自动化的增强会加重人类操作人员的负担。<sup><a id="ref-id2629-marker"></a>[16](#ref-id2629)</sup>
 
 <!-- English original
 <a id="ref-ch18_abstractions_and_coupling"></a>
@@ -790,7 +790,7 @@ Shifting left and shifting down are complements rather than competitors: we want
 Leah Hargreaves (speaking as Leah Rivers) and James Brookbank<a id="ref-id2657"></a><a id="ref-id2658"></a><a id="ref-id2659"></a> introduce the concept of<a id="ref-prodplat_relcons"></a> an “ecosystem effectiveness zone,” differentiating ecosystem types along the dimensions of consequence of failure and degree of oversight and assurance for quality attributes.<sup><a id="ref-id2660-marker"></a>[29](#ref-id2660)</sup> They argue that as the consequence of failure increases from minor to catastrophic, so too should the degree of oversight and assurance that a platform provides ([Figure 18-2](#ref-ch18_fig02)).
 -->
 
-利亚·哈格里夫斯（以利亚河语）和詹姆斯·布鲁克班克<a id="ref-id2657"></a><a id="ref-id2658"></a><a id="ref-id2659"></a>引入了<a id="ref-prodplat_relcons"></a>“生态系统效能区”的概念，按照失败的后果、对质量属性的监督程度和保证程度对生态系统类型加以区分。<sup><a id="ref-id2660-marker"></a>[29](#ref-id2660)</sup> 他们认为，由于失败的后果从次要的增加到灾难性的。，平台提供的监督和保证程度也应如此（[图 18-2](#ref-ch18_fig02)）。
+Leah Hargreaves（Leah Rivers）和 James Brookbank<a id="ref-id2657"></a><a id="ref-id2658"></a><a id="ref-id2659"></a>引入了<a id="ref-prodplat_relcons"></a>“生态系统效能区”的概念，按照失败的后果、对质量属性的监督程度和保证程度对生态系统类型加以区分。<sup><a id="ref-id2660-marker"></a>[29](#ref-id2660)</sup> 他们认为，由于失败的后果从次要的增加到灾难性的。，平台提供的监督和保证程度也应如此（[图 18-2](#ref-ch18_fig02)）。
 
 <!-- English original
 <a id="ref-ch18_fig02"></a>
@@ -890,13 +890,13 @@ Frameworks are particularly powerful with a monorepo, since you can roll out cha
 Once you have a production <a id="ref-id2671"></a><a id="ref-id2672"></a>platform, it’s useful to understand the state of the systems running within it. One aspect of this is building or integrating monitoring and observability tooling into the platform. Another is increasing standardization and uniformity of control and communication surfaces (e.g., common RPC interfaces, overload management, etc.). This creation or imposition of order on a system to make it easier to understand and control is known as, to use James C. Scott’s term,<sup><a id="ref-id2673-marker"></a>[38](#ref-id2673)</sup> making the system *legible*.
 -->
 
-一旦你有一个生产<a id="ref-id2671"></a><a id="ref-id2672"></a>平台，了解它内部运行的系统状态就是有益的了。其中一个方面是建立或整合监控以及可观测性工具进入平台。另一个是提高控制和通信表面的标准化和统一性（例如常见的 RPC 接口，超载管理等）。这种对一个系统建立或强制实施命令，以使之更容易理解和控制，被称为，使用詹姆斯·C。斯科特的术语，<sup><a id="ref-id2673-marker"></a>[38](#ref-id2673)</sup> 使系统 *可读*。
+一旦你有一个生产<a id="ref-id2671"></a><a id="ref-id2672"></a>平台，了解它内部运行的系统状态就是有益的了。其中一个方面是建立或整合监控以及可观测性工具进入平台。另一个是提高控制和通信表面的标准化和统一性（例如常见的 RPC 接口，超载管理等）。这种对一个系统建立或强制实施命令，以使之更容易理解和控制，被称为，使用詹姆斯·C。Scott 的术语，<sup><a id="ref-id2673-marker"></a>[38](#ref-id2673)</sup> 使系统 *可读*。
 
 <!-- English original
 Scott also distinguishes between universal knowledge generally applicable to systems (*techne*) and knowledge applicable to a specific system (*metis*). A fundamental proposition of “shifting down” is that by encoding *techne* about how to run systems in the production environment in the platform itself, we can free up developers’ attention to focus on the *metis* needed for their systems to work.
 -->
 
-斯科特还区分了一般适用于系统的普遍知识（*技术*）和适用于特定系统的知识（*甲基*）。“向下转移”的基本主张是，通过编码*技术* 如何在平台本身运行生产环境个系统，我们可以释放开发者的注意力，专注于其系统运作所需的*甲基*个系统。
+Scott 还区分了一般适用于系统的普遍知识（*技术*）和适用于特定系统的知识（*甲基*）。“向下转移”的基本主张是，通过编码*技术* 如何在平台本身运行生产环境个系统，我们可以释放开发者的注意力，专注于其系统运作所需的*甲基*个系统。
 
 <!-- English original
 <a id="ref-ch18_legibility_and_introspection"></a>
@@ -1148,7 +1148,7 @@ SRE，一个设计良好的平台是在整个组织中扩大影响的最终杠�
 -->
 
 <a id="ref-id2601"></a>
-<sup>[3](#ref-id2601-marker)</sup> 关于 Google 的平台工程实践的深入讨论，见詹姆斯·布鲁克班克，利亚·哈格里夫斯，和萨利姆·维尔吉（编），[*平台工程 at Google （中文（简体） ）。*](https://www.oreilly.com/library/view/platform-engineering-at/9781098169428/)（O ' Reilly，即将出版）。
+<sup>[3](#ref-id2601-marker)</sup> 关于 Google 的平台工程实践的深入讨论，见 James Brookbank，Leah Hargreaves，和 Salim Virji（编），[*平台工程 at Google （中文（简体） ）。*](https://www.oreilly.com/library/view/platform-engineering-at/9781098169428/)（O ' Reilly，即将出版）。
 
 <!-- English original
 <a id="ref-id2602"></a>
@@ -1244,7 +1244,7 @@ SRE，一个设计良好的平台是在整个组织中扩大影响的最终杠�
 -->
 
 <a id="ref-id2628"></a>
-<sup>[15](#ref-id2628-marker)</sup> 见 W。罗斯·阿什比，*网络电脑学简介* （约翰·威利与儿子，1956）。
+<sup>[15](#ref-id2628-marker)</sup> 见 W. Ross Ashby，*网络电脑学简介* （John Wiley &amp; Sons，1956）。
 
 <!-- English original
 <a id="ref-id2629"></a>
@@ -1260,7 +1260,7 @@ SRE，一个设计良好的平台是在整个组织中扩大影响的最终杠�
 -->
 
 <a id="ref-id2633"></a>
-<sup>[17](#ref-id2633-marker)</sup> 这些内容在詹姆斯·布鲁克班克，利亚·哈格里夫斯，萨利姆·维尔吉即将出版的书*平台工程 at Google （中文（简体） ）。*中都有更详细的论述。
+<sup>[17](#ref-id2633-marker)</sup> 这些内容在 James Brookbank，Leah Hargreaves，Salim Virji 即将出版的书*平台工程 at Google （中文（简体） ）。*中都有更详细的论述。
 
 <!-- English original
 <a id="ref-id2634"></a>
@@ -1276,7 +1276,7 @@ SRE，一个设计良好的平台是在整个组织中扩大影响的最终杠�
 -->
 
 <a id="ref-id2638"></a>
-<sup>[19](#ref-id2638-marker)</sup> 见达里亚·巴尔特内瓦在 SREcon26 美洲的演讲[“可靠性平衡：背后隐藏的游戏本 SRE 影响”](https://oreil.ly/uSE1b)。
+<sup>[19](#ref-id2638-marker)</sup> 见 Daria Barteneva 在 SREcon26 美洲的演讲[“可靠性平衡：背后隐藏的游戏本 SRE 影响”](https://oreil.ly/uSE1b)。
 
 <!-- English original
 <a id="ref-id2639"></a>
@@ -1300,7 +1300,7 @@ SRE，一个设计良好的平台是在整个组织中扩大影响的最终杠�
 -->
 
 <a id="ref-id2644"></a>
-<sup>[22](#ref-id2644-marker)</sup>另见什特潘·达维多维奇，[*SRE 事件计量：关键评价 MTTR 和朋友*](https://sre.google/resources/practices-and-processes/incident-metrics-in-sre)（O ' Reilly，2021） （英语）。
+<sup>[22](#ref-id2644-marker)</sup>另见Štěpán Davidovič，[*SRE 事件计量：关键评价 MTTR 和朋友*](https://sre.google/resources/practices-and-processes/incident-metrics-in-sre)（O ' Reilly，2021） （英语）。
 
 <!-- English original
 <a id="ref-id2647"></a>
@@ -1348,7 +1348,7 @@ SRE，一个设计良好的平台是在整个组织中扩大影响的最终杠�
 -->
 
 <a id="ref-id2656"></a>
-<sup>[28](#ref-id2656-marker)</sup> 詹姆斯·布鲁克班克和史蒂夫·麦吉，[*企业路线图至 SRE：如何构建和维持 SRE 个函数*](https://sre.google/resources/practices-and-processes/enterprise-roadmap-to-sre)（O 'Reilly，2022），31–32。
+<sup>[28](#ref-id2656-marker)</sup> James Brookbank 和 Steve McGhee，[*企业路线图至 SRE：如何构建和维持 SRE 个函数*](https://sre.google/resources/practices-and-processes/enterprise-roadmap-to-sre)（O 'Reilly，2022），31–32。
 
 <!-- English original
 <a id="ref-id2660"></a>
@@ -1356,7 +1356,7 @@ SRE，一个设计良好的平台是在整个组织中扩大影响的最终杠�
 -->
 
 <a id="ref-id2660"></a>
-<sup>[29](#ref-id2660-marker)</sup> 利亚·里弗斯和詹姆斯·布鲁克班克，[“向下移动：实用指南平台工程”](https://oreil.ly/Xd35f) at PlatformCon NYC （2025）。
+<sup>[29](#ref-id2660-marker)</sup> Leah Rivers 和 James Brookbank，[“向下移动：实用指南平台工程”](https://oreil.ly/Xd35f) at PlatformCon NYC （2025）。
 
 <!-- English original
 <a id="ref-id2661"></a>
@@ -1388,7 +1388,7 @@ SRE，一个设计良好的平台是在整个组织中扩大影响的最终杠�
 -->
 
 <a id="ref-id2666"></a>
-<sup>[33](#ref-id2666-marker)</sup> 见克里斯·诺克勒贝格和布拉德·霍克斯，[“最佳做法：适用框架”](https://oreil.ly/sS6Vj)，*ACM 队列*18，第 6 期（2021 年）：52–77。
+<sup>[33](#ref-id2666-marker)</sup> 见 Chris Nokleberg 和 Brad Hawkes，[“最佳做法：适用框架”](https://oreil.ly/sS6Vj)，*ACM 队列*18，第 6 期（2021 年）：52–77。
 
 <!-- English original
 <a id="ref-id2667"></a>
@@ -1396,7 +1396,7 @@ SRE，一个设计良好的平台是在整个组织中扩大影响的最终杠�
 -->
 
 <a id="ref-id2667"></a>
-<sup>[34](#ref-id2667-marker)</sup> 见杰弗里·迪恩和路易斯·安德烈·巴罗佐，[“比例的尾巴”](https://oreil.ly/vtiUU)，*来文 ACM* 56，第 2 期（2013 年）：74-80。
+<sup>[34](#ref-id2667-marker)</sup> 见 Jeffrey Dean 和 Luiz André Barroso，[“比例的尾巴”](https://oreil.ly/vtiUU)，*来文 ACM* 56，第 2 期（2013 年）：74-80。
 
 <!-- English original
 <a id="ref-id2668"></a>

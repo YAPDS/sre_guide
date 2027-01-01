@@ -406,7 +406,7 @@ One of the oldest concepts<a id="ref-id1898"></a><a id="ref-id1899"></a> used in
 In <a id="ref-id1904"></a>Jens Rasmussen’s risk management model, a continuous<a id="ref-id1905"></a><a id="ref-id1906"></a> flow of economic and reliability pressures combine to form a steady flow state instead of a stable one.<sup><a id="ref-id1907-marker"></a>[9](#ref-id1907)</sup>
 -->
 
-<a id="ref-id1904"></a> 在延斯拉斯穆森的风险管理模型中，经济压力和可靠性压力的连续<a id="ref-id1905"></a><a id="ref-id1906"></a> 流动结合形成稳定的流动状态而不是稳定的流动状态。 <sup><a id="ref-id1907-marker"></a>[9](#ref-id1907)</sup>
+<a id="ref-id1904"></a> 在 Jens Rasmussen 的风险管理模型中，经济压力和可靠性压力的连续<a id="ref-id1905"></a><a id="ref-id1906"></a> 流动结合形成稳定的流动状态而不是稳定的流动状态。 <sup><a id="ref-id1907-marker"></a>[9](#ref-id1907)</sup>
 
 <!-- English original
 ![Diagram illustrating Jens Rasmussen's risk management model, showing how pressures toward efficiency and least effort push performance toward the boundary of acceptable performance, creating 'Brownian movements.'](assets/sre2_1101.png)
@@ -466,7 +466,7 @@ Local human expertise is essential to this process. As such, a good default at G
 Richard Cook <a id="ref-id1915"></a><a id="ref-cas_fcons"></a><a id="ref-lrn_app_fics"></a><a id="ref-inc_app_fics"></a>has argued that a CAS fails differently than a simple system.<sup><a id="ref-id1916-marker"></a>[12](#ref-id1916)</sup> It’s worth highlighting a few key observations from his work that are especially relevant to SREs. Notably:
 -->
 
-理查德·库克<a id="ref-id1915"></a> <a id="ref-cas_fcons"></a> <a id="ref-lrn_app_fics"></a> <a id="ref-inc_app_fics"></a> 认为一个 CAS 失败与简单的系统不同。 <sup><a id="ref-id1916-marker"></a>[12](#ref-id1916)</sup> 值得强调他作品中与 SRE 特别相关的几个关键观察。特别是：
+Richard Cook<a id="ref-id1915"></a> <a id="ref-cas_fcons"></a> <a id="ref-lrn_app_fics"></a> <a id="ref-inc_app_fics"></a> 认为一个 CAS 失败与简单的系统不同。 <sup><a id="ref-id1916-marker"></a>[12](#ref-id1916)</sup> 值得强调他作品中与 SRE 特别相关的几个关键观察。特别是：
 
 <!-- English original
 **Complex systems run in degraded modes and have multiple resilience layers.**
@@ -520,7 +520,7 @@ Because of the high impact of system failures and the high expectations for syst
 One of the underpinnings <a id="ref-cas_resil"></a><a id="ref-lrn_app_resil"></a><a id="ref-inc_app_resil"></a>of our approach to CAS systems management is the Safety II view of how to think differently about complex systems. One way of describing this is David Woods’s concept of “graceful extensibility” or “sustained adaptability.”<sup><a id="ref-id1922-marker"></a>[15](#ref-id1922)</sup> This perspective emphasizes that we should not just focus on making systems more redundant or robust.
 -->
 
-我们 CAS 系统管理方法的根基之一<a id="ref-cas_resil"></a><a id="ref-lrn_app_resil"></a><a id="ref-inc_app_resil"></a>是安全 II 如何对复杂系统作不同思考的观点。大卫·伍兹的“可扩展性”或“可持续适应性”概念就是描述这一点的一种方式。<sup><a id="ref-id1922-marker"></a>[15](#ref-id1922)</sup> 这种观点强调，我们不应仅仅专注于使系统更多余或更强健。
+我们 CAS 系统管理方法的根基之一<a id="ref-cas_resil"></a><a id="ref-lrn_app_resil"></a><a id="ref-inc_app_resil"></a>是安全 II 如何对复杂系统作不同思考的观点。David Woods 的“可扩展性”或“可持续适应性”概念就是描述这一点的一种方式。<sup><a id="ref-id1922-marker"></a>[15](#ref-id1922)</sup> 这种观点强调，我们不应仅仅专注于使系统更多余或更强健。
 
 <!-- English original
 As we stated previously, many of our systems are constantly in a degraded state, so we explicitly design for the graceful degradation of these systems. Done well, this means systems can stretch to cover unexpected failure modes, which aligns with the graceful extensibility concept. However, this can also result in rapid decompensation or cascading system failures. Multiple individual component failures can be tolerated for a while without triggering an outage, then suddenly overwhelm the system. Network outages often follow this pattern: individual Points of Presence (PoPs) can go offline, and traffic will be rerouted to maintain service; however, once a critical number is reached, a single additional failure can cause the global network to suddenly go offline.
@@ -1004,7 +1004,7 @@ Regardless of the specific approach adopted by teams, the focus on actually *lea
 -->
 
 <a id="ref-id1876"></a>
-<sup>[1](#ref-id1876-marker)</sup> 蒂姆·法尔佐恩和本·特雷诺·斯洛斯，[“SRE 的演变，载于 Google：在 Google 生产系统中使用 STAMP 来改进韧性”](https://oreil.ly/OLrkl)，在*； 登录 ：*，2024 年 12 月。
+<sup>[1](#ref-id1876-marker)</sup> Tim Falzone 和 Ben Treynor Sloss，[“SRE 的演变，载于 Google：在 Google 生产系统中使用 STAMP 来改进韧性”](https://oreil.ly/OLrkl)，在*； 登录 ：*，2024 年 12 月。
 
 <!-- English original
 <a id="ref-id1877"></a>
@@ -1028,7 +1028,7 @@ Regardless of the specific approach adopted by teams, the focus on actually *lea
 -->
 
 <a id="ref-id1881"></a>
-<sup>[4](#ref-id1881-marker)</sup> 这种"恢复性问责制"的概念与他著作*Just Culture：平衡安全与问责*（CRC Press，2007）中涵盖的西德尼·戴克（Sidney Dekker）的想法非常相似。
+<sup>[4](#ref-id1881-marker)</sup> 这种"恢复性问责制"的概念与他著作*Just Culture：平衡安全与问责*（CRC Press，2007）中涵盖的Sidney Dekker的想法非常相似。
 
 <!-- English original
 <a id="ref-id1890"></a>

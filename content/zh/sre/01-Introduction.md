@@ -12,7 +12,7 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-作者：本杰明-特雷纳-斯洛斯<sup><a href="#idm46158850342696" id="idm46158850342696-marker">1</a></sup>
+作者：Benjamin Treynor Sloss<sup><a href="#idm46158850342696" id="idm46158850342696-marker">1</a></sup>
 
 编辑：Betsy Beyer
 

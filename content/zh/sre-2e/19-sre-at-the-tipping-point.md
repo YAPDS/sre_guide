@@ -200,7 +200,7 @@ SDLC 既关乎高效交付软件，也关乎人与人之间的协作和共识。
 [Conway’s law](https://oreil.ly/7SVgy) states <a id="ref-id2699"></a>that communication between humans influences the structure of software. AI dev changes this. Communication no longer *has* to flow between teams or individuals to take software through the entire lifecycle: it is now possible for a single human, with the aid of a single agent, to take a specification all the way to production.
 -->
 
-[康威定律](https://oreil.ly/7SVgy)指出，人与人之间的沟通方式会影响软件结构。<a id="ref-id2699"></a> AI 辅助开发改变了这一过程。现在，一个人借助一个智能体，就有可能从规格说明出发，把软件一路做到上线。让软件走完生命周期，已经可以不依赖团队或个人之间逐环节传递信息。
+[Conway 定律](https://oreil.ly/7SVgy)指出，人与人之间的沟通方式会影响软件结构。<a id="ref-id2699"></a> AI 辅助开发改变了这一过程。现在，一个人借助一个智能体，就有可能从规格说明出发，把软件一路做到上线。让软件走完生命周期，已经可以不依赖团队或个人之间逐环节传递信息。
 
 <!-- English original
 Although we try to establish an objective framework for definitions of concepts such as security and reliability, nonfunctional work also has a strong social component, relying on how people perceive them and the trade-offs they’re willing to make. Many experienced SREs have sat in a post-incident review meeting discussing whether to prioritize paid over unpaid traffic, and there is no single objectively correct answer to such a question—it’s often a matter of reaching consensus among the people in the room.

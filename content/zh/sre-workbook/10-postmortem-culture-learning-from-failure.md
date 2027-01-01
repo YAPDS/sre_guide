@@ -2312,9 +2312,9 @@ Blameful language stifles collaboration between teams. <a id="ref-idm14008795549
 > SRE Jesse [to Sandy’s manager]: “You’re the manager; why aren’t you making sure that everyone finishes the training?”
 -->
 
-> 桑迪错过了服务 foo 培训，不确定如何运行特定的更新命令。延迟最终延长了中断。
+> Sandy 错过了服务 foo 培训，不确定如何运行特定的更新命令。延迟最终延长了中断。
 >
-> SRE Jesse [致桑迪的经理]：“你是经理；你为什么不确保每个人都完成培训？”
+> SRE Jesse [致 Sandy 的经理]：“你是经理；你为什么不确保每个人都完成培训？”
 
 <!-- English original
 The exchange includes a leading question that will instantly put the recipient on the defensive. A more balanced response would be:
@@ -2494,7 +2494,7 @@ Over time, an effective postmortem culture leads to fewer outages and more relia
 Celebrating postmortems through emails or meetings, or by giving the authors an opportunity to present lessons<a id="ref-idm140087955465152"></a> learned to an audience, can appeal to individuals that appreciate public accolades. Setting up the owner as an “expert” on a type of failure and its avoidance can be rewarding for many engineers who seek peer acknowledgment. For example, you might hear someone say, “Talk to Sara, she’s an expert now. She just coauthored a postmortem where she figured out how to fix that gap!”
 -->
 
-通过电子邮件或会议庆祝事后复盘，或让作者有机会向观众展示经验教训<a id="ref-idm140087955465152"></a>，可以吸引欣赏公众赞誉的个人。对于许多寻求同行承认的工程师来说，将所有者设置为“专家”作为一种故障及其回避可能是有益的。例如，你可能会听到有人说：“和萨拉谈谈，她现在是专家。她只是合着了一个事后复盘，在那里她想出了如何解决这个差距！”
+通过电子邮件或会议庆祝事后复盘，或让作者有机会向观众展示经验教训<a id="ref-idm140087955465152"></a>，可以吸引欣赏公众赞誉的个人。对于许多寻求同行承认的工程师来说，将所有者设置为“专家”作为一种故障及其回避可能是有益的。例如，你可能会听到有人说：“和 Sara 谈谈，她现在是专家。她只是合着了一个事后复盘，在那里她想出了如何解决这个差距！”
 
 <!-- English original
 <a id="ref-gamification"></a>

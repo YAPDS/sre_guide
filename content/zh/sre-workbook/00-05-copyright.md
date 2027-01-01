@@ -87,22 +87,22 @@ O'Reilly 书籍可用于教育、商业或促销用途。大多数标题也提�
 <tbody>
 <tr>
 <td><p>收购编辑：Nikki McDonald</p></td>
-<td><p>索引器：艾伦·特劳特曼-扎格</p></td>
+<td><p>索引器：Ellen Troutman-Zaig</p></td>
 </tr>
 <tr>
-<td><p>发展编辑：弗吉尼亚·威尔逊</p></td>
+<td><p>发展编辑：Virginia Wilson</p></td>
 <td><p>室内设计师：David Futato</p></td>
 </tr>
 <tr>
-<td><p>制作编辑：克里斯汀·布朗</p></td>
-<td><p>封面设计师：凯伦·蒙哥马利</p></td>
+<td><p>制作编辑：Kristen Brown</p></td>
+<td><p>封面设计师：Karen Montgomery</p></td>
 </tr>
 <tr>
-<td><p>文案编辑：雷切尔·莫纳汉</p></td>
-<td><p>插画家：丽贝卡·德马雷斯特</p></td>
+<td><p>文案编辑：Rachel Monaghan</p></td>
+<td><p>插画家：Rebecca Demarest</p></td>
 </tr>
 <tr>
-<td><p>校对员：金·科弗</p></td>
+<td><p>校对员：Kim Cofer</p></td>
 <td><p> </p></td>
 </tr>
 </tbody>

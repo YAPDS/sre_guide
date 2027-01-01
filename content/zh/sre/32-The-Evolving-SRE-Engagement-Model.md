@@ -14,7 +14,7 @@
 
 撰稿人：Acacio Cruz 和 Ashish Bhambhani
 
-编辑：贝茜-拜尔和蒂姆-哈维
+编辑：Betsy Beyer 和 Tim Harvey
 
 <a id="idm46158845338856"></a>
 

@@ -2440,7 +2440,7 @@ At Google, as we learned how to maximize SRE’s business impact, we transitione
 -->
 
 <a id="ref-id1529"></a>
-<sup>[11](#ref-id1529-marker)</sup> 杰森·考克斯，布莱恩·斯科特，和亚历克西·瓦兰科，[“迪士尼全球 SRE ——创造数字魔法”](https://oreil.ly/ppf3M)，2022 年 3 月 15 日。
+<sup>[11](#ref-id1529-marker)</sup> Jason Cox，Brian Scott，和 Alexi Varanko，[“迪士尼全球 SRE ——创造数字魔法”](https://oreil.ly/ppf3M)，2022 年 3 月 15 日。
 
 <!-- English original
 <a id="ref-id1530"></a>
@@ -2456,7 +2456,7 @@ At Google, as we learned how to maximize SRE’s business impact, we transitione
 -->
 
 <a id="ref-id1533"></a>
-<sup>[13](#ref-id1533-marker)</sup> 杰森·考克斯和艾米·麦凯恩，[“迪士尼全球 SRE —— 提供共享服务魔术”](https://oreil.ly/ewiqf)，拉斯维加斯 2023 年。
+<sup>[13](#ref-id1533-marker)</sup> Jason Cox 和 Amy McCain，[“迪士尼全球 SRE —— 提供共享服务魔术”](https://oreil.ly/ewiqf)，拉斯维加斯 2023 年。
 
 <!-- English original
 ---

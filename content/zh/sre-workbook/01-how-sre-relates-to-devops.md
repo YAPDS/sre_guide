@@ -860,7 +860,7 @@ For those interested in further reading, the following suggestions should help y
 <a id="ref-idm140087959217152"></a><sup>[14](#ref-idm140087959217152-marker)</sup> Within Google, that question is largely settled, and services change state, configuration, ownership, direction, and so on, all the time. To a certain extent, SRE at Google is the beneficiary of the “change is necessary” argument having been fought and won a number of times in the past. But not completely [evenly distributed](http://bit.ly/2J1qnFf), as William Gibson might say.
 -->
 
-<a id="ref-idm140087959217152"></a><sup>[14](#ref-idm140087959217152-marker)</sup> 在 Google 中，这个问题在很大程度上是解决的，服务一直在改变状态、配置、所有权、方向等。在某种程度上，Google 的 SRE 是过去曾多次打过并赢得过多次“改变是必要的”论点的受益者。但不是完全 [均匀分布](http://bit.ly/2J1qnFf)，正如威廉·吉布森所说的那样。
+<a id="ref-idm140087959217152"></a><sup>[14](#ref-idm140087959217152-marker)</sup> 在 Google 中，这个问题在很大程度上是解决的，服务一直在改变状态、配置、所有权、方向等。在某种程度上，Google 的 SRE 是过去曾多次打过并赢得过多次“改变是必要的”论点的受益者。但不是完全 [均匀分布](http://bit.ly/2J1qnFf)，正如 William Gibson 所说的那样。
 
 <!-- English original
 <a id="ref-idm140087959194624"></a><sup>[15](#ref-idm140087959194624-marker)</sup> See relevant research at [<em>https://devops-research.com/research.html</em>](https://devops-research.com/research.html).

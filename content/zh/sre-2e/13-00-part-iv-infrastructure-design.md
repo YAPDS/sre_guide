@@ -50,7 +50,7 @@ In [Chapter 15, “Capacity Planning”](15-Capacity-Planning.md#ref-ch15), we e
 Unlike other system failures, data loss is often permanent and carries immense reputational and legal risks. [Chapter 16, “Data Management”](16-Data-Management.md#ref-ch16), introduces the hierarchy of data needs, modeled on Maslow’s hierarchy of needs, which prioritizes data integrity, security, availability, and efficiency. It emphasizes that backup strategies must be driven strictly by business-defined SLOs and reminds us that taking backups is meaningless if you aren’t regularly and automatically testing your restores.
 -->
 
-与其他系统故障不同，数据丢失往往是永久性的，并具有巨大的声誉和法律风险。[第 16 章《数据管理》](16-data-management.md#ref-ch16)，引入了数据需求的层次，以马斯洛的需求层次为模型，它优先考虑数据的完整性，安全性，可用性，以及效率。它强调，备份战略必须严格由业务界定驱动。SLO 并提醒我们，如果您不定期自动测试您的恢复，接受备份是毫无意义的。
+与其他系统故障不同，数据丢失往往是永久性的，并具有巨大的声誉和法律风险。[第 16 章《数据管理》](16-data-management.md#ref-ch16)，引入了数据需求的层次，以 Maslow 的需求层次为模型，它优先考虑数据的完整性，安全性，可用性，以及效率。它强调，备份战略必须严格由业务界定驱动。SLO 并提醒我们，如果您不定期自动测试您的恢复，接受备份是毫无意义的。
 
 <!-- English original
 ---

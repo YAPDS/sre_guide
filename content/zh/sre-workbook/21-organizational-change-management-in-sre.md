@@ -162,7 +162,7 @@ Change management as an area of study and practice has grown since foundational 
 <em>Time</em> magazine named John P. Kotter’s 1996 book <em>Leading Change</em> (Harvard Business School Press) one of the [Top 25 Most Influential Business Management Books of all time](https://ti.me/2kIspvq). [Figure 21-1](#ref-kotterapostrophes_model_of_change_managem) depicts <a id="ref-idm140087951739856"></a>the eight <a id="ref-idm140087951756512"></a>steps in Kotter’s change<a id="ref-idm140087951754576"></a> management process.
 -->
 
-<em>《时代》</em>杂志将约翰·科特于 1996 年出版的《<em>领导变革</em>》（哈佛商学院出版社）评为[史上最具影响力的 25 部商业管理著作之一](https://ti.me/2kIspvq)。[图 21-1](#ref-kotterapostrophes_model_of_change_managem) 展示了<a id="ref-idm140087951739856"></a>科特变革管理流程的八个<a id="ref-idm140087951756512"></a>步骤<a id="ref-idm140087951754576"></a>。
+<em>《时代》</em>杂志将 John P. Kotter 于 1996 年出版的《<em>领导变革</em>》（哈佛商学院出版社）评为[史上最具影响力的 25 部商业管理著作之一](https://ti.me/2kIspvq)。[图 21-1](#ref-kotterapostrophes_model_of_change_managem) 展示了<a id="ref-idm140087951739856"></a>科特变革管理流程的八个<a id="ref-idm140087951756512"></a>步骤<a id="ref-idm140087951754576"></a>。
 
 <!-- English original
 <a id="ref-kotterapostrophes_model_of_change_managem"></a>

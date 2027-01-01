@@ -12,9 +12,9 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-作者：戴夫-奥康纳
+作者：Dave O’Connor
 
-编辑：戴安娜-贝茨
+编辑：Diane Bates
 
 <a id="idm46158845700040"></a>"运行负荷 "在应用于复杂系统时，是指为使系统保持功能状态而必须进行的工作。例如，如果你拥有一辆汽车，你（或你付钱的人）总是要对它进行保养、加油或做其他定期维护，以保证它发挥其功能。
 

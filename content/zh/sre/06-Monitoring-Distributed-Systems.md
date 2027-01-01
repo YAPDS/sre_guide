@@ -12,7 +12,7 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-作者：罗布-埃瓦舒克
+作者：Rob Ewaschuk
 
 编辑：Betsy Beyer
 

@@ -12,9 +12,9 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-作者：安德烈亚-斯帕达奇尼<sup><a href="#idm46158849258136" id="idm46158849258136-marker">1</a></sup>
+作者：Andrea Spadaccini<sup><a href="#idm46158849258136" id="idm46158849258136-marker">1</a></sup>
 
-编辑：卡维塔-古利亚尼
+编辑：Kavita Guliani
 
 <a id="idm46158849256040"></a>待命是许多运营和工程团队必须承担的一项重要职责，以保持服务的可靠性和可用性。然而，在组织待命轮换和责任方面存在几个误区，如果不加以避免，可能会给服务和团队带来严重后果。本章介绍了 Google 网站可靠性工程师 (SRE) 多年来形成的待命方法的主要原则，并解释了这种方法如何带来可靠的服务和长期可持续的工作量。
 

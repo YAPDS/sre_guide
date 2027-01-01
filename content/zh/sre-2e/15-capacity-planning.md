@@ -2068,7 +2068,7 @@ Capacity planning is a discipline focused on evaluating the probability of event
 -->
 
 <a id="ref-id2268"></a>
-<sup>[1](#ref-id2268-marker)</sup> 详见珍妮弗·梅斯的文章[“热解：杜克塔普的哲学服务中断](https://oreil.ly/F334I)。
+<sup>[1](#ref-id2268-marker)</sup> 详见 Jennifer Mace 的文章[“热解：杜克塔普的哲学服务中断](https://oreil.ly/F334I)。
 
 <!-- English original
 <a id="ref-id2275"></a>
@@ -2084,7 +2084,7 @@ Capacity planning is a discipline focused on evaluating the probability of event
 -->
 
 <a id="ref-id2295"></a>
-<sup>[3](#ref-id2295-marker)</sup> 另见[*云端动漫：云端计算的商业价值*](https://www.oreilly.com/library/view/cloudonomics-the-business/9781118282885/)第 15 章中由乔·温曼（Wiley，2012）作的论述。
+<sup>[3](#ref-id2295-marker)</sup> 另见[*云端动漫：云端计算的商业价值*](https://www.oreilly.com/library/view/cloudonomics-the-business/9781118282885/)第 15 章中由 Joe Weinman（Wiley，2012）作的论述。
 
 <!-- English original
 <a id="ref-id2299"></a>

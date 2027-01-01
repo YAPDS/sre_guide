@@ -327,7 +327,7 @@
 
     - 机器学习 型号，[用机器学习处理周期性指标](appendix-g-modern-observability-statistics-and-ml.md#ref-id2974)
     - 告警 分析，[高性价比的应用：告警后分析](appendix-g-modern-observability-statistics-and-ml.md#ref-id2976)
-    - 威尔逊的信心间隔，[用统计方法分析错误率](appendix-g-modern-observability-statistics-and-ml.md#ref-id2970)
+    - Wilson 的信心间隔，[用统计方法分析错误率](appendix-g-modern-observability-statistics-and-ml.md#ref-id2970)
   - 智能，[从静态阈值到智能告警](09-observability-and-monitoring.md#ref-alrt_int) - [从静态阈值到智能告警](09-observability-and-monitoring.md#ref-id1662)
   - 延迟，统计技术，[延迟告警的数学原理](appendix-f-the-mathematics-of-latency-alerting.md#ref-alrtstats_lat) - [延迟告警的数学原理](appendix-f-the-mathematics-of-latency-alerting.md#ref-id2969)
   - 客户，[为什么要衡量单个客户体验到的可靠性](08-service-level-objectives.md#ref-id1581)
@@ -471,7 +471,7 @@
   - 智能比简单，[智能还是简单？](16-data-management.md#ref-bckups_smrtvsimp) - [智能还是简单？](16-data-management.md#ref-id2401)
   - 类型，[全量备份](16-data-management.md#ref-bkup_typs) - [差异备份](16-data-management.md#ref-id2399)
 - 坏分钟型号，[背景噪声过高](08-service-level-objectives.md#ref-id1599)
-- 班布里奇，利桑，[何时应该自动化，何时不应该](13-automation-and-tooling.md#ref-id2039)
+- Bainbridge, Lisanne， [何时应该自动化，何时不应该](13-automation-and-tooling.md#ref-id2039)
 - 银行，改造 SRE 做法案例研究，[案例研究：大型跨国投资与零售银行](22-sre-in-diverse-environments.md#ref-bnk_retrofit) - [成果](22-sre-in-diverse-environments.md#ref-id2932)
 - 基准层级 （SRE 接触），[分层协作模式](07-sre-engagement-models.md#ref-id1507)
 - BC / DR （业务连续性和灾后恢复）方案，[组织如何重新思考可靠性](03-trends-in-production.md#ref-id1155)，[DiRT 简介](14-testing.md#ref-id2153)
@@ -494,8 +494,8 @@
 - Boq （开发平台），[平台化](03-trends-in-production.md#ref-id1194)
 - Borg（集群操作系统），[Google 的生产环境](03-trends-in-production.md#ref-id1163)
 - BoringSSL，[Fiat Cryptography 与 BoringSSL](14-testing.md#ref-id2229)
-- 布鲁斯特，本杰明，[测试](14-testing.md#ref-id2094)
-- 布鲁克班克，James，[有效性](18-platform-engineering-in-sre.md#ref-id2657)，[有效性](18-platform-engineering-in-sre.md#ref-id2664)
+- Brewster, Benjamin， [测试](14-testing.md#ref-id2094)
+- Brookbank, James， [有效性](18-platform-engineering-in-sre.md#ref-id2657)，[有效性](18-platform-engineering-in-sre.md#ref-id2664)
 - 棕色田地系统
 
   - 采用最佳做法，限制风险，[新建项目与存量项目](18-platform-engineering-in-sre.md#ref-brnfld_bstprct_limrsk)-[新建项目与存量项目](18-platform-engineering-in-sre.md#ref-id2688)
@@ -917,7 +917,7 @@
   - 生产健康，[持续准备](01-introduction-modeling-what-we-do-and-why.md#ref-conprep_prodhlth) - [持续准备](01-introduction-modeling-what-we-do-and-why.md#ref-id1046)
 - 持续剖面分析，可观测性，[可观测性与监控](09-observability-and-monitoring.md#ref-id1640)
 - 持续培训，[机器学习的核心概念](20-how-sre-supports-ai.md#ref-id2734)
-- 康威的律法，[软件开发生命周期中的社会因素](19-sre-at-the-tipping-point.md#ref-id2699)
+- Conway 的律法，[软件开发生命周期中的社会因素](19-sre-at-the-tipping-point.md#ref-id2699)
 - Cook，Richard，[复杂系统如何失效](11-learning-from-incidents.md#ref-id1915)
 - 核心能力，SRE，[明确培训对象及其需求](05-sre-hiring-training-and-career-management.md#ref-id1347)
 - 基于成本的生态系统风险观点，[概率](17-designing-for-resilience.md#ref-id2452)
@@ -1391,7 +1391,7 @@
 
   - 告警 与 机器学习 型号，[用机器学习处理周期性指标](appendix-g-modern-observability-statistics-and-ml.md#ref-id2975)
   - 告警 分析，[高性价比的应用：告警后分析](appendix-g-modern-observability-statistics-and-ml.md#ref-id2977)
-  - 威尔逊的信心间隔，[用统计方法分析错误率](appendix-g-modern-observability-statistics-and-ml.md#ref-id2971)
+  - Wilson 的信心间隔，[用统计方法分析错误率](appendix-g-modern-observability-statistics-and-ml.md#ref-id2971)
 - 错误，客户侧 SLO，[背景噪声过高](08-service-level-objectives.md#ref-err_csslo) - [背景噪声过高](08-service-level-objectives.md#ref-id1598)
 - 升级旋转，轮值，[升级响应轮值](10-incident-management-and-on-call.md#ref-id1796)
 - 逃生舱，生产平台政策例外，[例外情况](18-platform-engineering-in-sre.md#ref-id2641)
@@ -1710,7 +1710,7 @@
 - 危险状态，[步骤 1：界定分析范围](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1961)
 - 乳房检查，[金丝雀测试尤其有价值的场景](14-testing.md#ref-id2145)
 - Hidalgo，Alex，[隐式 SLO](08-service-level-objectives.md#ref-id1589)
-- 伊达尔戈对海伦律法的必然结果，[隐式 SLO](08-service-level-objectives.md#ref-id1590)
+- Hidalgo 对海伦律法的必然结果，[隐式 SLO](08-service-level-objectives.md#ref-id1590)
 - 级控制结构模型，[步骤 2：建立系统模型](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-hcsm) - [步骤 2：建立系统模型](12-safety-engineering-for-sre-with-stpa-and-cast.md#ref-id1966)
 - 生产卫生等级，[SRE 的工作是什么？](01-introduction-modeling-what-we-do-and-why.md#ref-hierprodhlth) - [SRE 的工作是什么？](01-introduction-modeling-what-we-do-and-why.md#ref-id1024)，[社会技术基础](01-introduction-modeling-what-we-do-and-why.md#ref-id1028)，[生产系统健康度的层次](21-how-ai-supports-sre.md#ref-id2844)
 
@@ -2325,7 +2325,7 @@
 - 管理人员培训，[管理者培训](05-sre-hiring-training-and-career-management.md#ref-id1374)
 - 管理人员，[团队角色](06-organizational-structures-for-sre.md#ref-id1407)
 - Manshreck，Tom，[测试入门](14-testing.md#ref-id2120)
-- 马斯洛的需求等级，[SRE 的工作是什么？](01-introduction-modeling-what-we-do-and-why.md#ref-id1070)
+- Maslow 的需求等级，[SRE 的工作是什么？](01-introduction-modeling-what-we-do-and-why.md#ref-id1070)
 - 成熟测试，[其他类型的测试](14-testing.md#ref-id2116)
 - 成熟组织，SRE 做法，[成长型与成熟型组织](02-the-value-of-reliability.md#ref-matorgs_sreprct)-[集中维护的工具](02-the-value-of-reliability.md#ref-id1100)
 - 成熟矩阵，[成熟度矩阵](06-organizational-structures-for-sre.md#ref-matmat) - [前瞻阶段](06-organizational-structures-for-sre.md#ref-id1429)
@@ -3429,7 +3429,7 @@
     - 测试环境，[贴近真实情况的环境](17-designing-for-resilience.md#ref-id2569)
   - 审定设计考虑，[切实可行的验证](17-designing-for-resilience.md#ref-rskman_valdescons) - [切实可行的验证](17-designing-for-resilience.md#ref-id2571)
 - 风险承受能力，供应规划，[供给规划](15-capacity-planning.md#ref-id2262)
-- 里弗斯，利亚，[有效性](18-platform-engineering-in-sre.md#ref-id2658)
+- Rivers, Leah， [有效性](18-platform-engineering-in-sre.md#ref-id2658)
 - 根因分析（见 RCA）。
 - RPCs （远程程序电话）
 
@@ -4532,7 +4532,7 @@
   - 技能侵蚀减缓，[技能退化](19-sre-at-the-tipping-point.md#ref-id2718)
 - 白板谈，[不同规模组织的培训选择](05-sre-hiring-training-and-career-management.md#ref-id1343)，[针对团队和服务的培训](05-sre-hiring-training-and-career-management.md#ref-id1361)
 - Whittaker，James A.，[测试入门](14-testing.md#ref-id2121)
-- 威尔逊的信心间隔，[用统计方法分析错误率](appendix-g-modern-observability-statistics-and-ml.md#ref-id2972)
+- Wilson 的信心间隔，[用统计方法分析错误率](appendix-g-modern-observability-statistics-and-ml.md#ref-id2972)
 - Winters，Titus，[测试入门](14-testing.md#ref-id2119)
 - Wright，Hyrum，[隐式 SLO](08-service-level-objectives.md#ref-id1588)，[测试入门](14-testing.md#ref-id2118) （英语）。
 

@@ -432,7 +432,7 @@ A frequent point of contention is how early SRE should be involved in the design
 #### 学习与持续改进
 
 > 绝不让一个好的危机浪费掉。
-> 温斯顿·丘吉尔的恩怨
+> Winston Churchill 的恩怨
 
 <!-- English original
 Innovation, such as <a id="ref-id1233"></a><a id="ref-id1234"></a>adding new features, inherently involves change and risk, making some level of system failure inevitable. We see outages as valuable opportunities to learn and improve ([Chapter 11](11-Learning-from-Incidents.md#ref-ch11)), but this is possible only if we identify the procedural and/or systematic causes. *Postmortems* are a formalized process for learning from outages. They provide a broad-based mechanism to prevent and reduce recurring incidents, or at least reduce their likelihood and impact. We internally publish a written record of the incident, including mitigation actions, impact, root cause(s), and follow-up actions to prevent recurrence. Additionally, we share postmortems widely to help teams collectively learn from outages, translating lessons into concrete actions for improvement and enabling others to prevent similar incidents in their own systems.
@@ -474,7 +474,7 @@ The postmortem process is just one example of a mechanism to drive continuous im
 Blameless postmortems <a id="ref-id1235"></a>are one aspect of a blameless culture. Creating a safe environment and fostering a culture of learning requires understanding blame and acknowledging cognitive biases. Blame can be a way to discharge discomfort, as [Brené Brown suggests](https://oreil.ly/UWN5A). It’s crucial to recognize [cognitive biases](https://oreil.ly/AY7oG) such as the fundamental attribution error (where we attribute others’ actions to internal traits and our own to external circumstances) and hindsight bias (the tendency to see past events as predictable).
 -->
 
-无责复盘 <a id="ref-id1235"></a>是无责文化的一个方面。创造安全环境和促进学习文化需要理解责难和承认认知偏见。责怪可以是释放不适的方法，如[布伦内·布朗建议](https://oreil.ly/UWN5A)。承认[认知偏见](https://oreil.ly/AY7oG)至关重要，例如根本的归属错误（我们把他人的行为归结为内部特征，而我们自己的行为归结为外部环境）和后视偏差（将过去的事件视为可以预测的倾向）。
+无责复盘 <a id="ref-id1235"></a>是无责文化的一个方面。创造安全环境和促进学习文化需要理解责难和承认认知偏见。责怪可以是释放不适的方法，如[Brené Brown 建议](https://oreil.ly/UWN5A)。承认[认知偏见](https://oreil.ly/AY7oG)至关重要，例如根本的归属错误（我们把他人的行为归结为内部特征，而我们自己的行为归结为外部环境）和后视偏差（将过去的事件视为可以预测的倾向）。
 
 <!-- English original
 *Blamelessness* shifts <a id="ref-id1236"></a>the focus of responsibility from *people* to *systems and processes* after an incident. Finger-pointing leads to risk aversion, fear, and a tendency to hide mistakes, which reduces situational awareness, increases the risk of problems accumulating, and limits the organization’s ability to be proactive—stunting the ability to innovate and improve. A blameless culture instead focuses on identifying and improving the systems and processes that *allowed* the incident to occur. It assumes that individuals act in good faith and make decisions based on the best information available.
@@ -528,7 +528,7 @@ This shift from blame to understanding, however, should not be treated as zero <
 [According to Dr. Amy Edmondson](https://oreil.ly/z-Msz), *psychological safety* is the belief that one will not be punished or <a id="ref-id1241"></a><a id="ref-id1242"></a>humiliated for speaking up with ideas, questions, concerns, or mistakes.
 -->
 
-[根据艾美·埃德蒙德森博士的说法](https://oreil.ly/z-Msz)，*心理安全感*是认为一个人不会受到惩罚或<a id="ref-id1241"></a><a id="ref-id1242"></a>因为提出想法，提问，关注，或错误而受辱。
+[根据 Amy Edmondson 博士的说法](https://oreil.ly/z-Msz)，*心理安全感*是认为一个人不会受到惩罚或<a id="ref-id1241"></a><a id="ref-id1242"></a>因为提出想法，提问，关注，或错误而受辱。
 
 <!-- English original
 A blameless culture is crucial for establishing this condition. With psychological safety, people feel comfortable escalating incidents early, reporting problems, asking questions to identify root causes, and sharing information. Without it, the entire incident response lifecycle breaks down—mitigation might be delayed, resolution might take longer, and the critical learning phase will suffer (see [Chapter 10](10-Incident-Management-and-On-Call.md#ref-ch10)).
@@ -678,7 +678,7 @@ The goal is to build an organization where people have a sense of ownership over
 [DevOps Research and Assessment (DORA)](https://dora.dev) is a <a id="ref-orgcltr_dora"></a><a id="ref-dora"></a>comprehensive research program dedicated to understanding the capabilities that drive success in technology-driven teams and organizations. Through annual global surveys of technical professionals, DORA investigates how technical practices, lean management, cultural norms, and leadership influence IT performance, software delivery, and overall organizational outcomes. A key aspect of DORA’s findings, often framed through the lens of Ron Westrum’s typology of organizational culture, highlights the profound impact of culture on performance. Westrum’s model categorizes cultures into power-oriented (pathological), rule-oriented (bureaucratic), and performance-oriented (generative), demonstrating how information flow and processing within an organization are crucial predictors of safety and success. This systematic, evidence-based approach provides a foundation for identifying the most effective practices for achieving desired results, particularly in relation to SRE practices and <a id="ref-id1249"></a><a id="ref-id1250"></a>high-performing teams.
 -->
 
-[DevOps 研究与评估 （DORA）。](https://dora.dev)是一个<a id="ref-orgcltr_dora"></a> <a id="ref-dora"></a> 综合研究方案，致力于了解推动技术驱动的团队和组织取得成功的能力。通过对技术专业人员的年度全球调查，DORA 调查技术做法、精益管理、文化规范和领导如何影响 IT 业绩、软件交付和整体组织成果。通常通过罗恩·韦斯特鲁姆组织文化的典型的视角来描述的 DORA 调查结果的一个关键方面，突出了文化对业绩的深刻影响。韦斯特鲁姆的模式将文化分为以权力为导向的（病理），以规则为导向的（官僚主义）和以业绩为导向的（遗传性），表明一个组织内部的信息流动和处理如何是安全和成功的关键性预测因素。这种系统化的循证方法为确定取得预期结果的最有效做法奠定了基础，特别是在 SRE 做法和<a id="ref-id1249"></a><a id="ref-id1250"></a>表现良好的团队方面。
+[DevOps 研究与评估 （DORA）。](https://dora.dev)是一个<a id="ref-orgcltr_dora"></a> <a id="ref-dora"></a> 综合研究方案，致力于了解推动技术驱动的团队和组织取得成功的能力。通过对技术专业人员的年度全球调查，DORA 调查技术做法、精益管理、文化规范和领导如何影响 IT 业绩、软件交付和整体组织成果。通常通过 Ron Westrum 组织文化的典型的视角来描述的 DORA 调查结果的一个关键方面，突出了文化对业绩的深刻影响。韦斯特鲁姆的模式将文化分为以权力为导向的（病理），以规则为导向的（官僚主义）和以业绩为导向的（遗传性），表明一个组织内部的信息流动和处理如何是安全和成功的关键性预测因素。这种系统化的循证方法为确定取得预期结果的最有效做法奠定了基础，特别是在 SRE 做法和<a id="ref-id1249"></a><a id="ref-id1250"></a>表现良好的团队方面。
 
 <!-- English original
 <a id="sec-15"></a>
@@ -754,7 +754,7 @@ Another interesting<a id="ref-id1259"></a><a id="ref-id1260"></a> finding is tha
 As noted in [“The Case for Culture”](#ref-ch04_the_case_for_culture), organizational culture is the bedrock of an SRE practice. DORA’s research utilizes a typology developed by sociologist<a id="ref-id1262"></a><a id="ref-typorgcult"></a> Ron Westrum<sup><a id="ref-id1263-marker"></a>[7](#ref-id1263)</sup> to provide a framework for understanding organizational culture. Westrum’s work examined organizational culture as a predictor of safety, particularly in high-risk domains like healthcare and aviation, highlighting the crucial role of the way organizations process information. DORA adapted this model to study culture in the context of technology-driven organizations.
 -->
 
-正如[“文化之争”](#ref-ch04_the_case_for_culture)所述，组织文化是 SRE 个做法的基石。DORA 研究利用社会学家<a id="ref-id1262"></a><a id="ref-typorgcult"></a>罗恩·韦斯特鲁姆<sup><a id="ref-id1263-marker"></a>[7](#ref-id1263)</sup>开发的一类类型，为理解组织文化提供框架。韦斯特鲁姆的工作研究了组织文化作为安全预测器，特别是在保健和航空等高风险领域，突出了组织处理信息方式的关键作用。DORA 将这一模式改编为在技术驱动的组织背景下研究文化。
+正如[“文化之争”](#ref-ch04_the_case_for_culture)所述，组织文化是 SRE 个做法的基石。DORA 研究利用社会学家<a id="ref-id1262"></a><a id="ref-typorgcult"></a>Ron Westrum<sup><a id="ref-id1263-marker"></a>[7](#ref-id1263)</sup>开发的一类类型，为理解组织文化提供框架。韦斯特鲁姆的工作研究了组织文化作为安全预测器，特别是在保健和航空等高风险领域，突出了组织处理信息方式的关键作用。DORA 将这一模式改编为在技术驱动的组织背景下研究文化。
 
 <!-- English original
 Westrum’s model identifies three primary organizational culture types based on how information flows and is processed (see [Table 4-1](#ref-ch04_table_01)).
@@ -1016,7 +1016,7 @@ Learning drives culture by catalyzing a chain reaction. *Learning drives confide
 Shifting organizational culture can feel impossible, especially when we think about it in the abstract sense—culture as a state of mind or state of being. As [prominent MIT researcher and industrial anthropologist John Shook put it](https://oreil.ly/B6J2m), “The way to change<a id="ref-id1271"></a> culture is not to first change how people think, but instead to start by changing how people behave—what they do.” Stated another way: it’s easier to act your way to a new way of thinking than think your way to a new way of acting.
 -->
 
-转变的组织文化可能感到不可能，特别是当我们从抽象的意义上——文化作为思维状态或状态——来思考的时候。以[MIT 著名研究员和工业人类学家约翰·肖克（John Shook）说：](https://oreil.ly/B6J2m)“改变的方式<a id="ref-id1271"></a>文化不是首先改变人们的思维方式，而是从改变人们的行为方式开始，而改变他们的行为方式。” 另一种方式是：用你的方式去思考新方式比用你的方式去思考新的方式容易。
+转变的组织文化可能感到不可能，特别是当我们从抽象的意义上——文化作为思维状态或状态——来思考的时候。以[MIT 著名研究员和工业人类学家John Shook说：](https://oreil.ly/B6J2m)“改变的方式<a id="ref-id1271"></a>文化不是首先改变人们的思维方式，而是从改变人们的行为方式开始，而改变他们的行为方式。” 另一种方式是：用你的方式去思考新方式比用你的方式去思考新的方式容易。
 
 <!-- English original
 *How* people work, what they *do*, is the key to changing culture, which is arguably a more tractable problem to tackle. In turn, confidence, [a measure of self-efficacy or perceived capability](https://oreil.ly/Ap7fi), is a well-researched key to unlocking behavior change.
@@ -2134,7 +2134,7 @@ SRE 执行的最后一项挑战是管理对 SRE 可为一个组织提供哪些�
 
 > 100%是错的可靠性目标对于基本上的一切。
 >
-> 本·特雷诺尔·斯洛斯
+> Ben Treynor Sloss
 
 <!-- English original
 SREs in a well-established <a id="ref-expctman"></a>practice and culture understand that perfection is impossible, or at least cost-prohibitive, to achieve over any appreciable period of time. For organizations just getting started with SRE, leadership may believe the team is striving for perfection and anything less is a failure. This leads to a situation where the team can’t avoid overpromising and underdelivering. Instead, it’s important to educate the organization up front about the fact that SRE is about enabling maximum feature velocity while meeting the reliability needs of users.
@@ -2226,7 +2226,7 @@ Organizational culture is foundational to a successful SRE practice. While SRE i
 -->
 
 <a id="ref-id1243"></a>
-<sup>[1](#ref-id1243-marker)</sup> 约翰·M。Gottman 和 Robert Levenson，“后来解体的海事过程预测：行为、生理学和健康”，*个人和社会心理学杂志* 63，第 2 期（1992 年）：221–33；Marcial Losada 和 Emily Heaphy，“商业团队业绩中的可能性和连通性的作用：非线性动态模型，” *美国行为科学家* 47，第 6 期（2004 年）：740–65；Christian V。萨贝，凯德·查尔顿，和肖恩·R。查尔顿，" *魔术* 正对负相互作用比率：效益、应用、谨慎和建议 " *情感和行为障碍杂志* 27，第 3 期（2018 年）：154-64。
+<sup>[1](#ref-id1243-marker)</sup> John M. Gottman 和 Robert Levenson，“后来解体的海事过程预测：行为、生理学和健康”，*个人和社会心理学杂志* 63，第 2 期（1992 年）：221–33；Marcial Losada 和 Emily Heaphy，“商业团队业绩中的可能性和连通性的作用：非线性动态模型，” *美国行为科学家* 47，第 6 期（2004 年）：740–65；Christian V. Sabey，Cade Charlton，和 Shawn R. Charlton，" *魔术* 正对负相互作用比率：效益、应用、谨慎和建议 " *情感和行为障碍杂志* 27，第 3 期（2018 年）：154-64。
 
 <!-- English original
 <a id="ref-id1254"></a>

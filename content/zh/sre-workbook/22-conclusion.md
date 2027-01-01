@@ -48,7 +48,7 @@
 The American economist Edgar Fiedler used to say that “[h]e who lives by the crystal ball soon learns to eat ground glass.” Predicting the future is dangerous.
 -->
 
-美国经济学家埃德加·菲德勒（Edgar Fiedler）常说：“靠水晶球谋生的人，很快就得吃玻璃碴。”预测未来是件危险的事。
+美国经济学家Edgar Fiedler常说：“靠水晶球谋生的人，很快就得吃玻璃碴。”预测未来是件危险的事。
 
 <!-- English original
 Nonetheless, we’re going to risk the broken glass and try to say a few useful words about what we think comes after this book.
@@ -250,4 +250,4 @@ This volume has been a labor of love for us, and we are deeply grateful that you
 
 > 愿你的查询流动，你的寻呼机保持沉默。
 >
-> 戴夫、贝齐、尼尔、斯蒂芬和肯特
+> 戴夫、贝齐、Niall、斯蒂芬和肯特

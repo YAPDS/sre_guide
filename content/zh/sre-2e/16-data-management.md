@@ -478,7 +478,7 @@ Although the motto doesn’t directly cover data efficiency (see [“Data Effici
 These four elements form the hierarchy of data needs, modeled on [Maslow’s famous hierarchy of needs](https://oreil.ly/l3QI9) ([Figure 16-2](#ref-ch16_fig02)).
 -->
 
-这四个要素构成数据需求的层次，模型基于[马斯洛著名的需求等级](https://oreil.ly/l3QI9) （[图 16-2](#ref-ch16_fig02)）。
+这四个要素构成数据需求的层次，模型基于[Maslow 著名的需求等级](https://oreil.ly/l3QI9) （[图 16-2](#ref-ch16_fig02)）。
 
 <!-- English original
 <a id="ref-ch16_fig02"></a>

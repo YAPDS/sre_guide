@@ -1770,7 +1770,7 @@ In this chapter, we emphasized that the cornerstone of a successful SRE practice
 -->
 
 <a id="ref-id1325"></a>
-<sup>[1](#ref-id1325-marker)</sup> 见克里斯·琼斯，托德·安德伍德，和 Shylaja Nukala，[“雇用站点可靠性工程师”](https://oreil.ly/tawU8)，*； 登录 ：* 40，No. 3 （2015）：35–39。
+<sup>[1](#ref-id1325-marker)</sup> 见 Chris Jones，Todd Underwood，和 Shylaja Nukala，[“雇用站点可靠性工程师”](https://oreil.ly/tawU8)，*； 登录 ：* 40，No. 3 （2015）：35–39。
 
 <!-- English original
 <a id="ref-id1335"></a>
@@ -1802,7 +1802,7 @@ In this chapter, we emphasized that the cornerstone of a successful SRE practice
 -->
 
 <a id="ref-id1350"></a>
-<sup>[5](#ref-id1350-marker)</sup> 阿曼达·普拉特和梅丽莎·瓦伦蒂娜，[" 推动 AI 收养，建设你团队的产品管理技能 "](https://oreil.ly/BneL7)，*哈佛商业评论。*，2026 年 2 月 3 日。
+<sup>[5](#ref-id1350-marker)</sup> Amanda Pratt 和 Melissa Valentine，[" 推动 AI 收养，建设你团队的产品管理技能 "](https://oreil.ly/BneL7)，*哈佛商业评论。*，2026 年 2 月 3 日。
 
 <!-- English original
 <a id="ref-id1354"></a>

@@ -838,7 +838,7 @@ Another way to think of implicit SLOs relates to a former Googler, [Hyrum Wright
 > **Hyrum’s law:** With a <a id="ref-id1587"></a><a id="ref-id1588"></a>sufficient number of users of an API, it does not matter what you promise in the contract: all observable behaviors of your system will be depended on by somebody.
 -->
 
-另一种认为隐式 SLO 的方法与前谷歌家[希鲁姆·赖特](https://www.hyrumwright.org)和[他的名词法则](https://www.hyrumslaw.com)有关：
+另一种认为隐式 SLO 的方法与前谷歌家[Hyrum Wright](https://www.hyrumwright.org)和[他的名词法则](https://www.hyrumslaw.com)有关：
 
 > **赫鲁姆的法律：** 拥有<a id="ref-id1587"></a><a id="ref-id1588"></a>个 API 的足够用户数量，这与你在合同中的承诺无关：你系统的所有可观察行为都将由某人来决定。
 
@@ -848,7 +848,7 @@ We’d like to discuss a corollary from<a id="ref-id1589"></a> Alex Hidalgo, a n
 > **Hidalgo’s corollary to Hyrum’s law:** It turns <a id="ref-id1590"></a>out that the reliability level is also an observable behavior of the system.
 -->
 
-亚历克斯·伊达尔戈（<a id="ref-id1589"></a> Alex Hidalgo）是一位知名的 SLO 专家，
+Alex Hidalgo（<a id="ref-id1589"></a> Alex Hidalgo）是一位知名的 SLO 专家，
 
 > **依达尔戈对海伦律法的推论：** 它使<a id="ref-id1590"></a>出乎意料，可靠性水平也是系统可观察到的行为。
 
@@ -1088,13 +1088,13 @@ Low-traffic services are a <a id="ref-id1611"></a>class of problems that the wor
 > This approach gives a rigorous method to detect dangers to an SLO across the range of low-traffic conditions, and you can tune the confidence level for different circumstances. For example, you can lower the confidence level and the *z*-score in the alert configuration, increasing the alert sensitivity by allowing lower-confidence alerts to fire.
 -->
 
-低流量服务是工作手册之前确定的<a id="ref-id1611"></a>类问题，集中告警配置服务在 Google 有处理这个新颖的技术：使用二元测试来测量我们对于服务在低流量条件下无法满足其 SLO 的信心水平。我们可以直观地说，低流量相当于一个小的样本大小，而样本大小越小，就越难对数据作出强烈的结论。在集中告警配置服务之前，一些手动配置告警的规则从这种直觉中起作用，并用不同的行车量桶进行近似二元测试，对行车流量较少的行车量桶进行较松散的烧伤测量。这些告警规则配置的版本控制历史显示，这些桶随时间而变化，大概是为了试图避免 SLO 所有者遇到的假阳性（噪音告警）和假阴性（缺失告警）。类似[威尔逊得分间隔](https://oreil.ly/Du0bX)（在下面的侧边栏中讨论）的二元测试使得这种直觉更加严格，现在成为 SLO 告警在 Google 的标准实践，因为使用集中的告警配置服务也是<a id="ref-id1612"></a><a id="ref-id1613"></a><a id="ref-id1614"></a>标准实践。
+低流量服务是工作手册之前确定的<a id="ref-id1611"></a>类问题，集中告警配置服务在 Google 有处理这个新颖的技术：使用二元测试来测量我们对于服务在低流量条件下无法满足其 SLO 的信心水平。我们可以直观地说，低流量相当于一个小的样本大小，而样本大小越小，就越难对数据作出强烈的结论。在集中告警配置服务之前，一些手动配置告警的规则从这种直觉中起作用，并用不同的行车量桶进行近似二元测试，对行车流量较少的行车量桶进行较松散的烧伤测量。这些告警规则配置的版本控制历史显示，这些桶随时间而变化，大概是为了试图避免 SLO 所有者遇到的假阳性（噪音告警）和假阴性（缺失告警）。类似[Wilson 得分间隔](https://oreil.ly/Du0bX)（在下面的侧边栏中讨论）的二元测试使得这种直觉更加严格，现在成为 SLO 告警在 Google 的标准实践，因为使用集中的告警配置服务也是<a id="ref-id1612"></a><a id="ref-id1613"></a><a id="ref-id1614"></a>标准实践。
 
 > <a id="ref-ch08_using_binomial_testing"></a>
 >
 > **使用二分位测试**
 >
-> 我们可以避免一些<a id="ref-id1615"></a><a id="ref-id1616"></a> 硬码和高维护的方法，通过更优雅的选择告警 阈值，加上二元测试，在每一流量水平上确定一个适当的阈值以发布告警。与其定义不同的阈值，我们可以使用威尔逊得分间隔的下限作为我们的告警条件：
+> 我们可以避免一些<a id="ref-id1615"></a><a id="ref-id1616"></a> 硬码和高维护的方法，通过更优雅的选择告警 阈值，加上二元测试，在每一流量水平上确定一个适当的阈值以发布告警。与其定义不同的阈值，我们可以使用 Wilson 得分间隔的下限作为我们的告警条件：
 >
 > $$
 > \mathrm{TRIGGER\_ERROR\_RATE} = P + \left(\frac{Z}{N} \times \sqrt{\left(N \times P \times (1-P)\right)}\right)
@@ -1102,7 +1102,7 @@ Low-traffic services are a <a id="ref-id1611"></a>class of problems that the wor
 >
 > 表示在发布一个告警前，你想非常自信：对于 99%的置信水平，在标准（双尾）正常分布中，将*编号*-0.99 的得分上调，并相应设置*Z*（在此情况下，为 2.575）。*P*是您想要自信地检测出的错误率，即使在低流量条件下（即样本尺寸小）也是如此。
 >
-> 使用[*网站可靠性工作手册* 第 5 章国家](https://sre.google/workbook/alerting-on-slos)中的例子，你可以尝试在给定的 1 小时窗口内检测出 14.4 的错误预算消耗速率，如果有 99%SLO，那么在*P*=14.4%时，你就会想尝试告警。在任何一小时的窗口内，你都可以测量不同的事件样本大小，但如果*N*=1000，威尔逊分数间隔的下限让具体数量的失败事件有 99%的把握，即真实错误率大于或等于 14.4%。具体数字为 17.3%，即 1000 件事故中的 173 件失败事件。如果在一个一小时的窗口里只测量了 200 个事件呢？将寻找 42 个失败事件。发布告警之前，将会寻找 24 个失败事件。
+> 使用[*网站可靠性工作手册* 第 5 章国家](https://sre.google/workbook/alerting-on-slos)中的例子，你可以尝试在给定的 1 小时窗口内检测出 14.4 的错误预算消耗速率，如果有 99%SLO，那么在*P*=14.4%时，你就会想尝试告警。在任何一小时的窗口内，你都可以测量不同的事件样本大小，但如果*N*=1000，Wilson 分数间隔的下限让具体数量的失败事件有 99%的把握，即真实错误率大于或等于 14.4%。具体数字为 17.3%，即 1000 件事故中的 173 件失败事件。如果在一个一小时的窗口里只测量了 200 个事件呢？将寻找 42 个失败事件。发布告警之前，将会寻找 24 个失败事件。
 >
 > 这种方法提供了一种严格的方法，在低流量条件下检测到一个 SLO 的危险，你可以调和不同情况下的信心水平。例如，可以在告警配置中降低信心水平和*编号* - 得分，通过允许低自信告警开火来提高告警的敏感性。
 
@@ -1260,7 +1260,7 @@ Finally, the error budget <a id="ref-id1623"></a>feature of the SLO model, organ
 If you want to find out more about SLOs, the best comprehensive guide is Alex Hidalgo’s [*Implementing Service Level Objectives*](https://www.oreilly.com/library/view/implementing-service-level/9781492076803/), also published by O’Reilly. The wider community has also written and spoken extensively on the topic and furthered our collective understanding. There are too many examples to list here, but two community-maintained aggregations of SRE resources, many pertaining to SLOs, are the [Awesome Site Reliability Engineering list](https://oreil.ly/nUB16) and [*How They SRE*](https://oreil.ly/JuCDc).
 -->
 
-如果你想多了解一点 SLO 最好的综合指南是亚历克斯·伊达尔戈[*执行服务等级目标*](https://www.oreilly.com/library/view/implementing-service-level/9781492076803/)，也由 O ' Reilly 出版。广大社区也就此专题撰写了文章并广泛发表了讲话，促进了我们的集体理解。这里列举的例子太多，但两个社区维护的 SRE 资源集合，很多与 SLO 有关，是[真棒 站点可靠性工程 列表](https://oreil.ly/nUB16)和[*如何让他们 SRE*](https://oreil.ly/JuCDc)。
+如果你想多了解一点 SLO 最好的综合指南是 Alex Hidalgo[*执行服务等级目标*](https://www.oreilly.com/library/view/implementing-service-level/9781492076803/)，也由 O ' Reilly 出版。广大社区也就此专题撰写了文章并广泛发表了讲话，促进了我们的集体理解。这里列举的例子太多，但两个社区维护的 SRE 资源集合，很多与 SLO 有关，是[真棒 站点可靠性工程 列表](https://oreil.ly/nUB16)和[*如何让他们 SRE*](https://oreil.ly/JuCDc)。
 
 <!-- English original
 Obviously, Google also has many resources on the topic, particularly on the mechanics of SLOs. *The Site Reliability Workbook* has an implementation-focused chapter—[Chapter 2](https://sre.google/workbook/implementing-slos)—and is available in print and for free online. For self-directed individual learning, a Creative Commons–licensed workshop for large groups—[“The Art of SLOs”](https://sre.google/resources/practices-and-processes/art-of-slos)—provides a comprehensive introduction to using SLIs and SLOs that anyone may use directly or remix as desired to upskill an entire organization. If you prefer podcasts, the *Google Cloud Platform Podcast* has [an episode covering SLOs](https://oreil.ly/9xKQm), the [*SRE Prodcast*](https://sre.google/prodcast) (yes, additional “r” intended) has many related episodes, and the same topics are covered in greater detail in a three-episode series on the [*Conversations about Software Engineering (CaSE)* podcast](https://www.case-podcast.org). Finally, the [*CRE Life Lessons* blog](https://oreil.ly/FNXIE) contains an archive of more detailed case studies of specific SLO use cases.
@@ -1350,7 +1350,7 @@ In the 10 years since the release of the first edition of this book, we’ve com
 -->
 
 <a id="ref-id1591"></a>
-<sup>[6](#ref-id1591-marker)</sup>[前高格勒·约翰·卢尼](https://oreil.ly/ciCpe) （个人交流）说，他<a id="ref-id1628"></a>每 1 到 2 个季度就与服务对象的消费者一起询问诸如“你是否对 SLO 持续感到烦恼？” 之类的问题，并偶尔发表大意为“你确实意识到我们经常比所陈述的 SLO 更好一些的评论。也不要太自在。
+<sup>[6](#ref-id1591-marker)</sup>[前高格勒·John Looney](https://oreil.ly/ciCpe) （个人交流）说，他<a id="ref-id1628"></a>每 1 到 2 个季度就与服务对象的消费者一起询问诸如“你是否对 SLO 持续感到烦恼？” 之类的问题，并偶尔发表大意为“你确实意识到我们经常比所陈述的 SLO 更好一些的评论。也不要太自在。
 
 <!-- English original
 <a id="ref-id1624"></a>

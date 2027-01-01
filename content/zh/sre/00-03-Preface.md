@@ -34,13 +34,13 @@
 
 <a id="idm46158850319624"></a>从历史的角度看，那么，回顾过去，谁可能是第一个 SRE 呢？
 
-我们愿意认为，从麻省理工学院借调到阿波罗计划工作的玛格丽特-汉密尔顿（Margaret Hamilton）具有第一位 SRE 的所有重要特征。<sup><a href="#idm46158850317960" id="idm46158850317960-marker">5</a></sup>用她自己的话说，"企业文化的一部分就是从每个人和每件事中学习，包括从人们最意想不到的事情中学习"。
+我们愿意认为，从麻省理工学院借调到阿波罗计划工作的Margaret Hamilton具有第一位 SRE 的所有重要特征。<sup><a href="#idm46158850317960" id="idm46158850317960-marker">5</a></sup>用她自己的话说，"企业文化的一部分就是从每个人和每件事中学习，包括从人们最意想不到的事情中学习"。
 
 <a id="idm46158850241464"></a>有一天，她的小女儿劳伦和她一起上班，当时团队中的一些人正在混合模拟计算机上运行任务场景，这就是一个很好的例子。就像小孩子一样，劳伦开始探索，她以一种意想不到的方式选择了 DSKY 键，导致了一次 "任务 "的崩溃，这让团队意识到，如果真正的宇航员在真正的任务中途无意中选择了发射前程序 P01，将会发生什么。(在实际飞行任务中不慎启动 P01 将是一个大问题，因为它会清除导航数据，而计算机不具备在没有导航数据的情况下驾驶飞船的能力）。
 
 凭着 SRE 的直觉，Margaret 提交了一份程序修改申请，要求在机载飞行软件中添加特殊的错误检查代码，以防宇航员在飞行过程中不小心选择了 P01。但美国国家航空航天局的 "高层 "认为此举没有必要：当然，这种情况不可能发生！因此，玛格丽特并没有添加错误检查代码，而是更新了任务说明文档，写上了 "飞行期间请勿选择 P01 "的字样。(显然，这一更新让项目中的许多人感到好笑，他们曾多次被告知宇航员不会犯任何错误--毕竟，他们被训练得完美无缺）。
 
-玛格丽特建议的保障措施被认为是不必要的，直到阿波罗8号的下一次任务，也就是规格更新后的几天。  在宇航员吉姆-洛弗尔（Jim Lovell）、威廉-安德斯（William Anders）和弗兰克-博尔曼（Frank Borman）执行飞行任务的第四天，在飞行途中，吉姆-洛弗尔错误地选择了P01--碰巧那天是圣诞节--给所有相关人员带来了巨大的灾难。这是一个关键问题，因为在没有变通办法的情况下，没有导航数据就意味着宇航员们永远回不了家。幸运的是，文件更新明确指出了这种可能性，这对我们在时间紧迫的情况下找出上传可用数据和恢复任务的方法非常重要。
+玛格丽特建议的保障措施被认为是不必要的，直到阿波罗8号的下一次任务，也就是规格更新后的几天。  在宇航员Jim Lovell、William Anders和Frank Borman执行飞行任务的第四天，在飞行途中，Jim Lovell 错误地选择了P01--碰巧那天是圣诞节--给所有相关人员带来了巨大的灾难。这是一个关键问题，因为在没有变通办法的情况下，没有导航数据就意味着宇航员们永远回不了家。幸运的是，文件更新明确指出了这种可能性，这对我们在时间紧迫的情况下找出上传可用数据和恢复任务的方法非常重要。
 
 正如玛格丽特所说，"对系统操作方法的透彻了解不足以防止人为错误"，在发射前程序 P01 中添加错误检测和恢复软件的变更请求很快就获得了批准。
 
@@ -158,65 +158,65 @@ Members have access to thousands of books, training videos, Learning Paths, inte
 
 <a id="cont0"></a>虽然每一章都特别注明了作者，但我们还是想花点时间表彰那些为每一章提供了深思熟虑的意见、讨论和评论的人。
 
-<a href="../embracing-risk/#chapter_risk-management">第 3 章</a>：亚伯-拉黑、本-特雷纳-斯洛斯、布莱恩-斯托尔、戴夫-奥康纳、戴维-贝斯布里斯、吉尔-阿尔维德雷斯、迈克-柯蒂斯、南希-张、塔米-卡普斯特朗、汤姆-利蒙切利
+<a href="../embracing-risk/#chapter_risk-management">第 3 章</a>：Abe Rahey、Ben Treynor Sloss、Brian Stoler、Dave O’Connor、David Besbris、Jill Alvidrez、Mike Curtis、Nancy Chang、Tammy Capistrant、Tom Limoncelli
 
-<a href="../eliminating-toil/#chapter_what-is-toil">第 5 章</a>：科迪-史密斯、乔治-萨利耶、劳伦斯-贝兰德、马克-阿尔维德雷斯、帕特里克-斯塔尔伯格、彼得-达夫、皮姆-范佩尔特、瑞安-安德森、萨布丽娜-法默、塞斯-海蒂希
+<a href="../eliminating-toil/#chapter_what-is-toil">第 5 章</a>：Cody Smith、George Sadlier、Laurence Berland、Marc Alvidrez、Patrick Stahlberg、Peter Duff、Pim van Pelt、Ryan Anderson、Sabrina Farmer、Seth Hettich
 
-<a href="../monitoring-distributed-systems/#chapter_monitoring">第 6 章</a>：迈克-柯蒂斯、杰米-威尔金森、塞斯-赫蒂奇
+<a href="../monitoring-distributed-systems/#chapter_monitoring">第 6 章</a>：Mike Curtis、Jamie Wilkinson、Seth Hettich
 
 <a href="../release-engineering/#chapter_release-engineering">第 8 章</a>：David Schnur、JT Goldstone、Marc Alvidrez、Marcus Lara-Reinhold、Noah Maxwell、Peter Dinges、Sumitran Raghunathan、Yutong Cho
 
-<a href="../simplicity/#chapter_simplicity">第 9 章</a>：瑞安-安德森
+<a href="../simplicity/#chapter_simplicity">第 9 章</a>：Ryan Anderson
 
-<a href="../practical-alerting/#chapter_borgmon">第 10 章</a>：朱尔斯-安德森、马克斯-卢贝、米克尔-麦克丹尼尔、劳尔-维拉、塞斯-海蒂希
+<a href="../practical-alerting/#chapter_borgmon">第 10 章</a>：Jules Anderson、Max Luebbe、Mikel Mcdaniel、Raul Vera、Seth Hettich
 
-<a href="../being-on-call/#chapter_oncall-engineer">第 11 章</a>：安德鲁-斯特里布利希尔、理查德-伍德伯里
+<a href="../being-on-call/#chapter_oncall-engineer">第 11 章</a>：Andrew Stribblehill、Richard Woodbury
 
-<a href="../effective-troubleshooting/#chapter_troubleshooting">第 12 章</a>：查尔斯-斯蒂芬-冈恩、约翰-赫迪奇、彼得-纳特尔、罗布-埃瓦斯舒克、萨姆-格林菲尔德
+<a href="../effective-troubleshooting/#chapter_troubleshooting">第 12 章</a>：Charles Stephen Gunn、John Hedditch、Peter Nuttall、Rob Ewaschuk、Sam Greenfield
 
-<a href="../emergency-response/#chapter_emergency-response">第 13 章</a>：耶莱娜-奥特尔、克里帕-克里什南、塞尔吉奥-萨尔维、蒂姆-克雷格
+<a href="../emergency-response/#chapter_emergency-response">第 13 章</a>：Jelena Oertel、Kripa Krishnan、Sergio Salvi、Tim Craig
 
 <a href="../managing-incidents/#chapter_managing-incidents">第 14 章</a>：Amy Zhou、Carla Geisser、Grainne Sheerin、Hildo Biersma、Jelena Oertel、Perry Lorier、Rune Kristian Viken
 
-<a href="../postmortem-culture/#chapter_postmortem-culture">第 15 章</a>：吴丹、希瑟-谢尔曼、贾里德-布里克、迈克-卢尔、什特潘-大卫多维奇、蒂姆-克雷格
+<a href="../postmortem-culture/#chapter_postmortem-culture">第 15 章</a>：Dan Wu、Heather Sherman、Jared Brick、Mike Louer、Štěpán Davidovič、Tim Craig
 
-<a href="../tracking-outages/#chapter_outalator">第 16 章</a>：安德鲁-斯特里布利希尔、理查德-伍德伯里
+<a href="../tracking-outages/#chapter_outalator">第 16 章</a>：Andrew Stribblehill、Richard Woodbury
 
 <a href="../testing-reliability/#chapter_testing">第 17 章</a>：Isaac Clerencia、Marc Alvidrez
 
-<a href="../software-engineering-in-sre/#chapter_auxon">第 18 章</a>：乌尔里克-朗伊
+<a href="../software-engineering-in-sre/#chapter_auxon">第 18 章</a>：Ulric Longyear
 
-<a href="../load-balancing-frontend/#chapter_load-balance-frontend">第 19 章</a>：德巴希-查特吉、佩里-洛里埃
+<a href="../load-balancing-frontend/#chapter_load-balance-frontend">第 19 章</a>：Debashish Chatterjee、Perry Lorier
 
 第<a href="../load-balancing-datacenter/#chapter_load-balance-datacenter">20</a>章和<a href="../handling-overload/#chapter_load-balance-overload">第 21</a> 章：Adam Fletcher、Christoph Pfisterer、Lukáš Ježek、Manjot Pahwa、Micha Riser、Noah Fiedel、Pavel Herrmann、Paweł Zuzelski、Perry Lorier、Ralf Wildenhues、Tudor-Ioan Salomie、Witold Baryluk
 
-<a href="../addressing-cascading-failures/#chapter_cascading-failure">第 22 章</a>：迈克-柯蒂斯、莱恩-安德森
+<a href="../addressing-cascading-failures/#chapter_cascading-failure">第 22 章</a>：Mike Curtis、Ryan Anderson
 
 <a href="../managing-critical-state/#chapter_distributed-consensus">第23章</a>Ananth Shrinivas、Mike Burrows
 
-<a href="../distributed-periodic-scheduling/#chapter_reliable-cron">第 24 章</a>：本-弗里德、德里克-杰克逊、加布-克拉贝、劳拉-诺兰、塞斯-海蒂希
+<a href="../distributed-periodic-scheduling/#chapter_reliable-cron">第 24 章</a>：Ben Fried、Derek Jackson、Gabe Krabbe、Laura Nolan、Seth Hettich
 
 <a href="../data-processing-pipelines/#chapter_continuous-pipelines">第 25 章</a>Abdulrahman Salem、Alex Perry、Arnar Mar Hrafnkelsson、Dieter Pearcey、Dylan Curley、Eivind Eklund、Eric Veach、Graham Poulter、Ingvar Mattsson、John Looney、Ken Grant、Michelle Duffy、Mike Hochberg、Will Robinson
 
-<a href="../data-integrity/#chapter_data-integrity">第26章</a>科里-维克里、丹-阿德兰、迪斯尼-琅西颂康、戈登-普里奥雷斯基、克里斯蒂娜-贝内特、梁林、迈克尔-凯利、谢尔盖-伊万诺克
+<a href="../data-integrity/#chapter_data-integrity">第26章</a>Corey Vickrey、Dan Ardelean、Disney Luangsisongkham、Gordon Prioreschi、Kristina Bennett、Liang Lin、Michael Kelly、Sergey Ivanyuk
 
-<a href="../reliable-product-launches/#chapter_launches">第27章</a>维韦克-劳
+<a href="../reliable-product-launches/#chapter_launches">第27章</a>Vivek Rau
 
-<a href="../accelerating-sre-on-call/#chapter_training">第28章</a>梅丽莎-宾德、佩里-洛里埃、普雷斯顿-吉冈
+<a href="../accelerating-sre-on-call/#chapter_training">第28章</a>Melissa Binde、Perry Lorier、Preston Yoshioka
 
-<a href="../dealing-with-interrupts/#chapter_interrupt-handling">第 29 章</a>：本-拉奇、卡拉-盖瑟、德兹瓦德-特鲁米奇、约翰-图雷克、马特-布朗
+<a href="../dealing-with-interrupts/#chapter_interrupt-handling">第 29 章</a>：Ben Lutch、Carla Geisser、Dzevad Trumic、John Turek、Matt Brown
 
-<a href="../operational-overload/#chapter_recovering-from-ops-overload">第 30 章</a>查尔斯-斯蒂芬-冈恩、克里斯-海泽、马克斯-吕贝、萨姆-格林菲尔德
+<a href="../operational-overload/#chapter_recovering-from-ops-overload">第 30 章</a>Charles Stephen Gunn、Chris Heiser、Max Luebbe、Sam Greenfield
 
 <a href="../communication-and-collaboration/#chapter_comms-collab">第31章</a>Alex Kehlenbeck、Jeromy Carriere、Joel Becker、Sowmya Vijayaraghavan、Trevor Mattson-Hamilton
 
-<a href="../evolving-sre-engagement-model/#chapter_engagement">第32章</a>塞思-海蒂奇
+<a href="../evolving-sre-engagement-model/#chapter_engagement">第32章</a>Seth Hettich
 
-<a href="../lessons-learned/#chapter_other-reliability-efforts">第 33 章</a>：阿德里安-希尔顿、布拉德-克拉托奇维尔、查尔斯-巴洛、丹-谢里丹、埃迪-肯尼迪、埃里克-格罗斯、格斯-哈特曼、杰克逊-斯通、杰夫-史蒂文森、约翰-李、凯文-格里尔、马特-托亚、迈克尔-海尼、迈克-多尔蒂、彼得-达尔、罗恩-海比
+<a href="../lessons-learned/#chapter_other-reliability-efforts">第 33 章</a>：Adrian Hilton、Brad Kratochvil、Charles Ballowe、Dan Sheridan、Eddie Kennedy、Erik Gross、Gus Hartmann、Jackson Stone、Jeff Stevenson、John Li、Kevin Greer、Matt Toia、Michael Haynie、Mike Doherty、Peter Dahl、Ron Heiby
 
 我们还要感谢以下贡献者，他们或提供了重要材料，或出色地完成了审查工作，或同意接受采访，或提供了重要的专业知识或资源，或在其他方面对这项工作产生了卓越的影响：
 
-Abe Hassan, Adam Rogoyski, Alex Hidalgo, Amaya Booker, Andrew Fikes, Andrew Hurst, Ariel Goh, Ashleigh Rentz, Ayman Hourieh, Barclay Osborn, Ben Appleton, Ben Love, Ben Winslow, Bernhard Beck, Bill Duane, Bill Patry, Blair Zajac, Bob Gruber、Brian Gustafson, Bruce Murphy, Buck Clay, Cedric Cellier, Chiho Saito, Chris Carlon, Christopher Hahn, Chris Kennelly, Chris Taylor, Ciara Kamahele-Sanfratello, Colin Phipps, Colm Buckley, Craig Paterson, Daniel Eisenbud, Daniel V.克莱因、丹尼尔-斯普恩霍尔、丹-沃森、戴夫-菲利普斯、戴维-希克森、迪娜-贝瑟、多隆-迈耶、德米特里-费多鲁克、埃里克-格罗斯、埃里克-施罗克、菲利普-齐兹涅夫斯基、弗朗西斯-唐、加里-阿内森、乔治娜-威尔库克斯、格雷塔-巴特尔斯Gustavo Franco、Harald Wagener、Healfdene Goguen、Hugo Santos、Hyrum Wright、Ian Gulliver、Jakub Turski、James Chivers、James O'Kane、James Youngman、Jan Monsch、Jason Parker-Burlingham、Jason Petsod、Jeffry McNeil、杰夫-迪恩、杰夫-佩克、詹妮弗-梅斯、杰里-岑、杰斯-弗雷姆、约翰-布雷迪、约翰-古德曼、约翰-科赫马、约翰-托宾、乔迪恩-布坎南、约瑟夫-比罗纳斯、胡里奥-梅里诺、朱利叶斯-普伦茨、凯特-沃德、凯西-波利齐、卡特里娜-索斯特克Kenn Hamm、Kirk Russell、Kripa Krishnan、Larry Greenfield、Lea Oliveira、Luca Cittadini、Lucas Pereira、Magnus Ringman、Mahesh Palekar、Marco Paganini、Mario Bonilla、Mathew Mills、Mathew Monroe、Matt D．Brown, Matt Proud, Max Saltonstall, Michal Jaszczyk, Mihai Bivol, Misha Brukman, Olivier Oansaldi, Patrick Bernier, Pierre Palatin, Rob Shanley, Robert van Gent, Rory Ward, Rui Zhang-Shen, Salim Virji, Sanjay Ghemawat, Sarah Coty, Sean Dorward, Sean Quinlan、Sean Sechrist、Shari Trumbo-McHenry、Shawn Morrissey、Shun-Tak Leung、Stan Jedrus、Stefano Lattarini、Steven Schirripa、Tanya Reilly、Terry Bolt、Tim Chaplin、Toby Weingartner、Tom Black、Udi Meiri、Victor Terron、Vlad Grama、Wes Hertlein 和 Zoltan Egyed。
+Abe Hassan, Adam Rogoyski, Alex Hidalgo, Amaya Booker, Andrew Fikes, Andrew Hurst, Ariel Goh, Ashleigh Rentz, Ayman Hourieh, Barclay Osborn, Ben Appleton, Ben Love, Ben Winslow, Bernhard Beck, Bill Duane, Bill Patry, Blair Zajac, Bob Gruber, Brian Gustafson, Bruce Murphy, Buck Clay, Cedric Cellier, Chiho Saito, Chris Carlon, Christopher Hahn, Chris Kennelly, Chris Taylor, Ciara Kamahele-Sanfratello, Colin Phipps, Colm Buckley, Craig Paterson, Daniel Eisenbud, Daniel V. Klein, Daniel Spoonhower, Dan Watson, Dave Phillips, David Hixson, Dina Betser, Doron Meyer, Dmitry Fedoruk, Eric Grosse, Eric Schrock, Filip Zyzniewski, Francis Tang, Gary Arneson, Georgina Wilcox, Gretta Bartels, Gustavo Franco, Harald Wagener, Healfdene Goguen, Hugo Santos, Hyrum Wright, Ian Gulliver, Jakub Turski, James Chivers, James O’Kane, James Youngman, Jan Monsch, Jason Parker-Burlingham, Jason Petsod, Jeffry McNeil, Jeff Dean, Jeff Peck, Jennifer Mace, Jerry Cen, Jess Frame, John Brady, John Gunderman, John Kochmar, John Tobin, Jordyn Buchanan, Joseph Bironas, Julio Merino, Julius Plenz, Kate Ward, Kathy Polizzi, Katrina Sostek, Kenn Hamm, Kirk Russell, Kripa Krishnan, Larry Greenfield, Lea Oliveira, Luca Cittadini, Lucas Pereira, Magnus Ringman, Mahesh Palekar, Marco Paganini, Mario Bonilla, Mathew Mills, Mathew Monroe, Matt D. Brown, Matt Proud, Max Saltonstall, Michal Jaszczyk, Mihai Bivol, Misha Brukman, Olivier Oansaldi, Patrick Bernier, Pierre Palatin, Rob Shanley, Robert van Gent, Rory Ward, Rui Zhang-Shen, Salim Virji, Sanjay Ghemawat, Sarah Coty, Sean Dorward, Sean Quinlan, Sean Sechrist, Shari Trumbo-McHenry, Shawn Morrissey, Shun-Tak Leung, Stan Jedrus, Stefano Lattarini, Steven Schirripa, Tanya Reilly, Terry Bolt, Tim Chaplin, Toby Weingartner, Tom Black, Udi Meiri, Victor Terron, Vlad Grama, Wes Hertlein, and Zoltan Egyed.
 
 我们非常感谢外部审稿人为我们提供的周到而深入的反馈意见：Andrew Fong、Björn Rabenstein、Charles Border、David Blank-Edelman、Frossie Economou、James Meickle、Josh Ryder、Mark Burgess 和 Russ Allbery。
 
@@ -226,11 +226,11 @@ Abe Hassan, Adam Rogoyski, Alex Hidalgo, Amaya Booker, Andrew Fikes, Andrew Hurs
 
 Betsy Beyer：感谢祖母（我的个人英雄），她为我提供了无穷无尽的电话鼓励和爆米花；感谢 Riba，她为我提供了运动裤，让我能够熬过几个深夜。当然，除了这些，还有 SRE 的全明星阵容，他们的确是令人愉快的合作者。
 
-克里斯-琼斯致米歇尔，感谢她将我从公海的犯罪生活中拯救出来，感谢她能在意想不到的地方找到曼萨纳，还要感谢多年来教我工程学的人。
+Chris Jones 致 Michelle，感谢她将我从公海的犯罪生活中拯救出来，感谢她能在意想不到的地方找到曼萨纳，还要感谢多年来教我工程学的人。
 
-珍妮弗-佩托夫致我的丈夫斯科特，感谢他在两年的写作过程中给予我极大的支持，并在我们的 "甜点岛 "上为编辑们提供了充足的糖分。
+Jennifer Petoff 致我的丈夫 Scott，感谢他在两年的写作过程中给予我极大的支持，并在我们的 "甜点岛 "上为编辑们提供了充足的糖分。
 
-Niall Murphy：致 Léan、Oisín 和 Fiachra，多年来，他们对我这个比平常更暴躁的父亲和丈夫的耐心远远超出了我的预期。献给德莫特，感谢他的调职提议。<a id="idm46158850352264"></a><a id="idm46158850351592"></a>
+Niall Murphy：致 Léan、Oisín 和 Fiachra，多年来，他们对我这个比平常更暴躁的父亲和丈夫的耐心远远超出了我的预期。献给 Dermot，感谢他的调职提议。<a id="idm46158850352264"></a><a id="idm46158850351592"></a>
 
 ## 脚注 {#footnotes}
 

@@ -12,9 +12,9 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-作者：科里-亚当-巴耶
+作者：Corey Adam Baye
 
-编辑：戴安娜-贝茨
+编辑：Diane Bates
 
 世事无常，这就是生活。
 

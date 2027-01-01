@@ -12,9 +12,9 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-撰稿人：安德鲁-斯特里布尔希尔<sup><a href="#idm46158848832216" id="idm46158848832216-marker">1</a></sup>
+撰稿人：Andrew Stribblehill<sup><a href="#idm46158848832216" id="idm46158848832216-marker">1</a></sup>
 
-编辑：卡维塔-古利亚尼
+编辑：Kavita Guliani
 
 <a id="idm46158848830120"></a>有效的事件管理是限制事件造成的干扰并尽快恢复正常业务运营的关键。如果您没有事先制定好应对潜在事件的措施，那么在实际情况下，有原则的事件管理就会失去作用。
 

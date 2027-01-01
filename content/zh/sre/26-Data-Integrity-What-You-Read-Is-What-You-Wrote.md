@@ -12,7 +12,7 @@
 
 > 本作品已使用人工智能进行翻译。欢迎您提供反馈和意见：[translation-feedback@oreilly.com](mailto:translation-feedback@oreilly.com)
 
-撰稿人：雷蒙德-布卢姆、兰迪夫-辛格
+撰稿人：Raymond Blum、Rhandeev Singh
 
 编辑：Betsy Beyer
 

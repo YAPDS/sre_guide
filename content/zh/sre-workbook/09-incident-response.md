@@ -509,7 +509,7 @@ Initially, four people were involved in the incident:
 -->
 
 - Zara，他首先注意到了这个问题，因此是指定的默认事件指挥官
-- 扎拉的两个队友
+- Zara 的两个队友
 - Rohit，客户支持工程师按事件程序发送值班告警
 
 <!-- English original
